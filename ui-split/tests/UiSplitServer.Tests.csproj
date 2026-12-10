@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- 强制 x64：默认 AnyCPU 下 vstest 给本工程起 testhost.x86，其 SetParentProcessExitCallback
+         P/Invoke 在本机报 Win32Exception(5) 拒绝访问（testhost/x64 正常）——实测踩过。 -->
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- 版本组合对齐已验证能跑的最小集（17.6.0/2.5.0 组合在 vstest 17.11 控制台下
+         闭包缺 Microsoft.Bcl.AsyncInterfaces，testhost 起不来——实测踩过）。 -->
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="xunit" Version="2.5.3" />
+    <PackageReference Include="xunit.runner.console" Version="2.5.3">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.3" />
+    <PackageReference Include="coverlet.collector" Version="6.0.0" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.10" />
+    <PackageReference Include="SkiaSharp" Version="4.150.1" />
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="8.0.0" />
+  </ItemGroup>
+  <!-- 直接拉 server 源码进编译(跟老仓库测试同模式)。
+       Program.cs 排除：它带 Main（可执行入口），进测试工程会让 vstest 的 testhost
+       载入即退/拒绝访问（实测踩过：含自定义 Main 的测试集 testhost 启动即退出）。 -->
+  <ItemGroup>
+    <Compile Include="..\server\**\*.cs" Exclude="..\server\obj\**;..\server\bin\**;..\server\Program.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\UiSplitPixels\UiSplitPixels.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,106 @@
+/* 无版本界面的生成状态：嵌在顶栏中段（MenuBar 的 center 槽），不在舞台上浮动。
+   超长截断在顶栏里（省略号），完整文字放 title；不与菜单项重叠。 */
+.gen-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  color: var(--text);
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+}
+.gen-status > span:last-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.gen-status__id {
+  color: var(--muted);
+  font-family: monospace;
+}
+.gen-status--failed {
+  color: var(--danger);
+}
+.gen-status__spinner {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  border-top-color: var(--accent);
+  animation: gen-status-spin 0.9s linear infinite;
+}
+@keyframes gen-status-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* 整屏生图（MOSS）舞台悬浮 loading 条：仅占顶部一小条，不遮挡画面、pointer-events:none 不拦截画布操作 */
+.le-gen-float {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  min-width: 210px;
+  max-width: min(420px, calc(100% - 32px));
+  background: color-mix(in srgb, var(--panel) 92%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line));
+  border-radius: var(--radius-md);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.32);
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+}
+.le-gen-float.with-ruler {
+  top: calc(var(--le-ruler-size, 20px) + 10px);
+}
+.le-gen-float__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  font-size: var(--fs-sm);
+  color: var(--text);
+  white-space: nowrap;
+}
+.le-gen-float__text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.le-gen-float__bar {
+  width: 100%;
+  height: 2.5px;
+  background: color-mix(in srgb, var(--line) 80%, transparent);
+  overflow: hidden;
+}
+.le-gen-float__fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.12s ease-out;
+}
+.le-gen-float__fill--indeterminate {
+  width: 42%;
+  animation: le-gen-indeterminate 1.4s ease-in-out infinite;
+}
+@keyframes le-gen-indeterminate {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gen-status__spinner {
+    animation-duration: 3s;
+  }
+  .le-gen-float__fill--indeterminate {
+    animation-duration: 3.5s;
+  }
+}

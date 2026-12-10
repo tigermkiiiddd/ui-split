@@ -1,0 +1,297 @@
+{
+ "nodeHandle": {
+  "sizePx": 16,
+  "borderPx": 1.5,
+  "plusFontPx": 11,
+  "centerOutsetPx": 1,
+  "hitPadPx": 12
+ },
+ "mediaFrameShortPx": 300,
+ "assetMigrationGrid": {
+  "columns": 4,
+  "columnGapPx": 24,
+  "rowGapPx": 80
+ },
+ "nodeMinWidth": {
+  "image": 300,
+  "slice": 320,
+  "saveSheet": 168,
+  "import": 220,
+  "text": 240,
+  "video": 300,
+  "storyboard": 280,
+  "audio": 380,
+  "audioSplit": 480,
+  "videoSplit": 480,
+  "compose": 300,
+  "style": 300,
+  "grid": 280,
+  "sequence": 300,
+  "scene3d": 360,
+  "json": 300,
+  "anim": 300
+ },
+ "textNode": {
+  "fontSizePx": 13,
+  "lineHeight": 1.4,
+  "contentPaddingXPx": 6,
+  "contentPaddingYPx": 4,
+  "contentBorderPx": 1,
+  "contentMinHeightPx": 90,
+  "bodyPaddingPx": 8,
+  "surfaceBorderPx": 1.5,
+  "cjkCharEm": 1.0,
+  "asciiCharEm": 0.55,
+  "heightSafetyFactor": 1.1
+ },
+ "nodeEstimateHeightPx": {
+  "storyboard": 360,
+  "audio": 160,
+  "audioSplit": 260,
+  "videoSplit": 260,
+  "compose": 420,
+  "grid": 660,
+  "sequence": 300,
+  "style": 300,
+  "import": 200,
+  "slice": 320,
+  "saveSheet": 220
+ },
+ "audioSplitList": {
+  "maxHeightPx": 264
+ },
+ "audioExtract": {
+  "waveformHeightPx": 240,
+  "rulerHeightPx": 22,
+  "handleGrabPx": 20,
+  "snapRadiusMs": 240,
+  "minRangeMs": 200
+ },
+ "gridContainer": {
+  "cellShortPx": 300,
+  "gapPx": 24,
+  "defaultCols": 2,
+  "defaultRows": 2,
+  "slotInsetXPx": 8,
+  "slotInsetYPx": 36,
+  "cardChromeYPx": 52
+ },
+ "promptCard": {
+  "minWidthPx": 480,
+  "maxWidthPx": 860,
+  "minLines": 2,
+  "maxLines": 6,
+  "imageWidthPx": 680,
+  "expandAtChars": 140,
+  "widthPerExtraCharPx": 0.85,
+  "expandAtLineChars": 48,
+  "widthPerLineCharPx": 7,
+  "actionMaxWidthPx": 680
+ },
+ "refChip": {
+  "sizePx": 72,
+  "labelFontPx": 12,
+  "xBtnSizePx": 18
+ },
+ "annotation": {
+  "brushDefaultSizePx": 24,
+  "brushMinPx": 2,
+  "brushMaxPx": 120,
+  "defaultColor": "#ff3b30",
+  "textDefaultSizePx": 32,
+  "rectDefaultLineWidthPx": 4,
+  "presetColors": [
+   "#ff3b30",
+   "#ff9500",
+   "#ffd60a",
+   "#34c759",
+   "#0a84ff",
+   "#ffffff",
+   "#000000"
+  ]
+ },
+ "solidColor": {
+  "longSidePx": 1920,
+  "defaultColor": "#ffffff",
+  "presetColors": [
+   "#ffffff",
+   "#000000",
+   "#1a1d26",
+   "#808080",
+   "#ff3b30",
+   "#0a84ff",
+   "#34c759"
+  ]
+ },
+ "crop": {
+  "minSizePx": 8,
+  "handleSizePx": 10,
+  "snapStepPx": 8,
+  "snapScreenPx": 10,
+  "expandMaxSidePx": 4096,
+  "expandViewMarginPx": 128,
+  "expandBgPresetColors": [
+   "#ffffff",
+   "#000000",
+   "#1a1d26",
+   "#808080",
+   "#0a84ff",
+   "#34c759"
+  ]
+ },
+ "layerEditor": {
+  "stagePaddingPx": 24,
+  "handleSizePx": 10,
+  "uiSplit": {
+   "boxStrokePx": 2,
+   "boxLabelFontPx": 11,
+   "boxLabelPadPx": 3,
+   "floatWidthPx": 300,
+   "floatMaxHeightVh": 60,
+   "rowThumbPx": 40,
+   "detailCellPx": 64,
+   "cutoutFetchPx": 256,
+   "stageIconPx": 22,
+   "progressRingPx": 34,
+   "stateBadgePx": 18,
+   "attemptDotPx": 7,
+   "attemptChipPx": 22,
+   "handleSizePx": 8,
+   "minSizePx": 8
+  },
+  "textBox": {
+   "handleSizePx": 8,
+   "minSizePx": 8
+  },
+  "minLayerSizePx": 8,
+  "minCanvasSidePx": 16,
+  "maxCanvasSidePx": 8192,
+  "layerNameMaxChars": 40,
+  "duplicateOffsetPx": 24,
+  "zoomSteps": [
+   0.25,
+   0.5,
+   1,
+   2,
+   4,
+   8
+  ],
+  "newCanvasSidePx": 1024,
+  "canvasPicker": {
+   "defaultTierId": "1080p",
+   "resolutionTiers": [
+    { "id": "720p", "shortPx": 720 },
+    { "id": "1080p", "shortPx": 1080 },
+    { "id": "2K", "shortPx": 1440 },
+    { "id": "4K", "shortPx": 2160 }
+   ]
+  },
+  "layerRowThumbPx": 30,
+  "layerRowHeightPx": 40,
+  "layerEyeColPx": 28,
+  "layerSortThresholdPx": 4,
+  "snapScreenPx": 8,
+  "canvasBgPresetColors": [
+   "#ffffff",
+   "#000000",
+   "#1a1d26",
+   "#808080",
+   "#0a84ff",
+   "#34c759"
+  ],
+  "pencilMinPx": 1,
+  "pencilMaxPx": 64,
+  "pencilDefaultPx": 2,
+  "paintMinPx": 1,
+  "paintMaxPx": 256,
+  "paintDefaultPx": 16,
+  "paletteMaxSwatches": 64,
+  "rulerSizePx": 20,
+  "guideHitPx": 6,
+  "rulerTickMinPx": 64,
+  "navigatorThumbMaxPx": 180,
+  "navigatorRefreshMs": 120,
+  "panelDock": {
+   "defaultWidthPx": 300,
+   "minWidthPx": 240,
+   "maxWidthPx": 560,
+   "collapsedWidthPx": 28,
+   "resizeHandlePx": 6,
+   "sideDefaultWidthPx": 260,
+   "sideMinWidthPx": 220,
+   "sideMaxWidthPx": 480
+  }
+ },
+ "composeTimeline": {
+  "panelHeightPx": 420,
+  "videoTrackHeightPx": 128,
+  "audioTrackHeightPx": 72,
+  "overlayTrackHeightPx": 72,
+  "filmstripTileWidthPx": 56,
+  "previewFps": 30
+ },
+ "thumbnailLevels": [
+  256,
+  1024
+ ],
+ "sequenceFrameStrip": {
+  "thumbWidthPx": 56,
+  "thumbHeightPx": 56,
+  "gapPx": 3,
+  "maxHeightPx": 76
+ },
+ "scene3d": {
+  "viewportHeightPx": 240,
+  "previewMaxWidthPx": 960,
+  "stillShortEdgePx": 1024,
+  "gridExtentM": 20,
+  "gridDivisions": 20,
+  "defaultBoxM": {
+   "w": 1,
+   "h": 1,
+   "d": 1
+  },
+  "cameraDistanceM": 12,
+  "cameraHeightM": 8,
+  "cameraFarM": 5000,
+  "fogNearM": 100,
+  "fogFarM": 2000,
+  "moveSnapM": 0.25,
+  "jointMarkerM": 0.05,
+  "jointHitRadiusM": 0.3,
+  "frustumLengthM": 2.5,
+  "aimNodeM": 0.1,
+  "camPickRadiusM": 0.4,
+  "camPreviewMaxWPx": 360,
+  "camPreviewMaxHPx": 240,
+  "camPreviewMarginPx": 12,
+  "camPathDotM": 0.09,
+  "animPanelHeightPx": 200,
+  "trackRowHeightPx": 26,
+  "keyframeHandlePx": 7
+ },
+ "viewportMarginPx": 400,
+ "minimap": {
+  "widthPx": 168,
+  "heightPx": 112,
+  "nodeHeightEstimatePx": 160
+ },
+ "wireBBoxMarginPx": 300,
+ "wireCullZoom": 0.25,
+ "wireCullMarginPx": 600,
+ "wireCullCellPx": 256,
+ "cameraZoom": {
+  "min": 0.05,
+  "max": 27.3066666667
+ },
+ "shell": {
+  "treePaneWidthPx": 240,
+  "agentPaneWidthPx": 480,
+  "agentPaneMinWidthPx": 320,
+  "agentPaneMaxWidthPx": 960
+ },
+ "tempHost": {
+  "quotaBytes": 10737418240,
+  "warnRatio": 0.8
+ }
+}

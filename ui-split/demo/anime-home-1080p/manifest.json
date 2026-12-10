@@ -1,0 +1,910 @@
+{
+  "format": "ui-split-project",
+  "schemaVersion": 1,
+  "screenId": "demo_anime_home",
+  "versionKey": "ver_demo_anime_home",
+  "name": "二次元主界面-1080P（演示）",
+  "width": 1936,
+  "height": 1088,
+  "createdAt": "2026-11-29T15:31:16.903952+00:00",
+  "exportedAt": "2026-11-29T15:31:16.903952+00:00",
+  "layout": {
+    "width": 1920,
+    "height": 1080,
+    "bbox_coord_space": "abs",
+    "bbox_format": "xyxy",
+    "summary": {
+      "caption": "A flagship next-gen anime fantasy RPG home screen UI at 16:9 (Arknights, Wuthering Waves, and Reverse 1999 UI layout philosophy), set in a sunlit celestial ruin sanctuary with floating marble arches and golden astrolabe rings. Left half: top-left octagonal player profile badge (Lv.68), beneath it a compact row of four small circular event/utility icons (sign-in, mail, notice, camera) and a small horizontal event carousel banner, while a large dynamic three-quarter anime silver-haired astral sorceress protagonist occupies the left-center foreground holding a glowing crystal armillary sphere with a golden zodiac halo behind her. Right half: an asymmetrical staggered mosaic of interlocking slanted polygon menu tiles of different sizes tilted along a diagonal axis — top-right currency bar, below it two staggered large slanted feature cards (Resonators Character card on the left-top and Starlight Wish Gacha card stepped lower on the right), middle-right three interlocking irregular trapezoid tiles (Squad Formation, Relic Atelier, Guild Commission), and bottom-right a massive dominant polygonal main combat terminal button 'ASTRAL GATE' with a glowing golden core and two smaller slanted sub-mode wings ('Abyss Rift' and 'Rogue Expedition') nested against its upper-left bevel. Crisp anime cel-shading, dark obsidian glassmorphism, sharp gold filigree bevels."
+    },
+    "items": [
+      {
+        "label": "object",
+        "caption": "Full-canvas background: a grand floating celestial observatory sanctuary above a sunlit sea of clouds, ancient white marble gothic ruins, distant golden astrolabe rings suspended in a deep azure-and-violet sky, warm god rays, no characters, no text",
+        "bbox": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "note": "全画布背景：浮空星象神殿遗址"
+      },
+      {
+        "label": "object",
+        "caption": "Giant intricate golden zodiac astrolabe halo ring with celestial runes and concentric brass rings floating behind the silver-haired sorceress in the left-center",
+        "bbox": [
+          240,
+          112,
+          980,
+          840
+        ],
+        "note": "立绘背后：黄金黄道星盘法环"
+      },
+      {
+        "label": "character",
+        "caption": "Dynamic three-quarter anime illustration of a noble astral sorceress positioned on the left-center side of the screen; long flowing silver-white hair with golden star hairpins, luminous amber eyes, asymmetrical obsidian-and-gold embroidered velvet cloak over a white corset dress with translucent starry sleeves; her right hand gently holding a floating crystal armillary sphere, masterpiece anime cel-shading",
+        "bbox": [
+          200,
+          72,
+          1040,
+          1064
+        ],
+        "note": "左侧至中央大立绘：星象魔女艾丝特拉"
+      },
+      {
+        "label": "object",
+        "caption": "Top-left compact angled player status module: an octagonal gold-and-obsidian avatar frame with the sorceress portrait on the left, joined to a slanted dark-glass level badge bar with a glowing cyan EXP line",
+        "bbox": [
+          36,
+          24,
+          520,
+          136
+        ],
+        "note": "左上：玩家头像与等级铭牌"
+      },
+      {
+        "label": "text",
+        "text": "Lv.68 星穹观测者",
+        "font": "sans-serif",
+        "caption": "Bold champagne-gold and white Chinese-and-Latin sans-serif text with a dark outline inside the top-left nameplate",
+        "bbox": [
+          156,
+          40,
+          496,
+          92
+        ],
+        "note": "玩家等级与称号"
+      },
+      {
+        "label": "text",
+        "text": "UID 800492173",
+        "font": "sans-serif",
+        "caption": "Small crisp silver-cyan sans-serif UID text inside the lower part of the top-left nameplate",
+        "bbox": [
+          156,
+          96,
+          384,
+          126
+        ],
+        "note": "UID 小字"
+      },
+      {
+        "label": "object",
+        "caption": "Compact horizontal row of four small round dark-enamel utility mini-icons with thin gold rims (calendar sign-in, envelope with a red dot, megaphone notice, camera snapshot) neatly aligned on the upper-left below the player badge",
+        "bbox": [
+          36,
+          156,
+          308,
+          220
+        ],
+        "note": "左上小图标横排（签到/邮件/公告/拍照）"
+      },
+      {
+        "label": "object",
+        "caption": "Compact left-side mini event carousel card with chamfered gold corners, showing a starry hourglass illustration and three small carousel page dots at the bottom",
+        "bbox": [
+          36,
+          236,
+          324,
+          364
+        ],
+        "note": "左侧小活动轮播横幅卡"
+      },
+      {
+        "label": "text",
+        "text": "星海签到 · 七日赠礼",
+        "font": "sans-serif",
+        "caption": "Crisp warm-gold Chinese sans-serif label with a dark outline at the bottom of the left mini event carousel card",
+        "bbox": [
+          52,
+          316,
+          304,
+          352
+        ],
+        "note": "左侧小活动标题"
+      },
+      {
+        "label": "object",
+        "caption": "Small slanted dark-glass quest tracker strip on the middle-left edge with a golden diamond quest marker icon on the left",
+        "bbox": [
+          36,
+          384,
+          336,
+          464
+        ],
+        "note": "左侧小任务追踪条"
+      },
+      {
+        "label": "text",
+        "text": "主线 · 前往天顶圣堂",
+        "font": "sans-serif",
+        "caption": "Clean white Chinese sans-serif text with a dark outline inside the left quest strip",
+        "bbox": [
+          72,
+          404,
+          320,
+          444
+        ],
+        "note": "左侧任务追踪文字"
+      },
+      {
+        "label": "object",
+        "caption": "Bottom-left sleek translucent dark-glass world chat and voice bar with a small round microphone button on the left and chamfered gold corners",
+        "bbox": [
+          36,
+          940,
+          560,
+          1044
+        ],
+        "note": "左下窄条：世界聊天与语音栏"
+      },
+      {
+        "label": "text",
+        "text": "【星海】白夜：深渊十二层缺一位星咏者",
+        "font": "sans-serif",
+        "caption": "Clean white and pale-gold Chinese sans-serif chat line inside the bottom-left bar",
+        "bbox": [
+          96,
+          968,
+          540,
+          1016
+        ],
+        "note": "左下聊天文字"
+      },
+      {
+        "label": "object",
+        "caption": "Top-right sleek angled obsidian currency strip containing three resource counters (violet star-gem, gold coin, cyan stamina clock) and a small octagonal gear settings icon at the far right",
+        "bbox": [
+          1120,
+          24,
+          1884,
+          92
+        ],
+        "note": "右上：货币条+设置按钮"
+      },
+      {
+        "label": "text",
+        "text": "24,860      1,482,900      180/180",
+        "font": "sans-serif",
+        "caption": "Crisp white and gold bold sans-serif resource numbers evenly spaced along the top-right currency strip",
+        "bbox": [
+          1180,
+          38,
+          1800,
+          80
+        ],
+        "note": "右上三组资源数字"
+      },
+      {
+        "label": "object",
+        "caption": "Right-side irregular staggered menu wall — Tile 1 (upper-left of the right cluster): a large slanted parallelogram feature button with heavy gold filigree frame and dark sapphire glass interior, displaying a golden chess-knight & constellation emblem and diagonal decorative tech lines",
+        "bbox": [
+          1088,
+          148,
+          1464,
+          340
+        ],
+        "note": "右侧不规则大按钮1（高阶偏左）：共鸣者/角色整备"
+      },
+      {
+        "label": "text",
+        "text": "共鸣者\nRESONATORS",
+        "font": "serif",
+        "caption": "Large bold champagne-gold Chinese serif title with a small Latin subtitle beneath it, sharp dark outline, inside the upper-left slanted feature tile",
+        "bbox": [
+          1128,
+          200,
+          1420,
+          312
+        ],
+        "note": "共鸣者大按钮字"
+      },
+      {
+        "label": "object",
+        "caption": "Right-side irregular staggered menu wall — Tile 2 (stepped lower-right beside Tile 1): a wider angled polygon gacha feature button with a radiant violet-and-gold nebula prism interior, a glowing four-point star astrolabe emblem, and a crimson 'UP' tag at the top-right corner",
+        "bbox": [
+          1484,
+          184,
+          1884,
+          384
+        ],
+        "note": "右侧不规则大按钮2（错落偏右下）：占星唤取/卡池"
+      },
+      {
+        "label": "text",
+        "text": "占星唤取\nASTRAL WISH",
+        "font": "serif",
+        "caption": "Large gleaming white-and-gold Chinese serif title with a small Latin subtitle beneath it, inside the violet-gold gacha polygon tile",
+        "bbox": [
+          1524,
+          240,
+          1844,
+          356
+        ],
+        "note": "占星唤取大按钮字"
+      },
+      {
+        "label": "object",
+        "caption": "Right-side irregular staggered menu wall — Tile 3 (middle-left interlocking trapezoid): an angled obsidian-and-teal trapezoid button with gold bevels and a crossed-twin-blades crest icon",
+        "bbox": [
+          1040,
+          368,
+          1344,
+          520
+        ],
+        "note": "右中咬合斜切按钮3：圣痕编队"
+      },
+      {
+        "label": "text",
+        "text": "圣痕编队",
+        "font": "serif",
+        "caption": "Bold champagne-gold Chinese serif text with a dark outline inside the middle-left trapezoid tile",
+        "bbox": [
+          1088,
+          416,
+          1312,
+          480
+        ],
+        "note": "圣痕编队字"
+      },
+      {
+        "label": "object",
+        "caption": "Right-side irregular staggered menu wall — Tile 4 (middle-center interlocking polygon, offset downward): an angled dark-enamel polygon button with gold filigree trim and a glowing alchemical chalice & crystal icon",
+        "bbox": [
+          1360,
+          404,
+          1624,
+          556
+        ],
+        "note": "右中咬合斜切按钮4（下错位）：炼金工坊/圣遗物"
+      },
+      {
+        "label": "text",
+        "text": "星辉工坊",
+        "font": "serif",
+        "caption": "Bold champagne-gold Chinese serif text with a dark outline inside the middle-center polygon tile",
+        "bbox": [
+          1400,
+          452,
+          1592,
+          516
+        ],
+        "note": "星辉工坊字"
+      },
+      {
+        "label": "object",
+        "caption": "Right-side irregular staggered menu wall — Tile 5 (middle-right vertical-slanted tile): a compact angled obsidian-and-brass tile with a grimoire & compass icon",
+        "bbox": [
+          1640,
+          404,
+          1884,
+          556
+        ],
+        "note": "右中咬合斜切按钮5：魔导行囊/背包"
+      },
+      {
+        "label": "text",
+        "text": "魔导行囊",
+        "font": "serif",
+        "caption": "Bold champagne-gold Chinese serif text with a dark outline inside the middle-right tile",
+        "bbox": [
+          1676,
+          452,
+          1856,
+          516
+        ],
+        "note": "魔导行囊字"
+      },
+      {
+        "label": "object",
+        "caption": "Right-side irregular staggered menu wall — Secondary slim slanted strip of three interlocking mini rhombuses (Guild, Archive, Shop) tucked along the diagonal seam above the main combat terminal",
+        "bbox": [
+          1120,
+          548,
+          1600,
+          648
+        ],
+        "note": "右中下斜切三联小菱形条（骑士团/星典/商会）"
+      },
+      {
+        "label": "text",
+        "text": "骑士团   ·   星典图鉴   ·   星辰商会",
+        "font": "sans-serif",
+        "caption": "Crisp pale-gold Chinese sans-serif labels along the slanted तीन-rhombus strip",
+        "bbox": [
+          1148,
+          576,
+          1576,
+          624
+        ],
+        "note": "三联小菱形条文字"
+      },
+      {
+        "label": "object",
+        "caption": "Bottom-right sub-gameplay wing button 1 (nested upper-left of the giant main battle button): a sharp slanted crimson-and-gold polygon badge with a shattered-moon abyssal emblem",
+        "bbox": [
+          1016,
+          684,
+          1304,
+          836
+        ],
+        "note": "右下副玩法斜切翼1：深渊裂隙"
+      },
+      {
+        "label": "text",
+        "text": "深渊裂隙\n第12层",
+        "font": "sans-serif",
+        "caption": "Crisp white and crimson-gold bold Chinese sans-serif text inside the Abyss Rift wing button",
+        "bbox": [
+          1060,
+          716,
+          1272,
+          808
+        ],
+        "note": "深渊裂隙文字"
+      },
+      {
+        "label": "object",
+        "caption": "Bottom-right sub-gameplay wing button 2 (nested below wing 1, interlocking with the main battle button's left bevel): a sharp slanted teal-and-gold polygon badge with a starry compass rose emblem",
+        "bbox": [
+          984,
+          856,
+          1304,
+          1020
+        ],
+        "note": "右下副玩法斜切翼2：星海肉鸽远征"
+      },
+      {
+        "label": "text",
+        "text": "星海远征\nROGUE",
+        "font": "sans-serif",
+        "caption": "Crisp white and cyan-gold bold Chinese sans-serif text inside the Rogue Expedition wing button",
+        "bbox": [
+          1028,
+          888,
+          1272,
+          988
+        ],
+        "note": "星海远征文字"
+      },
+      {
+        "label": "object",
+        "caption": "Bottom-right MASSIVE dominant polygonal main gameplay combat terminal button: an oversized asymmetric hexagonal-trapezoid command module with heavy sculpted royal-gold armor filigree, a blazing cyan-and-gold rotating astrolabe vortex core on the right, chapter progress indicator, and sharp diagonal mechanical cutlines",
+        "bbox": [
+          1320,
+          668,
+          1888,
+          1044
+        ],
+        "note": "右下巨型核心主玩法终端大按钮：星门作战（斜切异形装甲星盘舱）"
+      },
+      {
+        "label": "text",
+        "text": "星门作战\n第四章 · 坠落王冠之夜",
+        "font": "serif",
+        "caption": "Huge dramatic gleaming white-and-gold Chinese serif display title on the top line with a crisp cyan-gold chapter subtitle on the second line, deep obsidian outline, inside the massive bottom-right combat terminal button",
+        "bbox": [
+          1368,
+          760,
+          1840,
+          968
+        ],
+        "note": "星门作战巨型主按钮标题与当前章节"
+      }
+    ]
+  },
+  "draftHasChanges": false,
+  "compositeStale": false,
+  "sessionCount": 0,
+  "assets": [
+    {
+      "ref": "scr_demo_anime_home/home_img/task_1/v0.png",
+      "path": "assets/0001.png",
+      "kind": "output",
+      "bytes": 3556494,
+      "sha256": "eee9db197b29d43afa6b78cc1b26ac625a24bfd231861ff1c573a67333a9c128"
+    },
+    {
+      "ref": "scr_demo_anime_home/draftlayer-home_img/ref_448cbfa837292ca8/v0.png",
+      "path": "assets/0002.png",
+      "kind": "layer",
+      "bytes": 44733,
+      "sha256": "448cbfa837292ca808ce57f8967bbb4e5bcdbef6df6365a9311ec51b212d3139"
+    },
+    {
+      "ref": "scr_demo_anime_home/draftlayer-home_img/ref_46a3ab7d8b17cf47/v0.png",
+      "path": "assets/0003.png",
+      "kind": "layer",
+      "bytes": 3854515,
+      "sha256": "46a3ab7d8b17cf47e7f976a2f359f7d19eef7cb89355cc2dbd24896aa4a78447"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_2/v0.png",
+      "path": "assets/0004.png",
+      "kind": "output",
+      "bytes": 2981452,
+      "sha256": "d1fb0a45c465064740a402f2e36141ab73db06e5e5e19c5726ef158b7da8d9dc"
+    },
+    {
+      "ref": "scr_demo_anime_home/draftlayer-home_img/ref_3ef529a83e42431e/v0.png",
+      "path": "assets/0005.png",
+      "kind": "layer",
+      "bytes": 50885,
+      "sha256": "3ef529a83e42431e447efedbeea34bcdb5c7b5b3640ee15b3ddfce3d42f60071"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_3/v1.png",
+      "path": "assets/0006.png",
+      "kind": "output",
+      "bytes": 2613328,
+      "sha256": "a07d3d2d6842a3624530d46b484cd91cf04290f58e30fd4bcd058f7787dd0d5d"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_4/v1.png",
+      "path": "assets/0007.png",
+      "kind": "output",
+      "bytes": 204223,
+      "sha256": "b54f0f8a7571dbfca3ae61ddf9de3a505bf8dfdc20a37ca51ed4d9f4da3fb404"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_5/v1.png",
+      "path": "assets/0008.png",
+      "kind": "output",
+      "bytes": 601185,
+      "sha256": "483b0f2f7615cc0109e9681ca86b06ff12c9fe3107d9e23728859f8c2ae253a0"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_6/v1.png",
+      "path": "assets/0009.png",
+      "kind": "output",
+      "bytes": 589474,
+      "sha256": "c0fe7e4e7030a89a60be12cc6f30eb32027695456c81d5415e56a972a7619ff5"
+    },
+    {
+      "ref": "scr_demo_anime_home/draftlayer-home_img/ref_70642b1fbc47f626/v0.png",
+      "path": "assets/0010.png",
+      "kind": "layer",
+      "bytes": 429867,
+      "sha256": "70642b1fbc47f62692e2221a16fd6ae58c9ee52c1f9193ddfbd73437a11e8c1d"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_7/v1.png",
+      "path": "assets/0011.png",
+      "kind": "output",
+      "bytes": 561263,
+      "sha256": "2ebe102c23547cd6777b95570f37ab709f7c801af263b0bdadf4b0c635f747bb"
+    },
+    {
+      "ref": "scr_demo_anime_home/draftlayer-home_img/ref_3f0436ecfd3460b1/v0.png",
+      "path": "assets/0012.png",
+      "kind": "layer",
+      "bytes": 101568,
+      "sha256": "3f0436ecfd3460b12f3c8eb5d19272e16d2be860398867388df2e92a63872261"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_8/v1.png",
+      "path": "assets/0013.png",
+      "kind": "output",
+      "bytes": 112974,
+      "sha256": "6d82b7c21ec13d11717cabc61d6edcc05925380d15360354ab9a6c3a3499ac96"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_9/v1.png",
+      "path": "assets/0014.png",
+      "kind": "output",
+      "bytes": 401111,
+      "sha256": "f1a3bc1fd145106fad0199467510dcd2d108020b56fd102859b562a72d77290d"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_10/v1.png",
+      "path": "assets/0015.png",
+      "kind": "output",
+      "bytes": 127964,
+      "sha256": "cb4433b6692364912a98c16e273e2d77bff03487575ce274759ebb6634ab28e6"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_11/v1.png",
+      "path": "assets/0016.png",
+      "kind": "output",
+      "bytes": 257981,
+      "sha256": "753b0911bae76d712cca841d89834e18ee44e5fd367a4c7f863dfe92272cdbc5"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_12/v1.png",
+      "path": "assets/0017.png",
+      "kind": "output",
+      "bytes": 161762,
+      "sha256": "1dd5829c5db3bd9280617b19e3adec99bf3d79b28a57c343c3ea3a77493a7570"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_13/v1.png",
+      "path": "assets/0018.png",
+      "kind": "output",
+      "bytes": 314403,
+      "sha256": "c51bab5dbf8a64aa8c2773b4119ed0750e4d78f38da2c4fb273fb53a2dca5c6e"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_14/v1.png",
+      "path": "assets/0019.png",
+      "kind": "output",
+      "bytes": 369887,
+      "sha256": "c7753852fe89cba9473242e2bcf0cd28762a4846693223031f5a9bba8a0bc042"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_15/v1.png",
+      "path": "assets/0020.png",
+      "kind": "output",
+      "bytes": 235375,
+      "sha256": "860f526008cf7658fac24ac304a133c611804d8d3f93bd301de2e2fb11bea20a"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_16/v1.png",
+      "path": "assets/0021.png",
+      "kind": "output",
+      "bytes": 526315,
+      "sha256": "c79dcd95594cc7627d1e27c9e876376bdd050808459b8e8e1300932c2f3c79e0"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_17/v1.png",
+      "path": "assets/0022.png",
+      "kind": "output",
+      "bytes": 312470,
+      "sha256": "93ff79d2f92653ba80b08d29af1e33bb6d573bc3ae28d1b52b382b648677c0d9"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_18/v1.png",
+      "path": "assets/0023.png",
+      "kind": "output",
+      "bytes": 296691,
+      "sha256": "e49497dba935d8cdae6e3285697ff144c4ffdf5b01095eb8c351c51581d8bf53"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_19/v1.png",
+      "path": "assets/0024.png",
+      "kind": "output",
+      "bytes": 337579,
+      "sha256": "467b00955cb082657c84d7d3a6ce537e7dc036e6828e9dcca2a071025969161d"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_20/v1.png",
+      "path": "assets/0025.png",
+      "kind": "output",
+      "bytes": 348492,
+      "sha256": "fcf778d3d07119de503c4440370d7331a1c095e4b48ac10080db3cd4108df9fb"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_21/v1.png",
+      "path": "assets/0026.png",
+      "kind": "output",
+      "bytes": 496322,
+      "sha256": "17e5da34eab0375af8624b3558de579759d07d4c446bd8f494fb463ac41e7b39"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_22/v1.png",
+      "path": "assets/0027.png",
+      "kind": "output",
+      "bytes": 489738,
+      "sha256": "7517d87f2dad100bd1086133c0478fc0ec464e19419301ff11b3035ae1c53cec"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_23/v1.png",
+      "path": "assets/0028.png",
+      "kind": "output",
+      "bytes": 471164,
+      "sha256": "f1a64014f8bd64d75c5356e5e011b191a86d7dd18bd9e8a71993ad65645181c0"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_24/v1.png",
+      "path": "assets/0029.png",
+      "kind": "output",
+      "bytes": 555101,
+      "sha256": "8ab0f912f1a776b72059f1695f7bd11d0757e5e7a76f5a8b1651cb80de31fe9f"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_25/v1.png",
+      "path": "assets/0030.png",
+      "kind": "output",
+      "bytes": 448343,
+      "sha256": "eb0ba0dfe63e2e04c072fa421582de0d8bf27f330182456ceaaba59617824fcb"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_26/v1.png",
+      "path": "assets/0031.png",
+      "kind": "output",
+      "bytes": 524301,
+      "sha256": "e403da7324ff66bd316b0e09e0e85b139955277a3a7d228d72eb473f74006d4b"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_27/v1.png",
+      "path": "assets/0032.png",
+      "kind": "output",
+      "bytes": 444980,
+      "sha256": "751ebf59d4aa872f9b7d8a7fe2cefa6b22bbc6d40f395892ebe2e1b97207c136"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_28/v1.png",
+      "path": "assets/0033.png",
+      "kind": "output",
+      "bytes": 471363,
+      "sha256": "9a471362489dc5500ae02c80b7b10e19aaf26b37e98627762a27bc92b95c3fd9"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_29/v1.png",
+      "path": "assets/0034.png",
+      "kind": "output",
+      "bytes": 467582,
+      "sha256": "43e036d683aafa0547a6a572f70bcfd4c67a04cd7fe6c66368fccea0619fd4a2"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_30/v1.png",
+      "path": "assets/0035.png",
+      "kind": "output",
+      "bytes": 543013,
+      "sha256": "f250f2f16d7c3cec65a89ba66a3e4f0a416e53131021ed8cf4942a581e7465dd"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_31/v1.png",
+      "path": "assets/0036.png",
+      "kind": "output",
+      "bytes": 460390,
+      "sha256": "b8d9853846f917b9ee434189402c6a64d8ca620557e917acf63e6dc8945b2ba9"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_32/v1.png",
+      "path": "assets/0037.png",
+      "kind": "output",
+      "bytes": 521779,
+      "sha256": "55491cd4c101e282bda9a714ef462e12a4965dc3ab90852ebbab7272a860443e"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_33/v1.png",
+      "path": "assets/0038.png",
+      "kind": "output",
+      "bytes": 528302,
+      "sha256": "97deac5bb639739454b0a4705aaf164ab71b9b0d9e885188fd68403af3a0fafe"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_34/v1.png",
+      "path": "assets/0039.png",
+      "kind": "output",
+      "bytes": 535325,
+      "sha256": "5f7d57c4c94cef1f6823c479d6d3e9cd3cede89f4e442e41e3055ff6aa440a3b"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_35/v1.png",
+      "path": "assets/0040.png",
+      "kind": "output",
+      "bytes": 466094,
+      "sha256": "1d86b5027e433c50d4a2edd3d76f8dbc1c469b42c222c93329d53a13f9c95a50"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_36/v1.png",
+      "path": "assets/0041.png",
+      "kind": "output",
+      "bytes": 339463,
+      "sha256": "34c8aa5ba50afdf4ac455779290eadde9f389067f6bea412f4580f8dfae1ac66"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_37/v1.png",
+      "path": "assets/0042.png",
+      "kind": "output",
+      "bytes": 366326,
+      "sha256": "9c02e1bd5ddbf42d9b865b1b26255e20edad4c251ec7601b5e00462b48fcf0eb"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_38/v1.png",
+      "path": "assets/0043.png",
+      "kind": "output",
+      "bytes": 375158,
+      "sha256": "7336232c70cb5f557da557be0de68e15c7aa5457de85c8b2fbd5288fa90af0f3"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_39/v1.png",
+      "path": "assets/0044.png",
+      "kind": "output",
+      "bytes": 393468,
+      "sha256": "fc99cefbaf31b59eb6bc885afad4c5d874569b746bf7c17fc52f8fd6c8a203ab"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_40/v1.png",
+      "path": "assets/0045.png",
+      "kind": "output",
+      "bytes": 370470,
+      "sha256": "16058693b5057e898f908045efc2089034ca996fda15beb8527082c635aa48d4"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_41/v1.png",
+      "path": "assets/0046.png",
+      "kind": "output",
+      "bytes": 361703,
+      "sha256": "d6fc7966ce45abcd57eb80d5bf7b8dfb299c7cab6fffc8f0fb0f0db946adf140"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_42/v1.png",
+      "path": "assets/0047.png",
+      "kind": "output",
+      "bytes": 368148,
+      "sha256": "be9954f97d1c3dca0f5f31289d83eb86b8f7e3bcfcb4ec3088cc364ec62e7745"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_43/v1.png",
+      "path": "assets/0048.png",
+      "kind": "output",
+      "bytes": 486073,
+      "sha256": "1bc24492604954c4cb8f418c5a31767c4d8be93c196c3868018ca6023153bdc6"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_44/v1.png",
+      "path": "assets/0049.png",
+      "kind": "output",
+      "bytes": 484729,
+      "sha256": "c0db314f06ff19161d763541300ec221527384d5e80652f8f0558ec2ee67ff3e"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_45/v1.png",
+      "path": "assets/0050.png",
+      "kind": "output",
+      "bytes": 457809,
+      "sha256": "0eed7bb0e70f8235c51f8d5daeeb39134cea59691f146dc9fca7540a99058dee"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_46/v1.png",
+      "path": "assets/0051.png",
+      "kind": "output",
+      "bytes": 531312,
+      "sha256": "965bee06acf58e05655f293790316845d93f743bd643995cd5835049534632d7"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_47/v1.png",
+      "path": "assets/0052.png",
+      "kind": "output",
+      "bytes": 664504,
+      "sha256": "f0cde160363afb39b8fced95d88a877cc65ee607750809b754608e41d9eed432"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_48/v1.png",
+      "path": "assets/0053.png",
+      "kind": "output",
+      "bytes": 468125,
+      "sha256": "8ae8589e6ea057d088aa64e828ba9c94686acfa90a12918003b8ba9bea68dca8"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_49/v1.png",
+      "path": "assets/0054.png",
+      "kind": "output",
+      "bytes": 372171,
+      "sha256": "86188d06b1cc53909e1d394092c5485eb01e58f7e57dc4863e90a122ae2fb924"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_50/v1.png",
+      "path": "assets/0055.png",
+      "kind": "output",
+      "bytes": 357581,
+      "sha256": "80e057978f9e4f6248d7f5cb673846c3948b7c9f77ce276d6c9ea619372de699"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_51/v1.png",
+      "path": "assets/0056.png",
+      "kind": "output",
+      "bytes": 208760,
+      "sha256": "e675204edb399f1ea2085ad26a6c90b025be89cc4901afe937aedd52e2e54a83"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_52/v1.png",
+      "path": "assets/0057.png",
+      "kind": "output",
+      "bytes": 311151,
+      "sha256": "b5606da8ebbd439380067d7ddc1cd1923257b560b7562c556d7eb87657431f44"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_53/v1.png",
+      "path": "assets/0058.png",
+      "kind": "output",
+      "bytes": 325935,
+      "sha256": "2f3363140306234201c2e612173d78e1e768f024e8601b2c15006204dac4f78c"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_54/v1.png",
+      "path": "assets/0059.png",
+      "kind": "output",
+      "bytes": 274684,
+      "sha256": "42fd4bffa5b1a1e5f53b6722b7e483bc6eb50f500991ed07a202bca20dab9741"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_55/v0.png",
+      "path": "assets/0060.png",
+      "kind": "output",
+      "bytes": 1838,
+      "sha256": "9896a911842786adaa677f4fe73f7a3a1fad6665fb6fd35ca274519e94e30664"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_56/v0.png",
+      "path": "assets/0061.png",
+      "kind": "output",
+      "bytes": 1546,
+      "sha256": "659aff3d900f893c39bbc43b111a78ebfdcfce0ea09855fb1db74f0d5e2347ac"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_57/v0.png",
+      "path": "assets/0062.png",
+      "kind": "output",
+      "bytes": 2467,
+      "sha256": "4e837db9b0c18ce24438be1f2734e954598b92dd63c4d1937c074dbfbd190d40"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_58/v0.png",
+      "path": "assets/0063.png",
+      "kind": "output",
+      "bytes": 2257,
+      "sha256": "e14f72c361607fce50bf342d724574fda1e20a199daab75d82ddc53373580b5e"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_59/v0.png",
+      "path": "assets/0064.png",
+      "kind": "output",
+      "bytes": 3839,
+      "sha256": "1725975ca8dcf3f0c3e20bb62206e4bb1fe9dd07ecd8fdac4ca0afbc1e832aba"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_60/v0.png",
+      "path": "assets/0065.png",
+      "kind": "output",
+      "bytes": 1257,
+      "sha256": "0ca1ac3fbba604ef18b0aaaeb5c6d589ad19d7608c02fce2b5c4b5c657655aea"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_61/v0.png",
+      "path": "assets/0066.png",
+      "kind": "output",
+      "bytes": 1678,
+      "sha256": "f1a071f0b4b1635f4eccf49a1a3d7fb47a1c8234851ed243c6a8d10d42dcbc2c"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_62/v0.png",
+      "path": "assets/0067.png",
+      "kind": "output",
+      "bytes": 1237,
+      "sha256": "83d37371d1c3286131cd551b5cc2fc5b77c03dda7420efc7572089554eb0e6f2"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_64/v1.png",
+      "path": "assets/0068.png",
+      "kind": "output",
+      "bytes": 592563,
+      "sha256": "1b8b41c70a36835c0a554bcd460ce44ef10bcda40ef4ae12bd13732b4ea4fb02"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_68/v1.png",
+      "path": "assets/0069.png",
+      "kind": "output",
+      "bytes": 118229,
+      "sha256": "161dfc070c12dc41c69461721246cdc0afa4316848734b5c7d1db2d5334f3dbf"
+    },
+    {
+      "ref": "scr_demo_anime_home/home_img/task_72/v1.png",
+      "path": "assets/0070.png",
+      "kind": "output",
+      "bytes": 523220,
+      "sha256": "6b7503f6542c9987f4e3177bd56ef1e2b6db38b8d5b8b896e23e73d9d6b9525e"
+    }
+  ]
+}

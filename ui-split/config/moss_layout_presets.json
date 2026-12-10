@@ -1,0 +1,68 @@
+{
+  "styles": [
+    { "value": "mono", "label": "黑白网点", "meta": ["comic", "multi_panel", "digital_painting", "monochrome"], "phrase": "High-taste, black and white vertical 2D manga comic, black ink on white paper, grey screentone dots only, zero colour." },
+    { "value": "color", "label": "彩色漫画", "meta": ["comic", "multi_panel", "digital_painting", "full color"], "phrase": "High-taste, fully colored vertical 2D digital painting comic, clean ink lineart with soft muted colouring." },
+    { "value": "sketch", "label": "线稿", "meta": ["comic", "multi_panel", "lineart", "monochrome"], "phrase": "High-taste, vertical 2D manga lineart, black ink lines only on white paper, no tone, no colour." },
+    { "value": "anime-cel", "label": "赛璐璐动画", "meta": ["anime", "cel shading", "clean lineart"], "phrase": "Modern anime style with clean cel shading, crisp lineart and flat colour areas." },
+    { "value": "shojo", "label": "少女漫画", "meta": ["comic", "shojo", "screentone"], "phrase": "Shojo manga style with delicate lines, large expressive eyes, flowers and sparkling screentones." },
+    { "value": "shonen", "label": "少年漫画", "meta": ["comic", "shonen", "dynamic"], "phrase": "Shonen manga style with bold dynamic lines, strong hatching and an action-driven composition." },
+    { "value": "western", "label": "欧美漫画", "meta": ["comic", "western", "bold ink"], "phrase": "Western comic book style with bold inks, ben-day dot shading and dramatic contrast." },
+    { "value": "noir", "label": "黑色电影", "meta": ["noir", "monochrome", "high contrast"], "phrase": "High-contrast noir style, deep blacks, harsh diagonal shadows and moody low-key lighting." },
+    { "value": "watercolor", "label": "水彩", "meta": ["illustration", "watercolor"], "phrase": "Soft watercolour illustration with loose edges, translucent washes and visible paper grain." },
+    { "value": "ink-wash", "label": "水墨", "meta": ["ink wash", "traditional", "monochrome"], "phrase": "Chinese ink wash painting (sumi-e), flowing black ink gradients on rice paper, generous negative space." },
+    { "value": "ukiyo-e", "label": "浮世绘", "meta": ["woodblock print", "traditional"], "phrase": "Ukiyo-e woodblock print style with flat colour planes, bold outlines and stylised waves and clouds." },
+    { "value": "painterly", "label": "厚涂", "meta": ["digital painting", "painterly"], "phrase": "Painterly digital illustration with visible brush strokes, rich impasto texture and dramatic lighting." },
+    { "value": "pixel", "label": "像素风", "meta": ["pixel art", "retro"], "phrase": "Pixel art style with a limited colour palette, crisp pixel edges and subtle dithering." },
+    { "value": "flat", "label": "极简扁平", "meta": ["flat", "minimalist", "vector"], "phrase": "Minimalist flat illustration with clean geometric vector shapes and a restrained colour palette." },
+    { "value": "chibi", "label": "Q版", "meta": ["chibi", "cute"], "phrase": "Chibi super-deformed style with oversized heads, tiny bodies and rounded simple features." },
+    { "value": "retro-print", "label": "复古印刷", "meta": ["vintage", "print", "halftone"], "phrase": "Vintage print style with halftone texture, slightly misregistered colours and aged paper feel." }
+  ],
+  "shapes": [
+    { "value": "rect", "label": "矩形", "phrase": "rectangular panel" },
+    { "value": "slant-top", "label": "斜切上边", "phrase": "panel with a slanted top edge" },
+    { "value": "slant-side", "label": "斜切侧边", "phrase": "panel with a slanted side edge" },
+    { "value": "bleed-top", "label": "出血·上", "phrase": "panel bleeding off the top edge, no border", "bleed": true },
+    { "value": "bleed-bottom", "label": "出血·下", "phrase": "panel bleeding off the bottom edge, no border", "bleed": true },
+    { "value": "bleed-left", "label": "出血·左", "phrase": "panel bleeding off the left edge, no border", "bleed": true },
+    { "value": "bleed-right", "label": "出血·右", "phrase": "panel bleeding off the right edge, no border", "bleed": true },
+    { "value": "bleed-all", "label": "满版", "phrase": "full-bleed panel, no border", "bleed": true },
+    { "value": "circle", "label": "圆形", "phrase": "circular panel" }
+  ],
+  "frames": [
+    { "value": "border", "label": "描边", "phrase": "crisp black panel border" },
+    { "value": "none", "label": "无边", "phrase": "no border" },
+    { "value": "thick", "label": "粗边", "phrase": "heavy black panel border" }
+  ],
+  "cameras": [
+    { "value": "eye", "label": "平视", "phrase": "eye-level shot" },
+    { "value": "high", "label": "俯视", "phrase": "high-angle shot looking down" },
+    { "value": "low", "label": "仰视", "phrase": "low-angle shot looking up" },
+    { "value": "wide", "label": "全景", "phrase": "wide establishing shot" },
+    { "value": "medium", "label": "中景", "phrase": "medium shot" },
+    { "value": "close", "label": "特写", "phrase": "close-up" },
+    { "value": "xclose", "label": "大特写", "phrase": "extreme close-up" },
+    { "value": "ots", "label": "过肩", "phrase": "over-the-shoulder shot" },
+    { "value": "dutch", "label": "荷兰角", "phrase": "dutch angle with a tilted horizon" }
+  ],
+  "bubbles": [
+    { "value": "speech", "label": "对话", "phrase": "white oval speech bubble, thin black outline" },
+    { "value": "speech-notail", "label": "对话·无指向", "phrase": "white oval speech bubble, thin black outline, no tail, no point, round bubbles" },
+    { "value": "shout", "label": "喊叫", "phrase": "jagged spiky speech bubble" },
+    { "value": "whisper", "label": "小声", "phrase": "small round white speech bubble, tail of tiny circles" },
+    { "value": "tremble", "label": "颤抖", "phrase": "white speech bubble with a shaky wavy outline" },
+    { "value": "thought", "label": "内心", "phrase": "white cloud-shaped thought bubble, scalloped edge" },
+    { "value": "heart", "label": "心之声", "phrase": "speech bubble with a dashed outline" },
+    { "value": "narration", "label": "旁白·白框", "phrase": "narration in a plain white rectangular box with a thin black border" },
+    { "value": "narration-bare", "label": "旁白·裸字", "phrase": "narration printed directly on the artwork, no box, thin white outline" },
+    { "value": "sfx", "label": "拟声词", "phrase": "hand-lettered sound effect, bold brush strokes, no bubble" }
+  ],
+  "snippets": {
+    "panelCount": "The page is divided into {n} {panels}. {order}",
+    "readingOrder": "Panels are read RIGHT TO LEFT, top to bottom.",
+    "textLock": "This page has exactly {panels} panel(s) and exactly {texts} text element(s). Render ONLY the text listed below, with the exact wording given. Do NOT invent any additional dialogue, speech bubble, caption, sound effect or lettering, and do not fill empty space with text — any text that is not listed is an error.",
+    "bubbleRule": "Dialogue uses white speech bubbles with tails, thoughts use white cloud bubbles with no tail, and narration sits in a small plain white rectangular caption box. Every bubble and caption box stays INSIDE one panel and never crosses a panel border.",
+    "noLettering": "This page contains NO lettering at all: no speech bubbles, no captions, no sound effects, no text of any kind.",
+    "textVertical": "vertical lettering, columns read right to left",
+    "textHorizontal": "horizontal lettering"
+  }
+}

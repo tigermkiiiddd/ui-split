@@ -1,0 +1,4527 @@
+{
+  "jobs": [
+    {
+      "jobId": "uis_demo_anime_home",
+      "screenId": "demo_anime_home",
+      "sourceVersionKey": "ver_demo_anime_home",
+      "baseLayerId": "L2",
+      "workingBaseBackupJson": "{\"id\":\"L2\",\"kind\":\"pixel\",\"name\":\"工作底图\",\"url\":\"draft-blob:46a3ab7d8b17cf47\",\"srcW\":1936,\"srcH\":1088,\"x\":0,\"y\":0,\"w\":1936,\"h\":1088,\"opacity\":1,\"visible\":true,\"role\":\"split-working-base\",\"edited\":true,\"sourceUrl\":\"/api/gen?id=scr_demo_anime_home/home_img/task_2/v0.png\",\"hasMask\":true,\"locked\":true,\"maskUrl\":\"draft-blob:3ef529a83e42431e\",\"maskDisabled\":true}",
+      "workingBaseBackupIndex": 1,
+      "workingBaseRestoredAt": "",
+      "committedVariantId": "",
+      "status": "running",
+      "stagesDeclared": [
+        "omission_check",
+        "align",
+        "layering"
+      ],
+      "routeStart": "generated",
+      "costConfirmation": "",
+      "sessionId": "",
+      "restartConfirmation": "",
+      "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+      "sourceW": 1936,
+      "sourceH": 1088,
+      "elements": [
+        {
+          "id": "e01",
+          "name": "第12层图片字（原 e66）",
+          "category": "art_text",
+          "bbox": {
+            "x": 1116,
+            "y": 788,
+            "w": 125,
+            "h": 38
+          },
+          "text": "第12层",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_54",
+              "variantId": "scr_demo_anime_home/home_img/task_54/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1116,
+                "y": 788,
+                "w": 125,
+                "h": 38
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T13:02:18.4498392Z",
+              "at": "2026-11-15T12:59:39.6982750Z",
+              "note": "抠出【红色月蚀按钮下方的完整白色图片字「第12层」；只保留文字笔画与原有淡色字面效果，不要按钮底纹、边框、徽记或星纹】；移除背景和所有外部遮挡物；保持原有位置、…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1108,
+              "y": 785,
+              "w": 102,
+              "h": 37
+            },
+            "at": "2026-11-15T13:03:06.2570853Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_54",
+            "variantId": "scr_demo_anime_home/home_img/task_54/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1116,
+              "y": 788,
+              "w": 125,
+              "h": 38
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T13:02:18.4498392Z",
+            "at": "2026-11-15T12:59:39.6982750Z",
+            "note": "抠出【红色月蚀按钮下方的完整白色图片字「第12层」；只保留文字笔画与原有淡色字面效果，不要按钮底纹、边框、徽记或星纹】；移除背景和所有外部遮挡物；保持原有位置、…"
+          }
+        },
+        {
+          "id": "e02",
+          "name": "深渊裂隙图片字（原 e65）",
+          "category": "art_text",
+          "bbox": {
+            "x": 1050,
+            "y": 723,
+            "w": 251,
+            "h": 64
+          },
+          "text": "深渊裂隙",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_53",
+              "variantId": "scr_demo_anime_home/home_img/task_53/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1050,
+                "y": 723,
+                "w": 251,
+                "h": 64
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T13:04:04.7541744Z",
+              "at": "2026-11-15T13:01:39.6948352Z",
+              "note": "抠出【红色月蚀按钮上的完整图片字「深渊裂隙」；只保留四个汉字的全部笔画和原有红白发光字面，不要按钮底板、徽记、边框或星纹】；移除背景和所有外部遮挡物；保持原有位…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1070,
+              "y": 721,
+              "w": 215,
+              "h": 69
+            },
+            "at": "2026-11-15T13:05:19.6060251Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_53",
+            "variantId": "scr_demo_anime_home/home_img/task_53/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1050,
+              "y": 723,
+              "w": 251,
+              "h": 64
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T13:04:04.7541744Z",
+            "at": "2026-11-15T13:01:39.6948352Z",
+            "note": "抠出【红色月蚀按钮上的完整图片字「深渊裂隙」；只保留四个汉字的全部笔画和原有红白发光字面，不要按钮底板、徽记、边框或星纹】；移除背景和所有外部遮挡物；保持原有位…"
+          }
+        },
+        {
+          "id": "e03",
+          "name": "深渊裂隙红色副玩法按钮（原 e63）",
+          "category": "panel",
+          "bbox": {
+            "x": 1016,
+            "y": 647,
+            "w": 348,
+            "h": 193
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 40,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_48",
+              "variantId": "scr_demo_anime_home/home_img/task_48/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1014,
+                "y": 663,
+                "w": 348,
+                "h": 193
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": 1.1,
+              "cutoutCropExpand": 1.1,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T13:40:41.1405014Z",
+              "at": "2026-11-15T13:34:58.3699919Z",
+              "note": "抠出【红色「深渊裂隙」副玩法按钮本体：只要按钮自身的红黑斜切面板、月蚀徽记、按钮内红色星纹和金色外框；不要任何按钮外的云海、头发、右侧黄金主按钮边框或下方青色按…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1005,
+              "y": 645,
+              "w": 356,
+              "h": 202
+            },
+            "at": "2026-11-15T13:42:22.1776735Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_48",
+            "variantId": "scr_demo_anime_home/home_img/task_48/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1014,
+              "y": 663,
+              "w": 348,
+              "h": 193
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": 1.1,
+            "cutoutCropExpand": 1.1,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T13:40:41.1405014Z",
+            "at": "2026-11-15T13:34:58.3699919Z",
+            "note": "抠出【红色「深渊裂隙」副玩法按钮本体：只要按钮自身的红黑斜切面板、月蚀徽记、按钮内红色星纹和金色外框；不要任何按钮外的云海、头发、右侧黄金主按钮边框或下方青色按…"
+          }
+        },
+        {
+          "id": "e04",
+          "name": "星海远征与英文副标题图片字（原 e69）",
+          "category": "art_text",
+          "bbox": {
+            "x": 1017,
+            "y": 916,
+            "w": 274,
+            "h": 94
+          },
+          "text": "星海远征\nROGUE",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_50",
+              "variantId": "scr_demo_anime_home/home_img/task_50/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1017,
+                "y": 916,
+                "w": 274,
+                "h": 94
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T13:17:41.2390862Z",
+              "at": "2026-11-15T13:15:09.8341445Z",
+              "note": "抠出【青色星海远征按钮上的两行完整图片字「星海远征」与「ROGUE」；两行文字都要完整保留，含原有白青色发光字面，不要青色底板、星罗盘、金色边框或背景】；移除背…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1034,
+              "y": 901,
+              "w": 236,
+              "h": 103
+            },
+            "at": "2026-11-15T13:18:47.3243467Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_50",
+            "variantId": "scr_demo_anime_home/home_img/task_50/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1017,
+              "y": 916,
+              "w": 274,
+              "h": 94
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T13:17:41.2390862Z",
+            "at": "2026-11-15T13:15:09.8341445Z",
+            "note": "抠出【青色星海远征按钮上的两行完整图片字「星海远征」与「ROGUE」；两行文字都要完整保留，含原有白青色发光字面，不要青色底板、星罗盘、金色边框或背景】；移除背…"
+          }
+        },
+        {
+          "id": "e05",
+          "name": "星海远征青色副玩法按钮（原 e67）",
+          "category": "panel",
+          "bbox": {
+            "x": 982,
+            "y": 848,
+            "w": 374,
+            "h": 190
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 40,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_49",
+              "variantId": "scr_demo_anime_home/home_img/task_49/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 982,
+                "y": 848,
+                "w": 374,
+                "h": 190
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T19:34:29.9210419Z",
+              "note": "抠出完整的青色斜切 UI 按钮底板，输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 972,
+              "y": 836,
+              "w": 391,
+              "h": 206
+            },
+            "at": "2026-11-15T13:23:25.4473302Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_49",
+            "variantId": "scr_demo_anime_home/home_img/task_49/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 982,
+              "y": 848,
+              "w": 374,
+              "h": 190
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T19:34:29.9210419Z",
+            "note": "抠出完整的青色斜切 UI 按钮底板，输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e06",
+          "name": "星门作战主标题图片字（原 e73）",
+          "category": "art_text",
+          "bbox": {
+            "x": 1380,
+            "y": 785,
+            "w": 470,
+            "h": 125
+          },
+          "text": "星门作战",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_52",
+              "variantId": "scr_demo_anime_home/home_img/task_52/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1380,
+                "y": 785,
+                "w": 470,
+                "h": 125
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T13:04:04.7543062Z",
+              "at": "2026-11-15T13:01:39.6948352Z",
+              "note": "抠出【黄金星盘主按钮上的完整图片字「星门作战」；只保留四个汉字的全部笔画、金色描边和原有发光字面，不要黑金底板、星盘、青色横线、边框或背景】；移除背景和所有外部…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1378,
+              "y": 775,
+              "w": 478,
+              "h": 142
+            },
+            "at": "2026-11-15T13:05:56.0030447Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_52",
+            "variantId": "scr_demo_anime_home/home_img/task_52/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1380,
+              "y": 785,
+              "w": 470,
+              "h": 125
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T13:04:04.7543062Z",
+            "at": "2026-11-15T13:01:39.6948352Z",
+            "note": "抠出【黄金星盘主按钮上的完整图片字「星门作战」；只保留四个汉字的全部笔画、金色描边和原有发光字面，不要黑金底板、星盘、青色横线、边框或背景】；移除背景和所有外部…"
+          }
+        },
+        {
+          "id": "e07",
+          "name": "第四章副标题图片字（原 e74）",
+          "category": "art_text",
+          "bbox": {
+            "x": 1437,
+            "y": 920,
+            "w": 370,
+            "h": 48
+          },
+          "text": "第四章 · 坠落王冠之夜",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_51",
+              "variantId": "scr_demo_anime_home/home_img/task_51/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1437,
+                "y": 920,
+                "w": 370,
+                "h": 48
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T13:04:04.7543471Z",
+              "at": "2026-11-15T13:01:39.6948352Z",
+              "note": "抠出【黄金星盘主按钮下方完整的一行图片字「第四章 · 坠落王冠之夜」；保留整行汉字、间隔点和原有金色字面效果，不要青色横线、主按钮底板或星盘背景】；移除背景和所…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1436,
+              "y": 913,
+              "w": 353,
+              "h": 53
+            },
+            "at": "2026-11-15T13:05:56.4664592Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_51",
+            "variantId": "scr_demo_anime_home/home_img/task_51/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1437,
+              "y": 920,
+              "w": 370,
+              "h": 48
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T13:04:04.7543471Z",
+            "at": "2026-11-15T13:01:39.6948352Z",
+            "note": "抠出【黄金星盘主按钮下方完整的一行图片字「第四章 · 坠落王冠之夜」；保留整行汉字、间隔点和原有金色字面效果，不要青色横线、主按钮底板或星盘背景】；移除背景和所…"
+          }
+        },
+        {
+          "id": "e08",
+          "name": "星门作战黄金主按钮（原 e71）",
+          "category": "panel",
+          "bbox": {
+            "x": 1286,
+            "y": 658,
+            "w": 634,
+            "h": 397
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 30,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_47",
+              "variantId": "scr_demo_anime_home/home_img/task_47/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1286,
+                "y": 658,
+                "w": 634,
+                "h": 397
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T13:52:53.7988395Z",
+              "at": "2026-11-15T13:47:31.9681966Z",
+              "note": "抠出【画面右下方唯一一块大型黑金斜切面板：连续的深色面板、完整金色外轮廓、中央圆形星轨光环、左端金色菱形饰件和青色横线】；只保留这一个连续黑金物体的真实轮廓，外…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1255,
+              "y": 660,
+              "w": 681,
+              "h": 398
+            },
+            "at": "2026-11-15T14:00:51.6283587Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_47",
+            "variantId": "scr_demo_anime_home/home_img/task_47/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1286,
+              "y": 658,
+              "w": 634,
+              "h": 397
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T13:52:53.7988395Z",
+            "at": "2026-11-15T13:47:31.9681966Z",
+            "note": "抠出【画面右下方唯一一块大型黑金斜切面板：连续的深色面板、完整金色外轮廓、中央圆形星轨光环、左端金色菱形饰件和青色横线】；只保留这一个连续黑金物体的真实轮廓，外…"
+          }
+        },
+        {
+          "id": "e09",
+          "name": "星象神殿云海背景",
+          "category": "other",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "w": 1936,
+            "h": 1088
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 0,
+          "state": "todo",
+          "attempts": [],
+          "accepted": null,
+          "abandonReason": null,
+          "lastAttempt": null
+        },
+        {
+          "id": "e10",
+          "name": "星象魔女艾丝特拉主立绘（连同背后黄金黄道星盘法环整体提取）",
+          "category": "character",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "w": 1066,
+            "h": 1088
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 10,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_3",
+              "variantId": "scr_demo_anime_home/home_img/task_3/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 0,
+                "y": 0,
+                "w": 1066,
+                "h": 1088
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T18:02:08.4249572Z",
+              "note": "抠出星象魔女完整立绘和背后的黄金黄道星盘法环，输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1081,
+              "h": 1088
+            },
+            "at": "2026-11-15T18:02:44.5815237Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_3",
+            "variantId": "scr_demo_anime_home/home_img/task_3/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 0,
+              "y": 0,
+              "w": 1066,
+              "h": 1088
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T18:02:08.4249572Z",
+            "note": "抠出星象魔女完整立绘和背后的黄金黄道星盘法环，输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e12",
+          "name": "银发头像与八角框整体",
+          "category": "avatar",
+          "bbox": {
+            "x": 28,
+            "y": 18,
+            "w": 130,
+            "h": 124
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 31,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_5",
+              "variantId": "scr_demo_anime_home/home_img/task_5/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 28,
+                "y": 18,
+                "w": 130,
+                "h": 124
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T16:25:54.7113127Z",
+              "note": "抠出银发头像、八角头像框和头像框阴影的整体，输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 22,
+              "y": 13,
+              "w": 138,
+              "h": 136
+            },
+            "at": "2026-11-15T16:26:10.9550945Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_5",
+            "variantId": "scr_demo_anime_home/home_img/task_5/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 28,
+              "y": 18,
+              "w": 130,
+              "h": 124
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T16:25:54.7113127Z",
+            "note": "抠出银发头像、八角头像框和头像框阴影的整体，输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e13",
+          "name": "玩家信息铭牌底板",
+          "category": "panel",
+          "bbox": {
+            "x": 69,
+            "y": 28,
+            "w": 458,
+            "h": 104
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_4",
+              "variantId": "scr_demo_anime_home/home_img/task_4/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 69,
+                "y": 28,
+                "w": 458,
+                "h": 104
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T17:33:40.3502979Z",
+              "note": "抠出半透明黑色横向底板，输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 60,
+              "y": 25,
+              "w": 474,
+              "h": 117
+            },
+            "at": "2026-11-15T17:34:36.4287317Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_4",
+            "variantId": "scr_demo_anime_home/home_img/task_4/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 69,
+              "y": 28,
+              "w": 458,
+              "h": 104
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T17:33:40.3502979Z",
+            "note": "抠出半透明黑色横向底板，输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e14",
+          "name": "玩家等级与称号文字 Lv.68 星穹观测者",
+          "category": "art_text",
+          "bbox": {
+            "x": 164,
+            "y": 38,
+            "w": 130,
+            "h": 44
+          },
+          "text": "Lv.68",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_17",
+              "variantId": "scr_demo_anime_home/home_img/task_17/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 164,
+                "y": 38,
+                "w": 130,
+                "h": 44
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:04:10.1941722Z",
+              "note": "抠出图片字「Lv.68」，输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 161,
+              "y": 36,
+              "w": 126,
+              "h": 50
+            },
+            "at": "2026-11-15T15:04:20.4769823Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_17",
+            "variantId": "scr_demo_anime_home/home_img/task_17/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 164,
+              "y": 38,
+              "w": 130,
+              "h": 44
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:04:10.1941722Z",
+            "note": "抠出图片字「Lv.68」，输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e15",
+          "name": "玩家 UID 文字",
+          "category": "text",
+          "bbox": {
+            "x": 158,
+            "y": 96,
+            "w": 186,
+            "h": 31
+          },
+          "text": "UID 800492173",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "edit",
+              "taskId": "task_63",
+              "variantId": null,
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": {
+                "x": 160,
+                "y": 96,
+                "w": 186,
+                "h": 31
+              },
+              "shape": "rect",
+              "maskGrowPx": null,
+              "frameAtSubmit": null,
+              "shapeAtSubmit": null,
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:06:11.9333955Z",
+              "note": "移除"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": null,
+            "at": "",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "edit",
+            "taskId": "task_63",
+            "variantId": null,
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": {
+              "x": 160,
+              "y": 96,
+              "w": 186,
+              "h": 31
+            },
+            "shape": "rect",
+            "maskGrowPx": null,
+            "frameAtSubmit": null,
+            "shapeAtSubmit": null,
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:06:11.9333955Z",
+            "note": "移除"
+          }
+        },
+        {
+          "id": "e17",
+          "name": "经验条青色填充",
+          "category": "ui",
+          "bbox": {
+            "x": 165,
+            "y": 86,
+            "w": 330,
+            "h": 15
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 41,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_10",
+              "variantId": "scr_demo_anime_home/home_img/task_10/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 165,
+                "y": 86,
+                "w": 330,
+                "h": 15
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:33:38.4561872Z",
+              "note": "抠出青色经验条填充，输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 154,
+              "y": 79,
+              "w": 354,
+              "h": 26
+            },
+            "at": "2026-11-15T15:34:16.5511341Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_10",
+            "variantId": "scr_demo_anime_home/home_img/task_10/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 165,
+              "y": 86,
+              "w": 330,
+              "h": 15
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:33:38.4561872Z",
+            "note": "抠出青色经验条填充，输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e18",
+          "name": "签到圆形按钮底",
+          "category": "ui",
+          "bbox": {
+            "x": 40,
+            "y": 160,
+            "w": 56,
+            "h": 58
+          },
+          "text": null,
+          "shape": "ellipse",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_32",
+              "variantId": "scr_demo_anime_home/home_img/task_32/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 40,
+                "y": 160,
+                "w": 56,
+                "h": 58
+              },
+              "shapeAtSubmit": "ellipse",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:13:18.1075941Z",
+              "note": "抠出【左上签到入口的完整圆形按钮底板】；只保留这一个圆形底板、外圈、边缘和底板自身纹理；不要中央日历图标、不要周围背景；沿圆形外轮廓输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 33,
+              "y": 151,
+              "w": 67,
+              "h": 75
+            },
+            "at": "2026-11-15T14:13:52.5649923Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_32",
+            "variantId": "scr_demo_anime_home/home_img/task_32/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 40,
+              "y": 160,
+              "w": 56,
+              "h": 58
+            },
+            "shapeAtSubmit": "ellipse",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:13:18.1075941Z",
+            "note": "抠出【左上签到入口的完整圆形按钮底板】；只保留这一个圆形底板、外圈、边缘和底板自身纹理；不要中央日历图标、不要周围背景；沿圆形外轮廓输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e19",
+          "name": "签到日历图标",
+          "category": "icon",
+          "bbox": {
+            "x": 52,
+            "y": 170,
+            "w": 32,
+            "h": 34
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 30,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_34",
+              "variantId": "scr_demo_anime_home/home_img/task_34/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 52,
+                "y": 170,
+                "w": 32,
+                "h": 34
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:10:26.5176077Z",
+              "note": "抠出【签到圆形按钮中央的白色日历图标】；只保留日历图标自身的白色线条、填充和细节，沿图标真实轮廓输出透明背景PNG；不要圆形按钮底板、外圈、阴影或周围背景。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 47,
+              "y": 164,
+              "w": 45,
+              "h": 49
+            },
+            "at": "2026-11-15T14:11:45.6276618Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_34",
+            "variantId": "scr_demo_anime_home/home_img/task_34/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 52,
+              "y": 170,
+              "w": 32,
+              "h": 34
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:10:26.5176077Z",
+            "note": "抠出【签到圆形按钮中央的白色日历图标】；只保留日历图标自身的白色线条、填充和细节，沿图标真实轮廓输出透明背景PNG；不要圆形按钮底板、外圈、阴影或周围背景。"
+          }
+        },
+        {
+          "id": "e20",
+          "name": "邮件圆形按钮底",
+          "category": "ui",
+          "bbox": {
+            "x": 108,
+            "y": 160,
+            "w": 56,
+            "h": 58
+          },
+          "text": null,
+          "shape": "ellipse",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_16",
+              "variantId": "scr_demo_anime_home/home_img/task_16/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 108,
+                "y": 160,
+                "w": 56,
+                "h": 58
+              },
+              "shapeAtSubmit": "ellipse",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:24:17.4247575Z",
+              "note": "抠出【邮件入口的完整圆形按钮底板及自然投影】；输出带阴影的透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 104,
+              "y": 156,
+              "w": 64,
+              "h": 72
+            },
+            "at": "2026-11-15T15:25:31.6799351Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_16",
+            "variantId": "scr_demo_anime_home/home_img/task_16/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 108,
+              "y": 160,
+              "w": 56,
+              "h": 58
+            },
+            "shapeAtSubmit": "ellipse",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:24:17.4247575Z",
+            "note": "抠出【邮件入口的完整圆形按钮底板及自然投影】；输出带阴影的透明背景PNG。"
+          }
+        },
+        {
+          "id": "e21",
+          "name": "火漆邮件图标",
+          "category": "icon",
+          "bbox": {
+            "x": 118,
+            "y": 171,
+            "w": 36,
+            "h": 31
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 30,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_29",
+              "variantId": "scr_demo_anime_home/home_img/task_29/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 118,
+                "y": 171,
+                "w": 36,
+                "h": 31
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:13:59.1579361Z",
+              "note": "抠出【邮件圆形按钮中央的火漆信封图标】；只保留这个图标自身的白色/浅色火漆与信封细节，沿真实轮廓输出透明背景PNG；不要邮件圆形底板、不要周围背景；原图没有红色…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 113,
+              "y": 168,
+              "w": 48,
+              "h": 42
+            },
+            "at": "2026-11-15T14:14:12.7455139Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_29",
+            "variantId": "scr_demo_anime_home/home_img/task_29/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 118,
+              "y": 171,
+              "w": 36,
+              "h": 31
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:13:59.1579361Z",
+            "note": "抠出【邮件圆形按钮中央的火漆信封图标】；只保留这个图标自身的白色/浅色火漆与信封细节，沿真实轮廓输出透明背景PNG；不要邮件圆形底板、不要周围背景；原图没有红色…"
+          }
+        },
+        {
+          "id": "e22",
+          "name": "邮件红色未读点",
+          "category": "ui",
+          "bbox": {
+            "x": 3,
+            "y": 138,
+            "w": 27,
+            "h": 27
+          },
+          "text": null,
+          "shape": "ellipse",
+          "z": 40,
+          "state": "abandoned",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_64",
+              "variantId": "scr_demo_anime_home/home_img/task_64/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 145,
+                "y": 153,
+                "w": 27,
+                "h": 27
+              },
+              "shapeAtSubmit": "ellipse",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": false,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:10:26.5176077Z",
+              "note": "抠出【邮件按钮右上方的红色圆形未读点】；只保留这个小红圆点及其自身边缘效果，输出透明背景PNG；不要邮件圆形底板、信封图标或背景。"
+            }
+          ],
+          "accepted": null,
+          "abandonReason": "用户确认原图没有邮件红点，e22 是误识别元素，停止处理。",
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_64",
+            "variantId": "scr_demo_anime_home/home_img/task_64/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 145,
+              "y": 153,
+              "w": 27,
+              "h": 27
+            },
+            "shapeAtSubmit": "ellipse",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": false,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:10:26.5176077Z",
+            "note": "抠出【邮件按钮右上方的红色圆形未读点】；只保留这个小红圆点及其自身边缘效果，输出透明背景PNG；不要邮件圆形底板、信封图标或背景。"
+          }
+        },
+        {
+          "id": "e23",
+          "name": "公告圆形按钮底",
+          "category": "ui",
+          "bbox": {
+            "x": 176,
+            "y": 160,
+            "w": 56,
+            "h": 58
+          },
+          "text": null,
+          "shape": "ellipse",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_31",
+              "variantId": "scr_demo_anime_home/home_img/task_31/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 176,
+                "y": 160,
+                "w": 56,
+                "h": 58
+              },
+              "shapeAtSubmit": "ellipse",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:13:18.1075941Z",
+              "note": "抠出【公告入口的完整圆形按钮底板】；只保留这一个圆形底板、外圈、边缘和底板自身纹理；不要中央喇叭图标、不要周围背景；沿圆形外轮廓输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 171,
+              "y": 152,
+              "w": 66,
+              "h": 75
+            },
+            "at": "2026-11-15T14:13:54.2536603Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_31",
+            "variantId": "scr_demo_anime_home/home_img/task_31/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 176,
+              "y": 160,
+              "w": 56,
+              "h": 58
+            },
+            "shapeAtSubmit": "ellipse",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:13:18.1075941Z",
+            "note": "抠出【公告入口的完整圆形按钮底板】；只保留这一个圆形底板、外圈、边缘和底板自身纹理；不要中央喇叭图标、不要周围背景；沿圆形外轮廓输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e24",
+          "name": "公告喇叭图标",
+          "category": "icon",
+          "bbox": {
+            "x": 188,
+            "y": 170,
+            "w": 34,
+            "h": 36
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 30,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_46",
+              "variantId": "scr_demo_anime_home/home_img/task_46/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 188,
+                "y": 170,
+                "w": 34,
+                "h": 36
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T14:06:52.2277192Z",
+              "at": "2026-11-15T14:05:11.9957102Z",
+              "note": "抠出【公告圆形按钮中的白色喇叭图标】；只保留喇叭图标，不要圆形按钮底板或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 175,
+              "y": 152,
+              "w": 61,
+              "h": 74
+            },
+            "at": "2026-11-15T14:06:20.0375517Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_46",
+            "variantId": "scr_demo_anime_home/home_img/task_46/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 188,
+              "y": 170,
+              "w": 34,
+              "h": 36
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T14:06:52.2277192Z",
+            "at": "2026-11-15T14:05:11.9957102Z",
+            "note": "抠出【公告圆形按钮中的白色喇叭图标】；只保留喇叭图标，不要圆形按钮底板或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e25",
+          "name": "拍照圆形按钮底",
+          "category": "ui",
+          "bbox": {
+            "x": 244,
+            "y": 160,
+            "w": 56,
+            "h": 58
+          },
+          "text": null,
+          "shape": "ellipse",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_30",
+              "variantId": "scr_demo_anime_home/home_img/task_30/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 244,
+                "y": 160,
+                "w": 56,
+                "h": 58
+              },
+              "shapeAtSubmit": "ellipse",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:13:18.1075941Z",
+              "note": "抠出【拍照入口的完整圆形按钮底板】；只保留这一个圆形底板、外圈、边缘和底板自身纹理；不要中央相机图标、不要周围背景；沿圆形外轮廓输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 239,
+              "y": 151,
+              "w": 73,
+              "h": 76
+            },
+            "at": "2026-11-15T14:13:55.1835035Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_30",
+            "variantId": "scr_demo_anime_home/home_img/task_30/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 244,
+              "y": 160,
+              "w": 56,
+              "h": 58
+            },
+            "shapeAtSubmit": "ellipse",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:13:18.1075941Z",
+            "note": "抠出【拍照入口的完整圆形按钮底板】；只保留这一个圆形底板、外圈、边缘和底板自身纹理；不要中央相机图标、不要周围背景；沿圆形外轮廓输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e26",
+          "name": "拍照相机图标",
+          "category": "icon",
+          "bbox": {
+            "x": 255,
+            "y": 171,
+            "w": 34,
+            "h": 34
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 30,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_33",
+              "variantId": "scr_demo_anime_home/home_img/task_33/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 255,
+                "y": 171,
+                "w": 34,
+                "h": 34
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:10:26.5176077Z",
+              "note": "抠出【拍照圆形按钮中央的白色相机图标】；只保留相机图标自身的白色线条、填充和细节，沿真实轮廓输出透明背景PNG；不要圆形按钮底板、外圈、阴影或背景。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 247,
+              "y": 166,
+              "w": 53,
+              "h": 45
+            },
+            "at": "2026-11-15T14:11:47.9730992Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_33",
+            "variantId": "scr_demo_anime_home/home_img/task_33/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 255,
+              "y": 171,
+              "w": 34,
+              "h": 34
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:10:26.5176077Z",
+            "note": "抠出【拍照圆形按钮中央的白色相机图标】；只保留相机图标自身的白色线条、填充和细节，沿真实轮廓输出透明背景PNG；不要圆形按钮底板、外圈、阴影或背景。"
+          }
+        },
+        {
+          "id": "e28",
+          "name": "左侧七日签到活动卡整体（底板+星海沙漏插画）",
+          "category": "panel",
+          "bbox": {
+            "x": 39,
+            "y": 265,
+            "w": 281,
+            "h": 139
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 30,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_9",
+              "variantId": "scr_demo_anime_home/home_img/task_9/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 40,
+                "y": 238,
+                "w": 281,
+                "h": 139
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:37:31.9196242Z",
+              "note": "抠出【左侧七日签到活动卡整体：完整活动卡底板、星海沙漏插画和卡片装饰】；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 31,
+              "y": 229,
+              "w": 299,
+              "h": 156
+            },
+            "at": "2026-11-15T15:38:24.9896468Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_9",
+            "variantId": "scr_demo_anime_home/home_img/task_9/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 40,
+              "y": 238,
+              "w": 281,
+              "h": 139
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:37:31.9196242Z",
+            "note": "抠出【左侧七日签到活动卡整体：完整活动卡底板、星海沙漏插画和卡片装饰】；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e29",
+          "name": "活动标题文字 星海签到·七日赠礼",
+          "category": "text",
+          "bbox": {
+            "x": 58,
+            "y": 318,
+            "w": 247,
+            "h": 39
+          },
+          "text": "星海签到 · 七日赠礼",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "edit",
+              "taskId": "task_65",
+              "variantId": null,
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": {
+                "x": 58,
+                "y": 318,
+                "w": 247,
+                "h": 39
+              },
+              "shape": "rect",
+              "maskGrowPx": null,
+              "frameAtSubmit": null,
+              "shapeAtSubmit": null,
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:06:12.0279200Z",
+              "note": "移除"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": null,
+            "at": "",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "edit",
+            "taskId": "task_65",
+            "variantId": null,
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": {
+              "x": 58,
+              "y": 318,
+              "w": 247,
+              "h": 39
+            },
+            "shape": "rect",
+            "maskGrowPx": null,
+            "frameAtSubmit": null,
+            "shapeAtSubmit": null,
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:06:12.0279200Z",
+            "note": "移除"
+          }
+        },
+        {
+          "id": "e30",
+          "name": "活动轮播页码点",
+          "category": "ui",
+          "bbox": {
+            "x": 142,
+            "y": 358,
+            "w": 74,
+            "h": 12
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 50,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_15",
+              "variantId": "scr_demo_anime_home/home_img/task_15/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 142,
+                "y": 358,
+                "w": 74,
+                "h": 12
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:24:17.4247575Z",
+              "note": "抠出【活动卡底部的轮播页码点】；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 151,
+              "y": 359,
+              "w": 63,
+              "h": 17
+            },
+            "at": "2026-11-15T15:26:17.5805224Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_15",
+            "variantId": "scr_demo_anime_home/home_img/task_15/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 142,
+              "y": 358,
+              "w": 74,
+              "h": 12
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:24:17.4247575Z",
+            "note": "抠出【活动卡底部的轮播页码点】；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e31",
+          "name": "左侧主线任务条底板",
+          "category": "panel",
+          "bbox": {
+            "x": 19,
+            "y": 394,
+            "w": 307,
+            "h": 70
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_13",
+              "variantId": "scr_demo_anime_home/home_img/task_13/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 19,
+                "y": 394,
+                "w": 307,
+                "h": 70
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:24:17.4247575Z",
+              "note": "抠出【左侧主线任务条完整底板及自然投影】；输出带阴影的透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 7,
+              "y": 384,
+              "w": 353,
+              "h": 88
+            },
+            "at": "2026-11-15T15:26:47.3433629Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_13",
+            "variantId": "scr_demo_anime_home/home_img/task_13/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 19,
+              "y": 394,
+              "w": 307,
+              "h": 70
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:24:17.4247575Z",
+            "note": "抠出【左侧主线任务条完整底板及自然投影】；输出带阴影的透明背景PNG。"
+          }
+        },
+        {
+          "id": "e32",
+          "name": "主线任务菱形标记",
+          "category": "icon",
+          "bbox": {
+            "x": 33,
+            "y": 408,
+            "w": 44,
+            "h": 44
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 40,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_45",
+              "variantId": "scr_demo_anime_home/home_img/task_45/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 33,
+                "y": 408,
+                "w": 44,
+                "h": 44
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T14:06:54.4379709Z",
+              "at": "2026-11-15T14:05:11.9957102Z",
+              "note": "抠出【主线任务条左侧的金色菱形标记】；只保留菱形标记，不要任务条底板或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 26,
+              "y": 398,
+              "w": 47,
+              "h": 61
+            },
+            "at": "2026-11-15T14:06:22.2310471Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_45",
+            "variantId": "scr_demo_anime_home/home_img/task_45/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 33,
+              "y": 408,
+              "w": 44,
+              "h": 44
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T14:06:54.4379709Z",
+            "at": "2026-11-15T14:05:11.9957102Z",
+            "note": "抠出【主线任务条左侧的金色菱形标记】；只保留菱形标记，不要任务条底板或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e33",
+          "name": "左侧任务文字 主线·前往天顶圣堂",
+          "category": "text",
+          "bbox": {
+            "x": 86,
+            "y": 407,
+            "w": 234,
+            "h": 45
+          },
+          "text": "主线 · 前往天顶圣堂",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "edit",
+              "taskId": "task_66",
+              "variantId": null,
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": {
+                "x": 86,
+                "y": 407,
+                "w": 234,
+                "h": 45
+              },
+              "shape": "rect",
+              "maskGrowPx": null,
+              "frameAtSubmit": null,
+              "shapeAtSubmit": null,
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:06:12.1432450Z",
+              "note": "移除"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": null,
+            "at": "",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "edit",
+            "taskId": "task_66",
+            "variantId": null,
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": {
+              "x": 86,
+              "y": 407,
+              "w": 234,
+              "h": 45
+            },
+            "shape": "rect",
+            "maskGrowPx": null,
+            "frameAtSubmit": null,
+            "shapeAtSubmit": null,
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:06:12.1432450Z",
+            "note": "移除"
+          }
+        },
+        {
+          "id": "e34",
+          "name": "左下世界聊天语音条底板",
+          "category": "panel",
+          "bbox": {
+            "x": 22,
+            "y": 958,
+            "w": 570,
+            "h": 91
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_12",
+              "variantId": "scr_demo_anime_home/home_img/task_12/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 22,
+                "y": 958,
+                "w": 570,
+                "h": 91
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:24:17.4247575Z",
+              "note": "抠出【左下世界聊天语音条完整底板及自然投影】；输出带阴影的透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 13,
+              "y": 949,
+              "w": 592,
+              "h": 102
+            },
+            "at": "2026-11-15T15:26:50.0941693Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_12",
+            "variantId": "scr_demo_anime_home/home_img/task_12/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 22,
+              "y": 958,
+              "w": 570,
+              "h": 91
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:24:17.4247575Z",
+            "note": "抠出【左下世界聊天语音条完整底板及自然投影】；输出带阴影的透明背景PNG。"
+          }
+        },
+        {
+          "id": "e35",
+          "name": "聊天语音麦克风图标",
+          "category": "icon",
+          "bbox": {
+            "x": 39,
+            "y": 960,
+            "w": 53,
+            "h": 67
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 40,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_44",
+              "variantId": "scr_demo_anime_home/home_img/task_44/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 39,
+                "y": 960,
+                "w": 53,
+                "h": 67
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T14:06:55.5053534Z",
+              "at": "2026-11-15T14:05:11.9957102Z",
+              "note": "抠出【左下聊天条内的白色麦克风图标】；只保留麦克风图标，不要聊天条底板或文字；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 49,
+              "y": 967,
+              "w": 38,
+              "h": 63
+            },
+            "at": "2026-11-15T14:06:24.2513509Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_44",
+            "variantId": "scr_demo_anime_home/home_img/task_44/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 39,
+              "y": 960,
+              "w": 53,
+              "h": 67
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T14:06:55.5053534Z",
+            "at": "2026-11-15T14:05:11.9957102Z",
+            "note": "抠出【左下聊天条内的白色麦克风图标】；只保留麦克风图标，不要聊天条底板或文字；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e36",
+          "name": "左下聊天纯文字",
+          "category": "text",
+          "bbox": {
+            "x": 108,
+            "y": 973,
+            "w": 455,
+            "h": 50
+          },
+          "text": "【星海】白夜：深渊十二层缺一位星咏者",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "edit",
+              "taskId": "task_67",
+              "variantId": null,
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": {
+                "x": 108,
+                "y": 973,
+                "w": 455,
+                "h": 50
+              },
+              "shape": "rect",
+              "maskGrowPx": null,
+              "frameAtSubmit": null,
+              "shapeAtSubmit": null,
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:06:12.2966419Z",
+              "note": "移除"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": null,
+            "at": "",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "edit",
+            "taskId": "task_67",
+            "variantId": null,
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": {
+              "x": 108,
+              "y": 973,
+              "w": 455,
+              "h": 50
+            },
+            "shape": "rect",
+            "maskGrowPx": null,
+            "frameAtSubmit": null,
+            "shapeAtSubmit": null,
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:06:12.2966419Z",
+            "note": "移除"
+          }
+        },
+        {
+          "id": "e37",
+          "name": "三块资源底板",
+          "category": "panel",
+          "bbox": {
+            "x": 1090,
+            "y": 25,
+            "w": 763,
+            "h": 68
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_68",
+              "variantId": "scr_demo_anime_home/home_img/task_68/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1104,
+                "y": 26,
+                "w": 733,
+                "h": 68
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:59:42.2012695Z",
+              "note": "抠出三块相邻黑色平行四边形 UI 底板，按三块各自的完整外轮廓提取，输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1101,
+              "y": 21,
+              "w": 745,
+              "h": 75
+            },
+            "at": "2026-11-15T16:00:24.1968191Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_68",
+            "variantId": "scr_demo_anime_home/home_img/task_68/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1104,
+              "y": 26,
+              "w": 733,
+              "h": 68
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:59:42.2012695Z",
+            "note": "抠出三块相邻黑色平行四边形 UI 底板，按三块各自的完整外轮廓提取，输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e38",
+          "name": "星琼紫晶图标",
+          "category": "icon",
+          "bbox": {
+            "x": 1137,
+            "y": 33,
+            "w": 54,
+            "h": 54
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 40,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_23",
+              "variantId": "scr_demo_anime_home/home_img/task_23/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1137,
+                "y": 33,
+                "w": 54,
+                "h": 54
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:42:58.0161758Z",
+              "note": "抠出【顶部资源栏左侧的紫色晶体图标】；只保留晶体图标及自身高光，不要资源栏底板或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1132,
+              "y": 28,
+              "w": 61,
+              "h": 63
+            },
+            "at": "2026-11-15T14:43:26.9034276Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_23",
+            "variantId": "scr_demo_anime_home/home_img/task_23/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1137,
+              "y": 33,
+              "w": 54,
+              "h": 54
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:42:58.0161758Z",
+            "note": "抠出【顶部资源栏左侧的紫色晶体图标】；只保留晶体图标及自身高光，不要资源栏底板或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e39",
+          "name": "星琼数量纯文字 24860",
+          "category": "dynamic_number",
+          "bbox": {
+            "x": 1193,
+            "y": 35,
+            "w": 118,
+            "h": 49
+          },
+          "text": "24,860",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "edit",
+              "taskId": "task_69",
+              "variantId": null,
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": {
+                "x": 1193,
+                "y": 35,
+                "w": 118,
+                "h": 49
+              },
+              "shape": "rect",
+              "maskGrowPx": null,
+              "frameAtSubmit": null,
+              "shapeAtSubmit": null,
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:06:12.4317703Z",
+              "note": "移除"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": null,
+            "at": "",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "edit",
+            "taskId": "task_69",
+            "variantId": null,
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": {
+              "x": 1193,
+              "y": 35,
+              "w": 118,
+              "h": 49
+            },
+            "shape": "rect",
+            "maskGrowPx": null,
+            "frameAtSubmit": null,
+            "shapeAtSubmit": null,
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:06:12.4317703Z",
+            "note": "移除"
+          }
+        },
+        {
+          "id": "e40",
+          "name": "黄金星币图标",
+          "category": "icon",
+          "bbox": {
+            "x": 1365,
+            "y": 34,
+            "w": 57,
+            "h": 58
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 40,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_22",
+              "variantId": "scr_demo_anime_home/home_img/task_22/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1365,
+                "y": 34,
+                "w": 57,
+                "h": 58
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:42:58.0161758Z",
+              "note": "抠出【顶部资源栏中的金色金币图标】；只保留金币图标及自身高光，不要资源栏底板或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1365,
+              "y": 30,
+              "w": 59,
+              "h": 59
+            },
+            "at": "2026-11-15T14:43:28.7063803Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_22",
+            "variantId": "scr_demo_anime_home/home_img/task_22/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1365,
+              "y": 34,
+              "w": 57,
+              "h": 58
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:42:58.0161758Z",
+            "note": "抠出【顶部资源栏中的金色金币图标】；只保留金币图标及自身高光，不要资源栏底板或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e41",
+          "name": "金币数量纯文字 1482900",
+          "category": "dynamic_number",
+          "bbox": {
+            "x": 1425,
+            "y": 37,
+            "w": 157,
+            "h": 50
+          },
+          "text": "1,482,900",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "edit",
+              "taskId": "task_70",
+              "variantId": null,
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": {
+                "x": 1425,
+                "y": 37,
+                "w": 157,
+                "h": 50
+              },
+              "shape": "rect",
+              "maskGrowPx": null,
+              "frameAtSubmit": null,
+              "shapeAtSubmit": null,
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:06:12.5662741Z",
+              "note": "移除"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": null,
+            "at": "",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "edit",
+            "taskId": "task_70",
+            "variantId": null,
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": {
+              "x": 1425,
+              "y": 37,
+              "w": 157,
+              "h": 50
+            },
+            "shape": "rect",
+            "maskGrowPx": null,
+            "frameAtSubmit": null,
+            "shapeAtSubmit": null,
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:06:12.5662741Z",
+            "note": "移除"
+          }
+        },
+        {
+          "id": "e42",
+          "name": "星轨体力怀表图标",
+          "category": "icon",
+          "bbox": {
+            "x": 1609,
+            "y": 34,
+            "w": 57,
+            "h": 58
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 40,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_21",
+              "variantId": "scr_demo_anime_home/home_img/task_21/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1609,
+                "y": 34,
+                "w": 57,
+                "h": 58
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:42:58.0161758Z",
+              "note": "抠出【顶部资源栏中的青色星轨怀表图标】；只保留图标及自身高光，不要资源栏底板或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1615,
+              "y": 28,
+              "w": 56,
+              "h": 63
+            },
+            "at": "2026-11-15T14:43:45.9334958Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_21",
+            "variantId": "scr_demo_anime_home/home_img/task_21/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1609,
+              "y": 34,
+              "w": 57,
+              "h": 58
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:42:58.0161758Z",
+            "note": "抠出【顶部资源栏中的青色星轨怀表图标】；只保留图标及自身高光，不要资源栏底板或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e43",
+          "name": "体力数量纯文字 180/180",
+          "category": "dynamic_number",
+          "bbox": {
+            "x": 1674,
+            "y": 37,
+            "w": 148,
+            "h": 50
+          },
+          "text": "180/180",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "edit",
+              "taskId": "task_71",
+              "variantId": null,
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": {
+                "x": 1674,
+                "y": 37,
+                "w": 148,
+                "h": 50
+              },
+              "shape": "rect",
+              "maskGrowPx": null,
+              "frameAtSubmit": null,
+              "shapeAtSubmit": null,
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:06:12.6777327Z",
+              "note": "移除"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": null,
+            "at": "",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "edit",
+            "taskId": "task_71",
+            "variantId": null,
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": {
+              "x": 1674,
+              "y": 37,
+              "w": 148,
+              "h": 50
+            },
+            "shape": "rect",
+            "maskGrowPx": null,
+            "frameAtSubmit": null,
+            "shapeAtSubmit": null,
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:06:12.6777327Z",
+            "note": "移除"
+          }
+        },
+        {
+          "id": "e44",
+          "name": "星盘齿轮设置图标",
+          "category": "icon",
+          "bbox": {
+            "x": 1838,
+            "y": 29,
+            "w": 57,
+            "h": 58
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 40,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_72",
+              "variantId": "scr_demo_anime_home/home_img/task_72/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1838,
+                "y": 29,
+                "w": 57,
+                "h": 58
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:24:17.4247575Z",
+              "note": "抠出【顶部最右侧齿轮设置图标】；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1836,
+              "y": 28,
+              "w": 55,
+              "h": 59
+            },
+            "at": "2026-11-15T15:26:58.3730371Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_72",
+            "variantId": "scr_demo_anime_home/home_img/task_72/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1838,
+              "y": 29,
+              "w": 57,
+              "h": 58
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:24:17.4247575Z",
+            "note": "抠出【顶部最右侧齿轮设置图标】；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e45",
+          "name": "共鸣者专用斜切按钮（底板+骑士徽记+星轨装饰）",
+          "category": "panel",
+          "bbox": {
+            "x": 1070,
+            "y": 144,
+            "w": 450,
+            "h": 207
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_28",
+              "variantId": "scr_demo_anime_home/home_img/task_28/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1070,
+                "y": 144,
+                "w": 450,
+                "h": 207
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:32:18.3717201Z",
+              "note": "抠出【上方左侧完整黑金斜切按钮底板本体及其自然投影】：黑色底、金色外框、左侧骑士徽记、星轨装饰、按钮边缘的柔和投影/接触阴影都要保留；不要「共鸣者 RESONA…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1061,
+              "y": 134,
+              "w": 475,
+              "h": 233
+            },
+            "at": "2026-11-15T14:32:50.4614927Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_28",
+            "variantId": "scr_demo_anime_home/home_img/task_28/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1070,
+              "y": 144,
+              "w": 450,
+              "h": 207
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:32:18.3717201Z",
+            "note": "抠出【上方左侧完整黑金斜切按钮底板本体及其自然投影】：黑色底、金色外框、左侧骑士徽记、星轨装饰、按钮边缘的柔和投影/接触阴影都要保留；不要「共鸣者 RESONA…"
+          }
+        },
+        {
+          "id": "e46",
+          "name": "共鸣者与英文副标题图片字",
+          "category": "art_text",
+          "bbox": {
+            "x": 1158,
+            "y": 203,
+            "w": 207,
+            "h": 111
+          },
+          "text": "共鸣者\nRESONATORS",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_43",
+              "variantId": "scr_demo_anime_home/home_img/task_43/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1158,
+                "y": 203,
+                "w": 207,
+                "h": 111
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:06:08.4769402Z",
+              "note": "抠出【共鸣者与英文副标题图片字「共鸣者\nRESONATORS」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1146,
+              "y": 199,
+              "w": 233,
+              "h": 116
+            },
+            "at": "2026-11-15T14:06:48.3593166Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_43",
+            "variantId": "scr_demo_anime_home/home_img/task_43/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1158,
+              "y": 203,
+              "w": 207,
+              "h": 111
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:06:08.4769402Z",
+            "note": "抠出【共鸣者与英文副标题图片字「共鸣者\nRESONATORS」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背…"
+          }
+        },
+        {
+          "id": "e47",
+          "name": "占星唤取专用卡池按钮（底板+星芒插画+UP角标）",
+          "category": "panel",
+          "bbox": {
+            "x": 1452,
+            "y": 154,
+            "w": 464,
+            "h": 238
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_26",
+              "variantId": "scr_demo_anime_home/home_img/task_26/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1452,
+                "y": 154,
+                "w": 464,
+                "h": 238
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:39:12.7407294Z",
+              "note": "抠出【右上方完整紫色星芒卡池按钮本体及其自然投影】：紫色斜切底板、金色外框、星芒插画、按钮边缘的柔和投影/接触阴影都要保留；不要「占星唤取 ASTRAL WIS…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1447,
+              "y": 150,
+              "w": 477,
+              "h": 246
+            },
+            "at": "2026-11-15T14:39:28.0790978Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_26",
+            "variantId": "scr_demo_anime_home/home_img/task_26/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1452,
+              "y": 154,
+              "w": 464,
+              "h": 238
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:39:12.7407294Z",
+            "note": "抠出【右上方完整紫色星芒卡池按钮本体及其自然投影】：紫色斜切底板、金色外框、星芒插画、按钮边缘的柔和投影/接触阴影都要保留；不要「占星唤取 ASTRAL WIS…"
+          }
+        },
+        {
+          "id": "e48",
+          "name": "UP 图片字",
+          "category": "art_text",
+          "bbox": {
+            "x": 1811,
+            "y": 178,
+            "w": 59,
+            "h": 36
+          },
+          "text": "UP",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_35",
+              "variantId": "scr_demo_anime_home/home_img/task_35/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1811,
+                "y": 178,
+                "w": 59,
+                "h": 36
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:08:41.2434196Z",
+              "note": "抠出【右上角红色斜四边形角标整体：红色底牌、白色「UP」字、白字描边和角标外轮廓】；把红底与UP白字作为同一个完整图片组件一起保留，不要只抠白字；不要紫色卡池底…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1789,
+              "y": 166,
+              "w": 95,
+              "h": 66
+            },
+            "at": "2026-11-15T14:08:58.1223497Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_35",
+            "variantId": "scr_demo_anime_home/home_img/task_35/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1811,
+              "y": 178,
+              "w": 59,
+              "h": 36
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:08:41.2434196Z",
+            "note": "抠出【右上角红色斜四边形角标整体：红色底牌、白色「UP」字、白字描边和角标外轮廓】；把红底与UP白字作为同一个完整图片组件一起保留，不要只抠白字；不要紫色卡池底…"
+          }
+        },
+        {
+          "id": "e49",
+          "name": "占星唤取与英文副标题图片字",
+          "category": "art_text",
+          "bbox": {
+            "x": 1515,
+            "y": 238,
+            "w": 326,
+            "h": 109
+          },
+          "text": "占星唤取\nASTRAL WISH",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_42",
+              "variantId": "scr_demo_anime_home/home_img/task_42/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1515,
+                "y": 238,
+                "w": 326,
+                "h": 109
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:06:08.4769402Z",
+              "note": "抠出【占星唤取与英文副标题图片字「占星唤取\nASTRAL WISH」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1542,
+              "y": 248,
+              "w": 291,
+              "h": 116
+            },
+            "at": "2026-11-15T14:06:54.1093289Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_42",
+            "variantId": "scr_demo_anime_home/home_img/task_42/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1515,
+              "y": 238,
+              "w": 326,
+              "h": 109
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:06:08.4769402Z",
+            "note": "抠出【占星唤取与英文副标题图片字「占星唤取\nASTRAL WISH」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出…"
+          }
+        },
+        {
+          "id": "e50",
+          "name": "圣痕编队专用斜切按钮（底板+双刃纹章）",
+          "category": "panel",
+          "bbox": {
+            "x": 1037,
+            "y": 363,
+            "w": 385,
+            "h": 196
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_27",
+              "variantId": "scr_demo_anime_home/home_img/task_27/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1037,
+                "y": 363,
+                "w": 385,
+                "h": 196
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": "2026-11-15T14:37:32.8922805Z",
+              "at": "2026-11-15T14:35:10.6278473Z",
+              "note": "抠出【中部左侧完整青金斜切按钮底板本体及其自然投影】：深色底、金色外框、双刃纹章装饰、按钮边缘的柔和投影/接触阴影都要保留；不要「圣痕编队」文字，不要人物和远处…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1031,
+              "y": 352,
+              "w": 394,
+              "h": 197
+            },
+            "at": "2026-11-15T14:35:22.0890474Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_27",
+            "variantId": "scr_demo_anime_home/home_img/task_27/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1037,
+              "y": 363,
+              "w": 385,
+              "h": 196
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": "2026-11-15T14:37:32.8922805Z",
+            "at": "2026-11-15T14:35:10.6278473Z",
+            "note": "抠出【中部左侧完整青金斜切按钮底板本体及其自然投影】：深色底、金色外框、双刃纹章装饰、按钮边缘的柔和投影/接触阴影都要保留；不要「圣痕编队」文字，不要人物和远处…"
+          }
+        },
+        {
+          "id": "e51",
+          "name": "圣痕编队图片字",
+          "category": "art_text",
+          "bbox": {
+            "x": 1098,
+            "y": 420,
+            "w": 247,
+            "h": 71
+          },
+          "text": "圣痕编队",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_41",
+              "variantId": "scr_demo_anime_home/home_img/task_41/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1098,
+                "y": 420,
+                "w": 247,
+                "h": 71
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:06:08.4769402Z",
+              "note": "抠出【圣痕编队图片字「圣痕编队」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1095,
+              "y": 414,
+              "w": 229,
+              "h": 77
+            },
+            "at": "2026-11-15T14:06:55.8688227Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_41",
+            "variantId": "scr_demo_anime_home/home_img/task_41/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1098,
+              "y": 420,
+              "w": 247,
+              "h": 71
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:06:08.4769402Z",
+            "note": "抠出【圣痕编队图片字「圣痕编队」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e52",
+          "name": "星辉工坊专用斜切按钮（底板+星棱装饰）",
+          "category": "panel",
+          "bbox": {
+            "x": 1350,
+            "y": 397,
+            "w": 319,
+            "h": 172
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_25",
+              "variantId": "scr_demo_anime_home/home_img/task_25/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1350,
+                "y": 397,
+                "w": 319,
+                "h": 172
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:40:12.5449818Z",
+              "note": "抠出【中部右侧完整蓝紫色斜切按钮本体及其自然投影】：深蓝底板、金色外框、星棱装饰、按钮边缘的柔和投影/接触阴影都要保留；不要「星辉工坊」文字，不要周围背景；输出…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1342,
+              "y": 395,
+              "w": 344,
+              "h": 183
+            },
+            "at": "2026-11-15T14:40:24.5777916Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_25",
+            "variantId": "scr_demo_anime_home/home_img/task_25/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1350,
+              "y": 397,
+              "w": 319,
+              "h": 172
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:40:12.5449818Z",
+            "note": "抠出【中部右侧完整蓝紫色斜切按钮本体及其自然投影】：深蓝底板、金色外框、星棱装饰、按钮边缘的柔和投影/接触阴影都要保留；不要「星辉工坊」文字，不要周围背景；输出…"
+          }
+        },
+        {
+          "id": "e53",
+          "name": "星辉工坊图片字",
+          "category": "art_text",
+          "bbox": {
+            "x": 1406,
+            "y": 452,
+            "w": 215,
+            "h": 67
+          },
+          "text": "星辉工坊",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_40",
+              "variantId": "scr_demo_anime_home/home_img/task_40/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1406,
+                "y": 452,
+                "w": 215,
+                "h": 67
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:06:08.4769402Z",
+              "note": "抠出【星辉工坊图片字「星辉工坊」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1398,
+              "y": 453,
+              "w": 209,
+              "h": 73
+            },
+            "at": "2026-11-15T14:06:59.7446926Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_40",
+            "variantId": "scr_demo_anime_home/home_img/task_40/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1406,
+              "y": 452,
+              "w": 215,
+              "h": 67
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:06:08.4769402Z",
+            "note": "抠出【星辉工坊图片字「星辉工坊」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e54",
+          "name": "魔导行囊专用斜切按钮（底板+魔导书装饰）",
+          "category": "panel",
+          "bbox": {
+            "x": 1626,
+            "y": 404,
+            "w": 290,
+            "h": 175
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_24",
+              "variantId": "scr_demo_anime_home/home_img/task_24/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1626,
+                "y": 404,
+                "w": 290,
+                "h": 175
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:41:12.6020916Z",
+              "note": "抠出【右侧完整金黑色斜切按钮本体及其自然投影】：深色底板、金色外框、魔导书装饰、按钮边缘的柔和投影/接触阴影都要保留；不要「魔导行囊」文字，不要周围背景；输出带…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1635,
+              "y": 398,
+              "w": 274,
+              "h": 186
+            },
+            "at": "2026-11-15T14:41:27.7128078Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_24",
+            "variantId": "scr_demo_anime_home/home_img/task_24/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1626,
+              "y": 404,
+              "w": 290,
+              "h": 175
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:41:12.6020916Z",
+            "note": "抠出【右侧完整金黑色斜切按钮本体及其自然投影】：深色底板、金色外框、魔导书装饰、按钮边缘的柔和投影/接触阴影都要保留；不要「魔导行囊」文字，不要周围背景；输出带…"
+          }
+        },
+        {
+          "id": "e55",
+          "name": "魔导行囊图片字",
+          "category": "art_text",
+          "bbox": {
+            "x": 1670,
+            "y": 459,
+            "w": 216,
+            "h": 68
+          },
+          "text": "魔导行囊",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_39",
+              "variantId": "scr_demo_anime_home/home_img/task_39/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1670,
+                "y": 459,
+                "w": 216,
+                "h": 68
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:06:08.4769402Z",
+              "note": "抠出【魔导行囊图片字「魔导行囊」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1681,
+              "y": 457,
+              "w": 189,
+              "h": 65
+            },
+            "at": "2026-11-15T14:07:01.6800283Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_39",
+            "variantId": "scr_demo_anime_home/home_img/task_39/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1670,
+              "y": 459,
+              "w": 216,
+              "h": 68
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:06:08.4769402Z",
+            "note": "抠出【魔导行囊图片字「魔导行囊」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e56",
+          "name": "骑士团小菱形专用入口按钮",
+          "category": "ui",
+          "bbox": {
+            "x": 1085,
+            "y": 555,
+            "w": 200,
+            "h": 90
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_20",
+              "variantId": "scr_demo_anime_home/home_img/task_20/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1085,
+                "y": 555,
+                "w": 200,
+                "h": 90
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:48:09.4118383Z",
+              "note": "抠出【左侧第一块横向六边形入口按钮本体及其自然投影】：深色横向底板、金色外框、左下方延伸出的尖角、右侧斜切尖端、按钮装饰以及边缘柔和投影/接触阴影都要完整保留；…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1084,
+              "y": 547,
+              "w": 210,
+              "h": 102
+            },
+            "at": "2026-11-15T14:48:43.7697961Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_20",
+            "variantId": "scr_demo_anime_home/home_img/task_20/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1085,
+              "y": 555,
+              "w": 200,
+              "h": 90
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:48:09.4118383Z",
+            "note": "抠出【左侧第一块横向六边形入口按钮本体及其自然投影】：深色横向底板、金色外框、左下方延伸出的尖角、右侧斜切尖端、按钮装饰以及边缘柔和投影/接触阴影都要完整保留；…"
+          }
+        },
+        {
+          "id": "e57",
+          "name": "骑士团入口图片字",
+          "category": "art_text",
+          "bbox": {
+            "x": 1141,
+            "y": 580,
+            "w": 109,
+            "h": 43
+          },
+          "text": "骑士团",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_38",
+              "variantId": "scr_demo_anime_home/home_img/task_38/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1141,
+                "y": 580,
+                "w": 109,
+                "h": 43
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:06:08.4769402Z",
+              "note": "抠出【骑士团入口图片字「骑士团」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1162,
+              "y": 584,
+              "w": 80,
+              "h": 29
+            },
+            "at": "2026-11-15T14:07:03.4058891Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_38",
+            "variantId": "scr_demo_anime_home/home_img/task_38/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1141,
+              "y": 580,
+              "w": 109,
+              "h": 43
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:06:08.4769402Z",
+            "note": "抠出【骑士团入口图片字「骑士团」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e58",
+          "name": "星典图鉴小菱形专用入口按钮",
+          "category": "ui",
+          "bbox": {
+            "x": 1260,
+            "y": 560,
+            "w": 225,
+            "h": 90
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_18",
+              "variantId": "scr_demo_anime_home/home_img/task_18/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1260,
+                "y": 560,
+                "w": 225,
+                "h": 90
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:54:01.2075508Z",
+              "note": "抠出【画面中间的深色入口按钮整体，保留它的真实不对称轮廓】：主体是横向深色面板，右侧有斜切尖端；左侧另外连着一块向左下方伸出的细长三角翼/楔形尖角，这块三角翼有…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1258,
+              "y": 560,
+              "w": 205,
+              "h": 94
+            },
+            "at": "2026-11-15T14:54:11.1548597Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_18",
+            "variantId": "scr_demo_anime_home/home_img/task_18/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1260,
+              "y": 560,
+              "w": 225,
+              "h": 90
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:54:01.2075508Z",
+            "note": "抠出【画面中间的深色入口按钮整体，保留它的真实不对称轮廓】：主体是横向深色面板，右侧有斜切尖端；左侧另外连着一块向左下方伸出的细长三角翼/楔形尖角，这块三角翼有…"
+          }
+        },
+        {
+          "id": "e59",
+          "name": "星典图鉴入口图片字",
+          "category": "art_text",
+          "bbox": {
+            "x": 1303,
+            "y": 585,
+            "w": 144,
+            "h": 44
+          },
+          "text": "星典图鉴",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_37",
+              "variantId": "scr_demo_anime_home/home_img/task_37/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1303,
+                "y": 585,
+                "w": 144,
+                "h": 44
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:06:08.4769402Z",
+              "note": "抠出【星典图鉴入口图片字「星典图鉴」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1308,
+              "y": 583,
+              "w": 121,
+              "h": 46
+            },
+            "at": "2026-11-15T14:07:06.9847675Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_37",
+            "variantId": "scr_demo_anime_home/home_img/task_37/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1303,
+              "y": 585,
+              "w": 144,
+              "h": 44
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:06:08.4769402Z",
+            "note": "抠出【星典图鉴入口图片字「星典图鉴」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e60",
+          "name": "星辰商会小菱形专用入口按钮",
+          "category": "ui",
+          "bbox": {
+            "x": 1452,
+            "y": 565,
+            "w": 195,
+            "h": 90
+          },
+          "text": null,
+          "shape": "rect",
+          "z": 20,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_19",
+              "variantId": "scr_demo_anime_home/home_img/task_19/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1452,
+                "y": 565,
+                "w": 195,
+                "h": 90
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:49:38.6470808Z",
+              "note": "抠出【右侧第三块横向六边形入口按钮本体及其自然投影】：深色横向底板、金色外框、左下方延伸出的尖角、右侧斜切尖端、按钮装饰以及边缘柔和投影/接触阴影都要完整保留；…"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1432,
+              "y": 567,
+              "w": 192,
+              "h": 96
+            },
+            "at": "2026-11-15T14:49:50.6747268Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_19",
+            "variantId": "scr_demo_anime_home/home_img/task_19/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1452,
+              "y": 565,
+              "w": 195,
+              "h": 90
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:49:38.6470808Z",
+            "note": "抠出【右侧第三块横向六边形入口按钮本体及其自然投影】：深色横向底板、金色外框、左下方延伸出的尖角、右侧斜切尖端、按钮装饰以及边缘柔和投影/接触阴影都要完整保留；…"
+          }
+        },
+        {
+          "id": "e61",
+          "name": "星辰商会入口图片字",
+          "category": "art_text",
+          "bbox": {
+            "x": 1481,
+            "y": 586,
+            "w": 144,
+            "h": 42
+          },
+          "text": "星辰商会",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "extract",
+              "taskId": "task_36",
+              "variantId": "scr_demo_anime_home/home_img/task_36/v1.png",
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": null,
+              "shape": "rect",
+              "maskGrowPx": 20,
+              "frameAtSubmit": {
+                "x": 1481,
+                "y": 586,
+                "w": 144,
+                "h": 42
+              },
+              "shapeAtSubmit": "rect",
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T14:06:08.4769402Z",
+              "note": "抠出【星辰商会入口图片字「星辰商会」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": {
+              "x": 1476,
+              "y": 590,
+              "w": 119,
+              "h": 45
+            },
+            "at": "2026-11-15T14:07:14.8651477Z",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "extract",
+            "taskId": "task_36",
+            "variantId": "scr_demo_anime_home/home_img/task_36/v1.png",
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": null,
+            "shape": "rect",
+            "maskGrowPx": 20,
+            "frameAtSubmit": {
+              "x": 1481,
+              "y": 586,
+              "w": 144,
+              "h": 42
+            },
+            "shapeAtSubmit": "rect",
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T14:06:08.4769402Z",
+            "note": "抠出【星辰商会入口图片字「星辰商会」】；完整保留图片字的全部笔画、颜色、描边和发光效果，不要所属按钮底板、图标、边框或背景；输出透明背景PNG。"
+          }
+        },
+        {
+          "id": "e64",
+          "name": "玩家称号字体 星穹观测者",
+          "category": "text",
+          "bbox": {
+            "x": 300,
+            "y": 41,
+            "w": 192,
+            "h": 44
+          },
+          "text": "星穹观测者",
+          "shape": "rect",
+          "z": 60,
+          "state": "done",
+          "attempts": [
+            {
+              "seq": 1,
+              "op": "edit",
+              "taskId": "task_73",
+              "variantId": null,
+              "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+              "rect": {
+                "x": 300,
+                "y": 41,
+                "w": 192,
+                "h": 44
+              },
+              "shape": "rect",
+              "maskGrowPx": null,
+              "frameAtSubmit": null,
+              "shapeAtSubmit": null,
+              "removeCropExpand": null,
+              "cutoutCropExpand": null,
+              "adopted": true,
+              "rejected": false,
+              "viewedAt": null,
+              "at": "2026-11-15T15:17:11.7172317Z",
+              "note": "移除"
+            }
+          ],
+          "accepted": {
+            "seq": 1,
+            "rect": null,
+            "at": "",
+            "beforeBackgroundVariantId": null,
+            "afterBackgroundVariantId": null
+          },
+          "abandonReason": null,
+          "lastAttempt": {
+            "seq": 1,
+            "op": "edit",
+            "taskId": "task_73",
+            "variantId": null,
+            "sourceVariantId": "scr_demo_anime_home/home_img/task_1/v0.png",
+            "rect": {
+              "x": 300,
+              "y": 41,
+              "w": 192,
+              "h": 44
+            },
+            "shape": "rect",
+            "maskGrowPx": null,
+            "frameAtSubmit": null,
+            "shapeAtSubmit": null,
+            "removeCropExpand": null,
+            "cutoutCropExpand": null,
+            "adopted": true,
+            "rejected": false,
+            "viewedAt": null,
+            "at": "2026-11-15T15:17:11.7172317Z",
+            "note": "移除"
+          }
+        }
+      ],
+      "jobAttempts": [],
+      "rebuilds": [],
+      "components": [],
+      "log": [],
+      "createdAt": "2026-11-15T12:55:54.1551463Z",
+      "updatedAt": "2026-11-15T19:47:53.8421883Z"
+    }
+  ]
+}

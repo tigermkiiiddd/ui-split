@@ -1,0 +1,15 @@
+{
+  // Agent 运行编排配置（ui-split 拆层 agent；单源，手改即生效需重启或经设置页开关）。
+  // maxConcurrent = 1：同会话一次只跑一个 run（进程内按会话互斥硬校验，超发回 409 session_busy）。
+  // sessionTtlHours = 24：会话随 SQLite 持久保留，进程不做 TTL 清理（单进程、会话短）——该值仅作运营记录。
+  "maxConcurrent": 1,
+  "maxSteps": 40,
+  "replyCharLimit": 20000,
+  "sessionTtlHours": 24,
+  // 内容口径：true=直写（默认）；false=过审（设置页勾选热生效，落盘只动这一个键）。
+  "contentDirect": true,
+  "uiSplit": {
+    // 看图各模式出图的长边上限（超过分页）。
+    "viewMaxEdge": 2048
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "angle": {
+    "elevation": {
+      "level0": "平视",
+      "up30": "俯视 30°",
+      "up60": "俯视 60°",
+      "top": "顶视"
+    },
+    "azimuth": {
+      "front": "正面",
+      "frontRight": "右前",
+      "frontRightSide": "右前侧",
+      "right": "正右",
+      "backRightSide": "右后侧",
+      "backRight": "右后",
+      "back": "背面",
+      "backLeft": "左后",
+      "backLeftSide": "左后侧",
+      "left": "正左",
+      "frontLeftSide": "左前侧",
+      "frontLeft": "左前"
+    }
+  },
+  "camera": {
+    "presets": {
+      "fixed": {
+        "label": "固定镜头 Fixed",
+        "desc": "机位锁定，画面稳定"
+      },
+      "pushIn": {
+        "label": "推镜 Push In",
+        "desc": "匀速推近主体，景别渐收"
+      },
+      "pullOut": {
+        "label": "拉镜 Pull Out",
+        "desc": "匀速拉远，环境渐显"
+      },
+      "panLeft": {
+        "label": "摇镜·左 Pan Left",
+        "desc": "机位不动，向左摇摄"
+      },
+      "panRight": {
+        "label": "摇镜·右 Pan Right",
+        "desc": "机位不动，向右摇摄"
+      },
+      "truck": {
+        "label": "移镜 Trucking",
+        "desc": "水平横移，背景视差"
+      },
+      "follow": {
+        "label": "跟随 Follow",
+        "desc": "同速跟拍，背景流动"
+      },
+      "orbit": {
+        "label": "环绕 Orbit",
+        "desc": "圆弧环绕主体半周"
+      },
+      "crane": {
+        "label": "升降 Crane",
+        "desc": "垂直升降，视角俯仰切换"
+      },
+      "handheld": {
+        "label": "手持晃动 Handheld",
+        "desc": "纪实手持，轻微呼吸感"
+      },
+      "whip": {
+        "label": "甩镜 Whip Pan",
+        "desc": "快速横甩，过程模糊"
+      },
+      "dollyZoom": {
+        "label": "希区柯克变焦 Dolly Zoom",
+        "desc": "推拉反变焦，背景压缩眩晕"
+      }
+    }
+  },
+  "promptTemplates": {
+    "characterDesign": "角色设计",
+    "narrativeBlueprint": "叙事蓝图",
+    "finishedNovel": "成品小说",
+    "shootableScreenplay": "可拍摄剧本",
+    "worldSetting": "场景·世界观设定",
+    "visualDescription": "画面描述文本",
+    "lyrics": "歌词"
+  },
+  "videoSegmentLabel": "{title} · 段 {order}",
+  "generate": {
+    "noProject": "未选择项目（projectId 为空）",
+    "noCanvas": "未选择画布（canvasId 为空）",
+    "refImageUnavailable": "参考图不可用：节点 {node} 没有图像（先放图或生成，再连 REF）",
+    "refMediaUnavailable": "{label}不可用：节点 {node} 还没有内容（先挂文件或生成，再连 REF）",
+    "refVideoLabel": "参考视频",
+    "refAudioLabel": "参考音频",
+    "oneAudioSlice": "一个 Video Node 只能锁定一个虚拟音频片段",
+    "audioSliceInvalid": "虚拟音频切片已失效：请检查 Audio Split 的整曲来源与切点",
+    "styleRefUnavailable": "风格参考图不可用：节点 {node} 没有图像（先给风格节点放图）",
+    "firstFrameBroken": "首帧槽的连线已失效，请重新连接或清空槽位",
+    "lastFrameBroken": "尾帧槽的连线已失效，请重新连接或清空槽位",
+    "fl2vaNeedsBoth": "任务模式 FL2VA（首尾帧）需要首、尾各一张图片",
+    "i2vaNeedsFirstSlot": "任务模式 I2VA（首帧）需要一张图片当首帧——请把图接进首帧槽，或把任务模式改回 auto",
+    "l2vaNeedsLastSlot": "任务模式 L2VA（尾帧）需要一张图片当尾帧——请把图接进尾帧槽，或把任务模式改回 auto",
+    "i2vaNeedsFirstWire": "任务模式 I2VA（首帧）需要一张图片当首帧：请连线图片，或把任务模式改回 auto",
+    "framesOverflow": "任务模式 {mode} 只吃帧槽，多余的 {leftover} 张参考图不参与生成（帧模式禁止参考媒体）——请断开后再提交",
+    "frameNoRefMedia": "任务模式 {mode} 不能带参考视频/音频（帧模式禁止参考媒体）——请断开后再提交，或把任务模式改回 auto",
+    "continueNoVideo": "续接源卡片当前指向的版本没有可解析的成片，无法续接",
+    "continueNoTaskId": "续接源版本无法解析任务 id：{variantId}",
+    "cancelFailed": "取消失败: {reason}"
+  },
+  "matting": {
+    "presets": {
+      "hdClean": {
+        "label": "高清无勾边",
+        "hint": "保留软边，收边 1px 后羽化 1px，并去溢色。"
+      },
+      "pixelArt": {
+        "label": "像素风",
+        "hint": "硬边输出，不羽化，适合像素轮廓。"
+      },
+      "hdOutlined": {
+        "label": "高清 2D 带勾边",
+        "hint": "保留软边，增加糊边反解以保护深色勾线。"
+      }
+    },
+    "method": {
+      "chromaKey": {
+        "label": "色键",
+        "hint": "纯色幕（洋红/绿幕/蓝幕）。按颜色优势判定，主体同色部分不易误伤。"
+      },
+      "lumaKey": {
+        "label": "亮度键",
+        "hint": "白底 / 黑底。按亮度判定，适合 AI 出图的纯白纯黑背景。"
+      },
+      "colorToAlpha": {
+        "label": "去底色",
+        "hint": "按底色全局抠掉，不看连通性，网格内部的底色也照抠。适合铁网、镂空、栅栏。主体里与底色相同的颜色也会被抠。"
+      },
+      "edgeFlood": {
+        "label": "边缘泛洪",
+        "hint": "从画布四边吃掉连通同色区，不碰主体内部的相近色。主体须与边缘分离。"
+      },
+      "enclosedFlood": {
+        "label": "封闭底色",
+        "hint": "只吃被主体围住的底色（手臂与身体间的缝、两腿之间）。外部背景不碰——与边缘泛洪互补。"
+      },
+      "pickFlood": {
+        "label": "点选区域",
+        "hint": "自己在源图上点要抠掉的封闭区域（手臂与身体间的缝、镂空等自动方法漏掉的地方）。必须是被围住的；点到连着画布边缘的外部背景不生效。"
+      },
+      "neural": {
+        "label": "神经抠图",
+        "hint": "BiRefNet 通用抠图，复杂背景与发丝。需要本机 GPU（会排队）。"
+      }
+    },
+    "aux": {
+      "unmix": {
+        "label": "糊边清除",
+        "hint": "抗锯齿糊边常深入 2-3px，只清贴边会留灰晕。这一条判定每个糊边像素归底还是归本色（像素化的关键前置）。"
+      },
+      "refine": {
+        "label": "边缘补偿",
+        "hint": "对已有 alpha 做硬边/收放/羽化/去斑/去污染。"
+      },
+      "temporal": {
+        "label": "时域稳定",
+        "hint": "跨帧滤波治逐帧抖动（仅视频）。放最后。"
+      },
+      "manual": {
+        "label": "手工修正",
+        "hint": "用画笔画出的 alpha 修正图补刀（单帧）。"
+      }
+    },
+    "combine": {
+      "replace": {
+        "label": "覆盖",
+        "hint": "用本方法的结果替换已有 alpha。"
+      },
+      "intersect": {
+        "label": "取小",
+        "hint": "只保留两者都判为主体的像素——治「多咬了」。"
+      },
+      "union": {
+        "label": "取大",
+        "hint": "任一判为主体即保留——治「抠不干净」。"
+      }
+    },
+    "temporalOrder": "顺序不对：时域稳定（第 {position} 个）要跨帧取窗口，只能放在最后一位；它后面还有算法时窗口拿不到该有的帧。",
+    "alphaOrder": "顺序不对：第 {position} 个算法「{label}」只精修已有 alpha，它前面必须先有一个产生透明度的算法（色键 / 亮度键 / 泛洪 / 神经抠图 / 手工修正）。",
+    "noEnabledOp": "至少需要一个启用的算法（全部停用等于空转）",
+    "noAlphaSource": "这个配方没有「产生透明度」的算法：边缘补偿（去污染 / 硬边 / 收缩扩张 / 羽化）与糊边清除只精修已有 alpha，改之前是透明的它才会动。请启用一个色键类算法（或神经抠图 / 手工修正）。",
+    "temporalDuplicate": "已经有「时域稳定」了：它一条就够（跨帧窗口压在最末一位），两条里必有一条不在末尾。改现有那条的参数即可。",
+    "emptyRecipe": "空配方"
+  },
+  "pixelize": {
+    "methodCenters": "格心矩阵（默认）",
+    "methodMeshLines": "经典网格线",
+    "paletteNone": "不限（按图自动）",
+    "ditherNone": "无",
+    "unsupportedPixelizeVersion": "不支持的像素化设置版本：{version}",
+    "unsupportedShrinkVersion": "不支持的缩小设置版本：{version}",
+    "pitchManual": "指定源格距 {pitch}px",
+    "autoDetectGridLines": "自动识别格距与格线",
+    "autoDetectCenters": "自动识别格距与格心",
+    "meshLinesMethod": "经典网格线法",
+    "blockSize": "格块 {n}px",
+    "denoise": "杂色剔除",
+    "preserveDetail": "细节保留",
+    "maxColors": "限色 {n}",
+    "outlineAdd": "补勾边",
+    "outlineEnhanceClean": "智能勾边·干净",
+    "outlineEnhanceKeep": "智能勾边·保留细节",
+    "outlineProtect": "护勾边",
+    "shrinkRealPixel": "缩到真像素",
+    "shrinkCellSize": "每格 {n}px"
+  },
+  "overlay": {
+    "downloading": "下载中…",
+    "pending": "排队中…"
+  },
+  "audio": {
+    "readFailed": "读取音频失败(HTTP {status})"
+  },
+  "voice": {
+    "femaleGentle": "女声 · 温柔",
+    "femaleBright": "女声 · 明快",
+    "maleDeep": "男声 · 低沉",
+    "maleBright": "男声 · 清亮",
+    "child": "童声"
+  },
+  "compose": {
+    "segmentRangeChanged": "视频硬片段范围已变化：{label}",
+    "videoClipNoSource": "视频片段缺少可渲染源：{title}（先挂视频或生成）",
+    "audioClipNoSource": "音频片段缺少可渲染源：{title}",
+    "overlayNoSource": "图片叠加缺少可渲染源：{title}",
+    "noVideoClips": "时间线上还没有视频片段，无法渲染成片",
+    "chainMultiRef": "「{sourceNodeId}」被多个续接段引用，无法自动对齐——请只保留一条续接链或手工摆放"
+  },
+  "spine": {
+    "noKeyframes": "{what} 时间轴没有任何有效关键帧",
+    "invalidJson": "不是合法 JSON：{detail}",
+    "notObject": "spine 骨架必须是 JSON 对象",
+    "missingBones": "缺 bones 数组",
+    "boneNoName": "存在没有 name 的骨骼",
+    "boneDuplicate": "骨骼名重复：{name}",
+    "boneParentMissing": "骨骼 {name} 的父骨骼 {parent} 不存在或排在它后面（spine 要求父先子后）",
+    "noBones": "没有任何骨骼",
+    "slotBoneMissing": "槽位 {name} 指向不存在的骨骼 {bone}",
+    "boneTrack": "骨骼 {bone} {kind}",
+    "deformNoMesh": "动画 {anim} 给槽位 {slot} 写了 deform，但该槽没有 mesh 附件（deform 只能作用于网格）",
+    "deformNoKeyframes": "动画 {anim} 槽 {slot} deform 时间轴没有任何有效关键帧",
+    "atlasNoPages": "atlas 里没有页图（缺 png/webp 文件行）",
+    "atlasNoRegions": "atlas 里没有任何区域"
+  },
+  "errors": {
+    "noProject": "未选择项目",
+    "noRevealTarget": "当前没有可定位的文件",
+    "noRevealPath": "当前版本没有本机路径或变体 id",
+    "canvas2d": "canvas 2d 不可用",
+    "imageNotLoaded": "图像尚未载入完成，无法当参考图",
+    "imageEncodeFailed": "图像编码 PNG 失败",
+    "readImageFailed": "读取图像失败({status}): {path}",
+    "registerNoVariant": "素材登记失败：后端没返回 variantId",
+    "sliceEncodeFailed": "切片 PNG 编码失败",
+    "videoDecodeTimeout": "视频解码超时",
+    "videoDecodeFailed": "视频解码失败",
+    "videoSeekFailed": "视频定位失败",
+    "videoNotLoaded": "视频尚未载入完成，无法提取帧",
+    "frameEncodeFailed": "帧画面编码 PNG 失败",
+    "videoSplitSegmentOnly": "Video Split 只能从具体段出点连接下游",
+    "videoSegmentInvalid": "视频硬片段已失效：请检查 Video Split 的视频来源与切点",
+    "videoSplitRefOnly": "Video Split 只能从具体段出点连接 Video REF"
+  },
+  "batch": {
+    "stageExtracting": "抽帧",
+    "stageSaving": "保存",
+    "stageProcessing": "处理",
+    "progressLine": "{stage} · {done}{total} 帧"
+  },
+  "download": {
+    "fallbackName": "产物"
+  },
+  "refLib": {
+    "untitled": "未命名"
+  },
+  "localMedia": {
+    "browseTitle": "选择本地文件",
+    "localFileName": "本地文件"
+  },
+  "storyboard": {
+    "groupTitle": "视频{n}",
+    "defaultTitle": "画布视频表",
+    "readOverflow": "视频表超过当前编辑器装载范围，请用范围读取工具继续阅读",
+    "noProject": "尚未选择项目",
+    "noCanvas": "尚未选择画布",
+    "canvasSwitched": "画布已切换，未提交原画布的排队编辑",
+    "savedThenSwitched": "原画布已保存；当前画布已切换",
+    "refreshFailed": "视频表写入后回源失败"
+  },
+  "session": {
+    "connecting": "连接中…",
+    "browseFailed": "打开文件夹选择框失败: {reason}",
+    "createFailed": "新建项目失败: {reason}",
+    "deleteFailed": "删除项目失败: {reason}"
+  },
+  "audioSplit": {
+    "noTaggedVideo": "没有接入带整曲切片标记的视频",
+    "mixedSequences": "接入了不同整曲的切片视频，不能自动混排",
+    "duplicateSegment": "片段 {n} 接入了多个视频，请只保留一个",
+    "sliceMarkerLost": "整曲切片标记已失效，请重新连接"
+  },
+  "videoMode": {
+    "auto": "自动",
+    "text": "文生视频",
+    "multiRef": "多参",
+    "firstLast": "文生/首尾帧"
+  },
+  "grid": {
+    "nodeTitle": "{source} · {cols}×{rows}宫格",
+    "missingVariant": "宫格切分：缺少 variantId（禁止未登记落子）",
+    "cellLabel": "宫格切分 {row}行{col}列"
+  },
+  "link": {
+    "connectFailed": "连不上：{from} → {to}（类型不匹配或输入已被占用）"
+  },
+  "graphData": {
+    "commandFailed": "画布命令失败: {reason}",
+    "firstLastMaxTwo": "首尾帧模式最多 2 张参考图（首帧 + 尾帧）。请先断开多余连线，或改成「多参」模式",
+    "refPickMode": "参考点选模式：点击画布上的 Image/Video/Audio 节点加入/移出参考（Esc 或「完成」退出）",
+    "refRemoved": "移出参考：{node} ✕ {video}",
+    "refRejected": "加不了参考：连线被规则拒绝（重复边或非法连接）",
+    "refAdded": "加入参考：{node} → {video}",
+    "metaNodeLocked": "系统 Metadata 节点不可删除，内容可直接编辑",
+    "arranged": "整理画布：按连线层序网格排版（Alt+Shift+F）",
+    "sheetLocated": "已定位画布上的 Sheet 节点",
+    "sheetOpenedStatus": "已打开 .sprite.tres（{frames} 帧）",
+    "sheetOpenedNote": "已打开 {path} → 还原 源图(Image)→Sheet（写回从端口拖线派生 Save）",
+    "noTresPath": "无 .tres 路径（源图未连或未切帧）",
+    "sheetSaved": "已保存 · {time}"
+  },
+  "nodeFactory": {
+    "titles": {
+      "storyboard": "视频表",
+      "style": "风格",
+      "grid": "宫格",
+      "audioSplit": "音频切分",
+      "videoSplit": "分镜切分",
+      "scene3d": "3D 导演台",
+      "anim": "骨骼动画"
+    },
+    "derivedFromDrag": "拖线派生 {type}（已自动连线）",
+    "addedEmpty": "加节点：{type}（空，手动连线）",
+    "added": "加节点：{type}",
+    "originalLabel": "原图",
+    "droppedImage": "拖入 Image 节点：{path}"
+  }
+}

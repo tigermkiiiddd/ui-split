@@ -1,0 +1,328 @@
+{
+  "colorPanel": {
+    "paletteTip": "调色板（浏览器常驻）：点 = 设前景 · Alt+点 = 设背景 · Ctrl+点 = 删除",
+    "addToPalette": "把当前前景色加入调色板"
+  },
+  "fgBgPicker": {
+    "pairTip": "前景 / 背景色（X 交换 · D 复位黑白；铅笔用前景色）",
+    "foreground": "前景色（铅笔落墨用它）",
+    "background": "背景色（Alt+吸管吸到这里）"
+  },
+  "layerOpacityBar": {
+    "opacity": "不透明度",
+    "lockTip": "{title}：{hint}"
+  },
+  "layerRow": {
+    "hideLayer": "隐藏此层（按住上下拖 = 连续开关；Alt+点 = 只显示这一层）",
+    "showLayer": "显示此层（按住上下拖 = 连续开关；Alt+点 = 只显示这一层）",
+    "curveThumb": "曲线调整图层（作用于下方所有层）",
+    "backToBitmap": "点击切回编辑图层位图",
+    "layerBitmap": "图层位图",
+    "smartBadge": "智能图层（独立原生高清分辨率，非破坏性）",
+    "textBadge": "文字图层（位图由后端渲染，属性在属性面板「文字」组）",
+    "maskDisabled": "图层蒙版（已停用：不遮挡画面，数据保留）",
+    "maskEditing": "图层蒙版（当前正在编辑：白=显露，黑=遮蔽）",
+    "maskIdle": "图层蒙版（点击进入编辑）",
+    "shiftToggleHint": "Shift+点击 = 停用 / 启用",
+    "enableMask": "启用蒙版（恢复遮挡）",
+    "disableMask": "停用蒙版（暂时不遮挡，数据保留）",
+    "loadFailed": "载入失败：{reason}",
+    "renameHint": "{name}（双击改名）",
+    "locked": "已锁定（不可选中/编辑）",
+    "renameTip": "Enter 确认，Esc 取消"
+  },
+  "layerThumbs": {
+    "maskThumb": "图层蒙版缩略图（白=显露，黑=遮蔽）"
+  },
+  "layersPanel": {
+    "empty": "还没有图层。用菜单「编辑 → 粘贴」或「文件 → 导入图片为图层」加入第一张图。",
+    "loadErrors": "{count} 个图层载入失败：{first}",
+    "retry": "重试",
+    "commandTip": "{title}：{hint}"
+  },
+  "propertiesPanel": {
+    "noLayer": "未选中图层",
+    "position": "位置 {x}, {y} · 尺寸 {w}×{h}",
+    "pixelSize": " · 像素 {w}×{h}",
+    "flip": "翻转",
+    "flipTip": "翻转选中层的像素内容（镜像；不是旋转）",
+    "flipHorizontal": "⇄ 左右",
+    "flipVertical": "⇕ 上下",
+    "smart": "智能",
+    "smartTip": "智能图层操作",
+    "exportHd": "导出高清",
+    "rasterize": "栅格化",
+    "content": "内容",
+    "contentTip": "文字内容（逐字抄准原图）",
+    "font": "字体",
+    "fontTip": "系统字体或用户上传字体；找不到接近的就放弃该元素（skill ref/04）",
+    "defaultFont": "默认字体",
+    "fontSize": "字号",
+    "fontSizeTip": "字高（按大写字母/汉字量，不用行高）",
+    "style": "样式",
+    "styleTip": "粗体（合成加粗）与斜体",
+    "spacing": "字距/行距",
+    "spacingTip": "字距（em，负=紧）；多行时行距（倍数）",
+    "letterSpacingTip": "字距 em",
+    "lineHeightTip": "行距倍数",
+    "hAlign": "水平",
+    "hAlignTip": "墨迹相对文字框的水平对齐（按笔画边缘；多行时也是行间对齐）",
+    "hAlignOptions": {
+      "left": "左",
+      "center": "中",
+      "right": "右"
+    },
+    "vAlign": "垂直",
+    "vAlignTip": "墨迹相对文字框的垂直对齐（按笔画边缘，不按行框）",
+    "vAlignOptions": {
+      "top": "上",
+      "middle": "中",
+      "bottom": "下"
+    },
+    "box": "文字框",
+    "boxTip": "文字框左上角与宽高（画布像素）；宽或高留空 = 按墨迹尺寸",
+    "boxWidth": "宽",
+    "boxHeight": "高",
+    "autoSize": "自动",
+    "text": "文字",
+    "textTip": "文字层固化为普通像素层（保留当前渲染位图，丢掉文字属性）",
+    "rasterizeText": "栅格化文字",
+    "curve": "曲线",
+    "curveTip": "打开曲线编辑器（拖点实时生效，完成收一条撤销）",
+    "editCurve": "编辑曲线…",
+    "mask": "蒙版",
+    "maskTip": "蒙版编辑：铅笔涂白=显露、橡皮擦掉=遮蔽；再点一次回到画位图",
+    "exitMaskEdit": "退出蒙版编辑",
+    "editMask": "编辑蒙版",
+    "disableMask": "停用蒙版",
+    "enableMask": "启用蒙版",
+    "removeMask": "删除蒙版",
+    "textUnavailable": "文字属性不可用（textProps 未装配）",
+    "fitOverLeft": "左 {n}",
+    "fitOverRight": "右 {n}",
+    "fitOverTop": "上 {n}",
+    "fitOverBottom": "下 {n}",
+    "fitListSeparator": "，",
+    "fitSize": "墨迹 {inkW}×{inkH} / 框 {boxW}×{boxH}",
+    "fitOverflow": "超框（像素）：{over}；{size}，请调字号或框",
+    "fitInside": "墨迹在框内；{size}"
+  },
+  "referencePanel": {
+    "tip": "参考图叠图：选版本栈另一版或自带图片，半透明铺满画布对照；不参与保存，退出编辑器即丢",
+    "noOverlay": "不叠加",
+    "hideRef": "隐藏参考图（参考图还在，随时可再显示）",
+    "showRef": "显示参考图",
+    "pickFileTip": "选一张本地图片文件当参考图",
+    "pickFile": "选图",
+    "clipboardTip": "把剪贴板里的图片当参考图（Ctrl+C 复制的图都行）",
+    "fromClipboard": "从剪贴板",
+    "opacityTip": "参考图不透明度（0% = 全透）",
+    "loading": "载入中…",
+    "loadFailed": "载入失败"
+  },
+  "pendingGroup": {
+    "groupLabel": "待审图层",
+    "collapse": "收起待审列表",
+    "expand": "展开待审列表",
+    "title": "待审 {count}",
+    "visibleOnAria": "画布上正显示待审结果，点击隐藏",
+    "visibleOffAria": "画布上已隐藏待审结果，点击显示",
+    "visibleOnTip": "画布上正显示待审结果（点击隐藏）",
+    "visibleOffTip": "画布上已隐藏待审结果（点击显示）",
+    "approveTip": "采用这次抠图结果：落成图层并把底图补回",
+    "approve": "采用",
+    "rejectTip": "驳回这次结果：元素回到待做，等重新抠图",
+    "reject": "驳回",
+    "tag": "待审"
+  },
+  "uiSplit": {
+    "listSeparator": "、",
+    "attemptState": {
+      "running": "在抠",
+      "failed": "失败",
+      "adopted": "已采用",
+      "replaced": "被新尝试替换",
+      "rejected": "未采用",
+      "waiting": "待判断",
+      "stale": "已失效"
+    },
+    "attemptTitle": "第 {index} 次 · {state}",
+    "batchBar": {
+      "emptyTip": "先在元素详情里写好抠图提示词；待做、能抠、写了提示词的元素才会被批量提交",
+      "runTip": "按层级从顶往下逐个提交；被上层挡着等原因没提交的会在下面列出",
+      "submitting": "提交中…",
+      "batch": "批量抠图（{count}）"
+    },
+    "extractDrafts": {
+      "submitted": "已提交 {ok} 个",
+      "partial": "已提交 {ok} 个，{skipped} 个没提交：\n{lines}",
+      "skippedLine": "· {name}：{reason}",
+      "unknownReason": "未知原因"
+    },
+    "elementDetail": {
+      "noAttempt": "还没有尝试",
+      "noRecord": "（无记录）",
+      "promptTip": "抠图提示词：{cutout}\n移除提示词：{remove}",
+      "refCrop": "参照裁片",
+      "cutoutResult": "抠图结果",
+      "alpha": "透明通道",
+      "removalResult": "这次移除后的底图",
+      "clickToZoom": "{label}（点击查看大图）",
+      "locate": "定位到画布",
+      "noExtractText": "普通文字不抠图：交给 agent 走「移除 → 文字图层」。",
+      "adoptThis": "采纳这次"
+    },
+    "compareModal": {
+      "dialogLabel": "{name} 对比大图",
+      "modeGroup": "查看模式",
+      "singleMode": "单图",
+      "gridMode": "四格对比",
+      "prevSlot": "上一格（←）",
+      "nextSlot": "下一格（→）",
+      "close": "关闭",
+      "closeTip": "关闭（Esc）",
+      "emptySlot": "暂无画面",
+      "attemptSeq": "#{seq}",
+      "attemptGroup": "切换尝试",
+      "slotGroup": "切换画面",
+      "clickToSingle": "点击单图放大查看",
+      "shortcutsHint": "← / → 切格 · Esc 关闭"
+    },
+    "elementRow": {
+      "done": "已采用",
+      "wait": "抠好了，等 agent 判断",
+      "running": "正在抠",
+      "abandoned": "放弃",
+      "abandonedReason": "放弃：{reason}",
+      "locked": "被 {blockers} 压着",
+      "stale": "改框作废，需重抠：{note}",
+      "todo": "未做",
+      "textElement": "文字元素"
+    },
+    "extractForm": {
+      "cutoutLabel": "抠图提示词（抠出来的是什么）",
+      "cutoutTextPlaceholder": "文字元素：要逐字写出「{text}」",
+      "cutoutPlaceholder": "如：金币形状的圆形图标",
+      "removeLabel": "移除提示词（空 = 纯移除这块）",
+      "useRebuildLabel": "按原图走智能重建链（移除上层时把本元素修坏、需重修再抠时启用）",
+      "useRebuildTip": "仅当移除上层元素时对本元素的修补质量没达标、且本元素已抠过，需回原图重移上层修好本元素再重抠时勾选；普通重抠不要勾选。",
+      "elementRef": "{id}（{name}）",
+      "rebuildNote": "智能重建：将回到原图先移除 {chain} 修好本元素区域，再重抠 {id}（移除只用于重建画面，不改工作背景图层）。",
+      "rebuildRemoveLabel": "移除 {id}（{name}）的提示词（空 = 纯移除）",
+      "rebuildProgress": "智能重建中：{steps} → 抠 {id}",
+      "rebuildStep": "移除 {id}（{status}）",
+      "stepDone": "完成",
+      "stepRunning": "进行中",
+      "stepPending": "待办",
+      "rebuildFailed": "智能重建失败：{error}",
+      "unknownReason": "原因未知",
+      "inFlightTip": "这个元素正在抠，等它出结果",
+      "rebuildTip": "智能重建：回到原图先按链移除上方元素修好本元素区域，再重抠当前元素，结果进待审",
+      "redoTip": "已采用的元素：重新抠一次，结果进待审",
+      "submitTip": "提交抠图，结果进待审",
+      "inFlight": "正在抠…",
+      "submitting": "提交中…",
+      "rebuild": "智能重建",
+      "redo": "重抠",
+      "extractAgain": "再抠一次",
+      "extract": "抠图"
+    },
+    "filter": {
+      "all": "全部",
+      "todo": "未做",
+      "inflight": "在抠",
+      "stale": "重抠",
+      "done": "已采用",
+      "abandoned": "放弃"
+    },
+    "header": {
+      "countTip": "已完成 / 总数",
+      "toggleBoxes": "显示/隐藏元素框",
+      "filter": "筛选",
+      "log": "操作记录",
+      "stop": "停止"
+    },
+    "log": {
+      "empty": "暂无记录"
+    },
+    "ring": {
+      "summary": "采用 {done} · 待判断 {wait} · 在抠 {running} · 共 {total}"
+    },
+    "restore": {
+      "restored": "已从备份恢复工作底图（{time}）：草稿里找不到它，可能是被删除或被撤销了",
+      "dismiss": "知道了"
+    },
+    "stages": {
+      "list": "列清单",
+      "omissionCheck": "查漏",
+      "align": "对齐框",
+      "layering": "层级",
+      "cutout": "抠图",
+      "text": "文字",
+      "finish": "收工"
+    },
+    "stageState": {
+      "done": "已完成",
+      "current": "进行中",
+      "pending": "未到"
+    },
+    "stageAria": "{label}（{state}）",
+    "stageGroupLabel": "阶段",
+    "thumbs": {
+      "cropLabel": "裁片"
+    },
+    "viewModel": {
+      "jobStatus": {
+        "running": "进行中",
+        "done": "已完成",
+        "stopped": "已停止",
+        "discarded": "已丢弃",
+        "idle": "待开始",
+        "unknown": "未知状态"
+      },
+      "routeStart": {
+        "generated": "无图生成",
+        "existing": "已有图"
+      },
+      "routeEngine": {
+        "local": "本地 Qwen（不计费）"
+      },
+      "erasedBy": "所在区域已被 {list} 采用时覆盖过"
+    },
+    "jobAttempts": {
+      "regionLabel": "作业级底图修补",
+      "title": "底图修补（{total}）",
+      "pendingCount": "{count} 待采纳",
+      "apply": "采纳",
+      "applying": "采纳中…",
+      "applyTip": "采纳这次局部修补：只把修改区域贴回工作底图",
+      "states": {
+        "adopted": "已采用",
+        "waiting": "待判断",
+        "running": "进行中",
+        "failed": "失败",
+        "unknown": "未知"
+      }
+    },
+    "textForm": {
+      "hint": "普通文字不抠图：先移除底图文字，再按参数渲染独立文字图层。",
+      "underlayExtractedNote": "注意：下方 {names} 已独立成层，「移除→文字图层」只擦最底层背景，不会擦除已独立层上的文字。",
+      "contentLabel": "文字内容",
+      "removePromptLabel": "移除提示词（空 = 默认移除绿色区域）",
+      "defaultRemovePrompt": "移除图像中的绿色区域中的文字「{text}」",
+      "fontLabel": "字体",
+      "defaultFont": "系统默认（自动匹配中文）",
+      "fontSizeLabel": "字号 (px)",
+      "colorLabel": "颜色",
+      "runFull": "移除→文字图层",
+      "redoFull": "重新移除并重建",
+      "fullTip": "按元素框移除底图文字 → 采纳贴回 → 渲染并落文字图层",
+      "redoFullTip": "重新按元素框移除底图文字并重建文字图层",
+      "runningFull": "移除并重建中…",
+      "rebuildOnly": "仅重建文字",
+      "rebuildOnlyTip": "跳过底图移除，直接按上方参数重新渲染文字图层",
+      "rebuildingText": "重建文字中…",
+      "inFlight": "处理中…"
+    }
+  }
+}

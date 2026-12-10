@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>ui-split-server</AssemblyName>
+    <RootNamespace>UiSplitServer</RootNamespace>
+    <StartupObject>UiSplitServer.Program</StartupObject>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- ui-split 后端：单容器前后端架构。零引擎依赖（无 Godot、无 ONNX）。
+         SkiaSharp 是唯一图像库；SQLite 是唯一存储。 -->
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.10" />
+    <PackageReference Include="SkiaSharp" Version="4.150.1" />
+    <!-- SkiaSharp 主包不带 Linux 原生库：容器（linux-x64）里没有它 = libSkiaSharp.so 加载失败，
+         取回生图字节、字体列表等一切绘图全挂（2026-11-29 云端实测）。运行时依赖 libfontconfig1（Dockerfile 装）。 -->
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="4.150.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\UiSplitPixels\UiSplitPixels.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,121 @@
+{
+  "categories": [
+    {
+      "id": "artStyle",
+      "label": "画风",
+      "tags": [
+        { "id": "anime", "label": "动漫", "prompt": "anime style" },
+        { "id": "photorealistic", "label": "写实", "prompt": "photorealistic" },
+        { "id": "pixelArt", "label": "像素风", "prompt": "pixel art" },
+        { "id": "oilPainting", "label": "油画", "prompt": "oil painting" },
+        { "id": "watercolor", "label": "水彩", "prompt": "watercolor painting" },
+        { "id": "flatIllustration", "label": "扁平插画", "prompt": "flat illustration" },
+        { "id": "cyberpunk", "label": "赛博朋克", "prompt": "cyberpunk style" },
+        { "id": "ghibli", "label": "吉卜力", "prompt": "Studio Ghibli style" },
+        { "id": "urushihara", "label": "漆原智志", "prompt": "Satoshi Urushihara style (Langrisser character art), glossy lustrous cel shading, wet-look skin highlights, sexy bikini armor with mirror-polished metal, ornate 90s anime" },
+        { "id": "inkPainting", "label": "水墨", "prompt": "Chinese ink painting" },
+        { "id": "comic", "label": "美漫", "prompt": "American comic book style" },
+        { "id": "paperCutout", "label": "剪纸风", "prompt": "paper cutout style" },
+        { "id": "ukiyoe", "label": "浮世绘", "prompt": "ukiyo-e style" }
+      ]
+    },
+    {
+      "id": "japaneseAnime",
+      "label": "日本动画风",
+      "tags": [
+        { "id": "shinkai", "label": "新海诚", "prompt": "新海诚动画电影风：照片级写实背景，绚烂天空占据大幅画面，丁达尔光束穿透云层，镜头光晕与光斑粒子，高饱和蓝紫撞暖橙。Makoto Shinkai style, photorealistic luminous skies, dramatic god rays and lens flares, floating light particles, saturated blue-purple clashing with warm orange, wallpaper-quality background art" },
+        { "id": "kyoani", "label": "京都动画", "prompt": "京都动画风：柔和细腻的角色线条，日常系温润氛围，眼睛高光层次丰富，柔粉调打光，发丝与衣料的刻画一丝不苟，微表情演技细腻。Kyoto Animation style, soft delicate linework, warm slice-of-life atmosphere, multi-layered eye highlights, gentle pastel lighting, meticulous hair and fabric detail, nuanced micro-expression acting" },
+        { "id": "cel90s", "label": "90年代赛璐璐", "prompt": "90 年代日本赛璐璐动画风：手绘赛璐璐分层上色，硬边两阶色块阴影，厚重油画感背景美术，暗部深沉的蓝紫色调，多层叠加的眼睛高光，胶片颗粒与轻微扫描线抖动的标清质感。1990s Japanese cel animation style, hand-painted cel layers, hard-edged two-tone cel shading, richly painted backgrounds, deep saturated blue-purple shadows, multi-layered eye highlights, analog film grain with slight telecine flicker" },
+        { "id": "trigger", "label": "Trigger今石洋之", "prompt": "Trigger/今石洋之演出风：极端透视与大仰大俯构图，夸张到变形的角色姿态，速度线与集中线满屏，大面积平涂撞色色块，关节夸张拉伸的动态形变。Studio Trigger / Hiroyuki Imaishi style, extreme foreshortened perspective, exaggerated deformed poses, dense speed lines and action lines, bold flat clashing color blocks, kinetic squash-and-stretch deformation" },
+        { "id": "otomo", "label": "大友克洋", "prompt": "大友克洋《AKIRA》风：写实比例的人物解剖，密集精细的机械与都市背景刻画，电影感的夜景霓虹与高反差重阴影，破坏场面的碎片飞溅细节。Katsuhiro Otomo / AKIRA style, realistic anatomical proportions, densely detailed mechanical and urban backgrounds, cinematic neon night scenes with heavy high-contrast shadows, meticulous debris and destruction detail" },
+        { "id": "toriyama", "label": "鸟山明", "prompt": "鸟山明风：圆润块面的肌肉结构，干净利落的粗轮廓线，简洁大色块上色，明快欢快的冒险氛围，载具与机械的圆润工业造型。Akira Toriyama style, rounded chunky muscle volumes, clean bold outlines, simple flat color blocking, cheerful adventurous mood, rounded industrial vehicle designs" },
+        { "id": "shoujo", "label": "少女漫画", "prompt": "少女漫画风：占脸三分之一的水灵大眼带星芒高光，纤细柔美的线条，背景飘散花卉与网点纸渐变，角色周身环绕梦幻光斑与泡泡。shoujo manga style, huge sparkling eyes with star highlights, delicate slender linework, decorative flowers and screentone gradients, dreamy sparkles and bubbles floating around characters" },
+        { "id": "pantyStocking", "label": "吊带袜天使", "prompt": "《吊带袜天使》风（Gainax 今石洋之）：飞天小女警式的美式扁平卡通皮——超平涂色块、粗黑描边、尖角几何造型、波普高饱和配色；变身/高潮场面突然切换成高完成度日式写实光泽画风，两种画风对撞是招牌。Panty & Stocking with Garterbelt style (Gainax, Imaishi), Powerpuff-Girls-inspired flat American cartoon look with ultra-flat color blocks, thick black outlines, angular geometric designs, pop saturated palette, with sudden cuts to highly detailed glossy realistic anime rendering for transformation scenes" }
+      ]
+    },
+    {
+      "id": "americanAnimation",
+      "label": "美国动画风",
+      "tags": [
+        { "id": "disneyClassic", "label": "经典迪士尼", "prompt": "经典迪士尼手绘动画风：圆润讨喜的角色造型，流畅的挤压拉伸动作感，温暖的故事书配色，水彩质感背景，柔和体积光。classic Disney hand-drawn animation style, rounded appealing character designs, fluid squash-and-stretch motion feel, warm storybook color palette, watercolor backgrounds, soft volumetric light" },
+        { "id": "pixar3d", "label": "皮克斯3D", "prompt": "皮克斯 3D 动画风：圆润角色比例，次表面散射的 Q 弹皮肤，富有表现力的大眼睛，全局光照柔和环境光，明快饱和色彩，毛发纤维级细节。Pixar 3D animation style, rounded character proportions, subsurface-scattering skin, big expressive eyes, soft global illumination, bright saturated palette, fiber-level hair detail" },
+        { "id": "cartoonNetwork90s", "label": "90s美式卡通", "prompt": "90 年代 Cartoon Network 美式卡通：粗黑描边平涂色块，高饱和原色撞色，几何概括的夸张造型，背景平面色块配波点纹理。1990s Cartoon Network style, thick black outlines with flat cel colors, saturated primary color clashes, geometrically simplified exaggerated designs, flat backgrounds with halftone dot textures" },
+        { "id": "rubberHose", "label": "橡皮管动画", "prompt": "1930 年代橡皮管动画（茶杯头风）：无关节的橡皮管四肢，派形切片眼睛，复古胶片划痕与闪烁，褐色老电影色调，爵士时代道具纹理。1930s rubber hose animation style (Cuphead-like), limbless rubber-hose arms, pie-cut eyes, vintage film scratches and flicker, sepia-toned palette, jazz-age props and textures" },
+        { "id": "timBurton", "label": "蒂姆·波顿定格", "prompt": "蒂姆·波顿定格动画风：哥特式细长四肢与大眼睛角色，苍白月光冷调配色，条纹与螺旋纹样，歪斜的维多利亚式布景，手工人偶质感。Tim Burton stop-motion style, gothic spindly-limbed big-eyed characters, pale moonlit cold palette, stripes and spiral patterns, crooked Victorian sets, handmade puppet texture" },
+        { "id": "spiderVerse", "label": "平行宇宙", "prompt": "《蜘蛛侠：平行宇宙》风：漫画半调网点与拟声字纹理，色散重影，3D 底上叠大胆图形化粗线，抽帧式顿挫动感，霓虹街头配色。Spider-Verse style, comic halftone dots and onomatopoeia textures, chromatic aberration, bold graphic linework over 3D base, stuttery low-frame-rate kinetic feel, neon street color palette" },
+        { "id": "adultSwim", "label": "Adult Swim", "prompt": "Adult Swim 系扁平矢量风（瑞克和莫蒂）：细线勾边的扁平色块，呆滞圆点眼，低饱和灰调配色，简陋故意的背景几何。Adult Swim flat vector style (Rick and Morty-like), thin-outline flat color shapes, deadpan dot eyes, muted desaturated palette, deliberately crude geometric backgrounds" }
+      ]
+    },
+    {
+      "id": "r18Anime",
+      "label": "成人动画风(R18)",
+      "tags": [
+        { "id": "modernHentai", "label": "现代里番", "prompt": "现代里番动画风：油亮水润的肌肤高光与柔焦红晕，肉感夸张的体态刻画，汗珠与湿润反光细节，高饱和暖肉色调，柔光镜头感。modern hentai anime style, glossy wet-look skin highlights with soft airbrushed blush, exaggerated voluptuous body rendering, sweat and moisture sheen details, saturated warm flesh tones, soft-glow lens feel" },
+        { "id": "ova90sAdult", "label": "90s成人OVA", "prompt": "90 年代成人 OVA 赛璐璐风：手绘赛璐璐硬边阴影，暗部蓝紫色调，胶片颗粒与标清扫描线质感，成人向的成熟角色比例，暗光卧室场景的氛围刻画。1990s adult OVA cel style, hand-painted hard-edged cel shading, blue-purple shadow tones, film grain and SD scanline texture, mature adult character proportions, moody dim-lit interior atmosphere" },
+        { "id": "doujinCg", "label": "同人CG厚涂", "prompt": "同人 CG 厚涂风：厚重油彩式体积塑造，皮肤强光泽与水润高光，发丝分缕精细刻画，高完成度的商业同人封面质感。doujin CG painterly style, thick painterly volume rendering, strong glossy skin speculars and moist highlights, finely separated hair strands, high-polish commercial doujin cover quality" },
+        { "id": "erogeCg", "label": "美少女游戏CG", "prompt": "美少女游戏（eroge）CG 风：干净的赛璐璐上色配柔雾腮红渐变，超大反光眼睛与细致睫毛，柔光梦幻打光，静态 CG 的精美立绘构图。eroge visual novel CG style, clean cel coloring with soft hazy blush gradients, huge reflective eyes with detailed lashes, dreamy soft lighting, polished pin-up composition of a still event CG" }
+      ]
+    },
+    {
+      "id": "lighting",
+      "label": "光照",
+      "tags": [
+        { "id": "backlit", "label": "逆光", "prompt": "backlit" },
+        { "id": "neon", "label": "霓虹光", "prompt": "neon lighting" },
+        { "id": "goldenHour", "label": "黄金时刻", "prompt": "golden hour lighting" },
+        { "id": "soft", "label": "柔光", "prompt": "soft lighting" },
+        { "id": "dramatic", "label": "戏剧性光影", "prompt": "dramatic lighting" },
+        { "id": "volumetric", "label": "体积光", "prompt": "volumetric lighting" },
+        { "id": "cinematic", "label": "电影光", "prompt": "cinematic lighting" },
+        { "id": "rim", "label": "轮廓光", "prompt": "rim lighting" },
+        { "id": "moonlight", "label": "月光", "prompt": "moonlight" },
+        { "id": "warm", "label": "暖光", "prompt": "warm lighting" }
+      ]
+    },
+    {
+      "id": "camera",
+      "label": "镜头构图",
+      "tags": [
+        { "id": "closeUp", "label": "特写", "prompt": "close-up" },
+        { "id": "wideAngle", "label": "广角", "prompt": "wide-angle shot" },
+        { "id": "birdsEye", "label": "俯视", "prompt": "bird's-eye view" },
+        { "id": "lowAngle", "label": "仰视", "prompt": "low-angle shot" },
+        { "id": "shallowDof", "label": "浅景深", "prompt": "shallow depth of field" },
+        { "id": "symmetrical", "label": "对称构图", "prompt": "symmetrical composition" },
+        { "id": "fisheye", "label": "鱼眼", "prompt": "fisheye lens" },
+        { "id": "panoramic", "label": "全景", "prompt": "panoramic view" },
+        { "id": "macro", "label": "微距", "prompt": "macro shot" },
+        { "id": "ruleOfThirds", "label": "三分法构图", "prompt": "rule of thirds composition" }
+      ]
+    },
+    {
+      "id": "texture",
+      "label": "质感渲染",
+      "tags": [
+        { "id": "render3d", "label": "3D 渲染", "prompt": "3D render" },
+        { "id": "lineArt", "label": "手绘线稿", "prompt": "hand-drawn line art" },
+        { "id": "filmGrain", "label": "胶片颗粒", "prompt": "film grain" },
+        { "id": "lowPoly", "label": "低多边形", "prompt": "low poly" },
+        { "id": "claymation", "label": "黏土质感", "prompt": "claymation style" },
+        { "id": "pencilSketch", "label": "铅笔素描", "prompt": "pencil sketch" },
+        { "id": "crayon", "label": "蜡笔画", "prompt": "crayon drawing" },
+        { "id": "embroidery", "label": "刺绣风", "prompt": "embroidery style" },
+        { "id": "popArt", "label": "波普艺术", "prompt": "pop art" }
+      ]
+    },
+    {
+      "id": "quality",
+      "label": "质量词",
+      "tags": [
+        { "id": "masterpiece", "label": "杰作", "prompt": "masterpiece" },
+        { "id": "highlyDetailed", "label": "超精细", "prompt": "highly detailed" },
+        { "id": "8k", "label": "8K", "prompt": "8k resolution" },
+        { "id": "sharpFocus", "label": "锐利焦点", "prompt": "sharp focus" },
+        { "id": "bestQuality", "label": "最佳画质", "prompt": "best quality" },
+        { "id": "intricate", "label": "细节丰富", "prompt": "intricate details" },
+        { "id": "hdr", "label": "HDR", "prompt": "HDR" },
+        { "id": "awardWinning", "label": "获奖作品", "prompt": "award-winning" }
+      ]
+    }
+  ]
+}

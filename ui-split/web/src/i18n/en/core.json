@@ -1,0 +1,354 @@
+{
+  "angle": {
+    "elevation": {
+      "level0": "Eye level",
+      "up30": "Elevated 30°",
+      "up60": "High angle 60°",
+      "top": "Top-down"
+    },
+    "azimuth": {
+      "front": "Front",
+      "frontRight": "Front-right",
+      "frontRightSide": "Front-right side",
+      "right": "Right side",
+      "backRightSide": "Back-right side",
+      "backRight": "Back-right",
+      "back": "Back",
+      "backLeft": "Back-left",
+      "backLeftSide": "Back-left side",
+      "left": "Left side",
+      "frontLeftSide": "Front-left side",
+      "frontLeft": "Front-left"
+    }
+  },
+  "camera": {
+    "presets": {
+      "fixed": {
+        "label": "Fixed",
+        "desc": "Camera locked, steady frame"
+      },
+      "pushIn": {
+        "label": "Push In",
+        "desc": "Slow push toward the subject, tighter framing"
+      },
+      "pullOut": {
+        "label": "Pull Out",
+        "desc": "Slow pull back, reveal the surroundings"
+      },
+      "panLeft": {
+        "label": "Pan Left",
+        "desc": "Camera fixed, pan left"
+      },
+      "panRight": {
+        "label": "Pan Right",
+        "desc": "Camera fixed, pan right"
+      },
+      "truck": {
+        "label": "Trucking",
+        "desc": "Sideways move, background parallax"
+      },
+      "follow": {
+        "label": "Follow",
+        "desc": "Track the subject at the same speed"
+      },
+      "orbit": {
+        "label": "Orbit",
+        "desc": "Circle half way around the subject"
+      },
+      "crane": {
+        "label": "Crane",
+        "desc": "Vertical rise or drop, shifting viewpoint"
+      },
+      "handheld": {
+        "label": "Handheld",
+        "desc": "Documentary handheld, slight breathing"
+      },
+      "whip": {
+        "label": "Whip Pan",
+        "desc": "Fast whip pan, motion blur"
+      },
+      "dollyZoom": {
+        "label": "Dolly Zoom",
+        "desc": "Push-pull against zoom, dizzying background compression"
+      }
+    }
+  },
+  "promptTemplates": {
+    "characterDesign": "Character design",
+    "narrativeBlueprint": "Narrative blueprint",
+    "finishedNovel": "Finished novel",
+    "shootableScreenplay": "Shootable script",
+    "worldSetting": "Scene / worldbuilding",
+    "visualDescription": "Visual description",
+    "lyrics": "Lyrics"
+  },
+  "videoSegmentLabel": "{title} · Segment {order}",
+  "generate": {
+    "noProject": "No project selected (projectId is empty)",
+    "noCanvas": "No canvas selected (canvasId is empty)",
+    "refImageUnavailable": "Reference image unavailable: node {node} has no image (add or generate an image, then connect REF)",
+    "refMediaUnavailable": "{label} unavailable: node {node} has no content yet (attach a file or generate one, then connect REF)",
+    "refVideoLabel": "Reference video",
+    "refAudioLabel": "Reference audio",
+    "oneAudioSlice": "A Video Node can lock only one virtual audio slice",
+    "audioSliceInvalid": "The virtual audio slice is no longer valid: check the full-track source and cut points in Audio Split",
+    "styleRefUnavailable": "Style reference image unavailable: node {node} has no image (add an image to the style node)",
+    "firstFrameBroken": "The first-frame slot's link is no longer valid. Reconnect it or clear the slot.",
+    "lastFrameBroken": "The last-frame slot's link is no longer valid. Reconnect it or clear the slot.",
+    "fl2vaNeedsBoth": "Task mode FL2VA (first + last frame) needs one image each for the first and last frame",
+    "i2vaNeedsFirstSlot": "Task mode I2VA (first frame) needs an image as the first frame. Connect an image to the first-frame slot, or switch the task mode back to auto",
+    "l2vaNeedsLastSlot": "Task mode L2VA (last frame) needs an image as the last frame. Connect an image to the last-frame slot, or switch the task mode back to auto",
+    "i2vaNeedsFirstWire": "Task mode I2VA (first frame) needs an image as the first frame: connect an image, or switch the task mode back to auto",
+    "framesOverflow": "Task mode {mode} only takes frame slots; {leftover} extra reference image(s) will not be used (frame modes forbid reference media). Disconnect them before submitting.",
+    "frameNoRefMedia": "Task mode {mode} cannot use reference video/audio (frame modes forbid reference media). Disconnect them before submitting, or switch the task mode back to auto.",
+    "continueNoVideo": "The version the continue-from card points to has no playable result, so it cannot continue",
+    "continueNoTaskId": "The continue-from version has no parsable task id: {variantId}",
+    "cancelFailed": "Cancel failed: {reason}"
+  },
+  "matting": {
+    "presets": {
+      "hdClean": {
+        "label": "HD clean edges",
+        "hint": "Keep soft edges, shrink the edge 1px, feather 1px, and remove colour spill."
+      },
+      "pixelArt": {
+        "label": "Pixel art",
+        "hint": "Hard-edged output, no feathering, suits pixel outlines."
+      },
+      "hdOutlined": {
+        "label": "HD 2D with outline",
+        "hint": "Keep soft edges and un-mix blurred edges to protect dark ink lines."
+      }
+    },
+    "method": {
+      "chromaKey": {
+        "label": "Chroma key",
+        "hint": "Solid screen (magenta / green / blue). Judges by colour dominance, so same-coloured parts of the subject are less likely to be cut."
+      },
+      "lumaKey": {
+        "label": "Luma key",
+        "hint": "White or black background. Judges by brightness, suits pure white or black AI-generated backdrops."
+      },
+      "colorToAlpha": {
+        "label": "Colour to alpha",
+        "hint": "Removes the background colour globally, ignoring connectivity, so background colour inside gaps is removed too. Good for wire mesh, cutouts and fences. Subject colours matching the background will also be removed."
+      },
+      "edgeFlood": {
+        "label": "Edge flood",
+        "hint": "Floods connected same-coloured areas from the four canvas edges, without touching similar colours inside the subject. The subject must be separated from the edges."
+      },
+      "enclosedFlood": {
+        "label": "Enclosed flood",
+        "hint": "Removes only background enclosed by the subject (gaps between arm and body, between legs). Outside background is untouched. Complements edge flood."
+      },
+      "pickFlood": {
+        "label": "Picked area",
+        "hint": "Click the enclosed area on the source image to remove (gaps the automatic methods miss). It must be enclosed; clicks on outside background touching the canvas edge have no effect."
+      },
+      "neural": {
+        "label": "Neural matting",
+        "hint": "BiRefNet general matting for complex backgrounds and hair. Needs the local GPU (queued)."
+      }
+    },
+    "aux": {
+      "unmix": {
+        "label": "Edge unmix",
+        "hint": "Anti-aliased halos often go 2-3px deep; clearing only the outer rim leaves grey haze. This decides for each halo pixel whether it belongs to the background or the subject colour (key prerequisite for pixelation)."
+      },
+      "refine": {
+        "label": "Edge refine",
+        "hint": "Hard edges, shrink/grow, feathering, de-speckle and de-contamination on the existing alpha."
+      },
+      "temporal": {
+        "label": "Temporal stabilise",
+        "hint": "Cross-frame filtering to fix per-frame jitter (video only). Place it last."
+      },
+      "manual": {
+        "label": "Manual fix",
+        "hint": "Patch the alpha with brush strokes (single frame)."
+      }
+    },
+    "combine": {
+      "replace": {
+        "label": "Replace",
+        "hint": "Replace the existing alpha with this method's result."
+      },
+      "intersect": {
+        "label": "Intersect",
+        "hint": "Keep only pixels both judge as subject. Fixes 'bit too much'."
+      },
+      "union": {
+        "label": "Union",
+        "hint": "Keep a pixel if either judges it as subject. Fixes 'not cut cleanly'."
+      }
+    },
+    "temporalOrder": "Wrong order: Temporal stabilise (step {position}) needs a cross-frame window, so it must be the last step; steps after it would not get the frames they need.",
+    "alphaOrder": "Wrong order: step {position} \"{label}\" only refines an existing alpha, so a step that produces transparency must come before it (chroma key / luma key / flood / neural matting / manual fix).",
+    "noEnabledOp": "At least one enabled step is required (all disabled means nothing runs)",
+    "noAlphaSource": "This recipe has no step that produces transparency. Edge refine (de-contaminate / hard edges / shrink-grow / feather) and edge unmix only refine an existing alpha, and do nothing on fully opaque pixels. Enable a keying step (or neural matting / manual fix).",
+    "temporalDuplicate": "Temporal stabilise is already here. One is enough (its window sits at the very end), and one of two would necessarily not be last. Edit the existing one instead.",
+    "emptyRecipe": "Empty recipe"
+  },
+  "pixelize": {
+    "methodCenters": "Centre matrix (default)",
+    "methodMeshLines": "Classic grid lines",
+    "paletteNone": "Any (auto from image)",
+    "ditherNone": "None",
+    "unsupportedPixelizeVersion": "Unsupported pixelize settings version: {version}",
+    "unsupportedShrinkVersion": "Unsupported shrink settings version: {version}",
+    "pitchManual": "Manual source pitch {pitch}px",
+    "autoDetectGridLines": "Auto-detect pitch and grid lines",
+    "autoDetectCenters": "Auto-detect pitch and cell centres",
+    "meshLinesMethod": "Classic grid-line method",
+    "blockSize": "Block {n}px",
+    "denoise": "Denoise",
+    "preserveDetail": "Keep detail",
+    "maxColors": "Max {n} colours",
+    "outlineAdd": "Add outline",
+    "outlineEnhanceClean": "Smart outline · clean",
+    "outlineEnhanceKeep": "Smart outline · keep detail",
+    "outlineProtect": "Protect outline",
+    "shrinkRealPixel": "Shrink to true pixels",
+    "shrinkCellSize": "{n}px per cell"
+  },
+  "overlay": {
+    "downloading": "Downloading…",
+    "pending": "Queued…"
+  },
+  "audio": {
+    "readFailed": "Failed to read audio (HTTP {status})"
+  },
+  "voice": {
+    "femaleGentle": "Female · gentle",
+    "femaleBright": "Female · bright",
+    "maleDeep": "Male · deep",
+    "maleBright": "Male · bright",
+    "child": "Child"
+  },
+  "compose": {
+    "segmentRangeChanged": "Video split segment range has changed: {label}",
+    "videoClipNoSource": "Video clip has no source to render: {title} (attach a video or generate one first)",
+    "audioClipNoSource": "Audio clip has no source to render: {title}",
+    "overlayNoSource": "Image overlay has no source to render: {title}",
+    "noVideoClips": "The timeline has no video clips yet, so the composite cannot be rendered",
+    "chainMultiRef": "\"{sourceNodeId}\" is referenced by several continuation segments and cannot be aligned automatically. Keep only one continuation chain, or place the clips by hand."
+  },
+  "spine": {
+    "noKeyframes": "{what} track has no valid keyframes",
+    "invalidJson": "Not valid JSON: {detail}",
+    "notObject": "The spine skeleton must be a JSON object",
+    "missingBones": "Missing the bones array",
+    "boneNoName": "A bone has no name",
+    "boneDuplicate": "Duplicate bone name: {name}",
+    "boneParentMissing": "Bone {name}'s parent bone {parent} does not exist or comes after it (spine requires parents before children)",
+    "noBones": "No bones at all",
+    "slotBoneMissing": "Slot {name} points to a missing bone {bone}",
+    "boneTrack": "Bone {bone} {kind}",
+    "deformNoMesh": "Animation {anim} writes deform to slot {slot}, but that slot has no mesh attachment (deform only works on meshes)",
+    "deformNoKeyframes": "Animation {anim}, slot {slot}: the deform track has no valid keyframes",
+    "atlasNoPages": "The atlas has no page image (missing png/webp file line)",
+    "atlasNoRegions": "The atlas has no regions"
+  },
+  "errors": {
+    "noProject": "No project selected",
+    "noRevealTarget": "There is no file to locate right now",
+    "noRevealPath": "The current version has no local path or variant id",
+    "canvas2d": "2D canvas is unavailable",
+    "imageNotLoaded": "The image has not finished loading, so it cannot be used as a reference image",
+    "imageEncodeFailed": "Failed to encode the image as PNG",
+    "readImageFailed": "Failed to read image ({status}): {path}",
+    "registerNoVariant": "Asset registration failed: the backend returned no variantId",
+    "sliceEncodeFailed": "Failed to encode the slice as PNG",
+    "videoDecodeTimeout": "Video decoding timed out",
+    "videoDecodeFailed": "Video decoding failed",
+    "videoSeekFailed": "Failed to seek the video",
+    "videoNotLoaded": "The video has not finished loading, so frames cannot be extracted",
+    "frameEncodeFailed": "Failed to encode the frame as PNG",
+    "videoSplitSegmentOnly": "Video Split can only connect downstream from a specific segment output",
+    "videoSegmentInvalid": "The video segment is no longer valid: check the video source and cut points of Video Split",
+    "videoSplitRefOnly": "Video Split can only connect to Video REF from a specific segment output"
+  },
+  "batch": {
+    "stageExtracting": "Extracting",
+    "stageSaving": "Saving",
+    "stageProcessing": "Processing",
+    "progressLine": "{stage} · {done}{total} frames"
+  },
+  "download": {
+    "fallbackName": "output"
+  },
+  "refLib": {
+    "untitled": "Untitled"
+  },
+  "localMedia": {
+    "browseTitle": "Choose a local file",
+    "localFileName": "Local file"
+  },
+  "storyboard": {
+    "groupTitle": "Video {n}",
+    "defaultTitle": "Canvas storyboard",
+    "readOverflow": "The storyboard is larger than the editor can load. Use the range reader to keep reading.",
+    "noProject": "No project selected yet",
+    "noCanvas": "No canvas selected yet",
+    "canvasSwitched": "The canvas was switched. Queued edits for the original canvas were not submitted.",
+    "savedThenSwitched": "The original canvas was saved, but the current canvas has changed",
+    "refreshFailed": "Failed to reload the storyboard after writing it"
+  },
+  "session": {
+    "connecting": "Connecting…",
+    "browseFailed": "Failed to open the folder picker: {reason}",
+    "createFailed": "Failed to create project: {reason}",
+    "deleteFailed": "Failed to delete project: {reason}"
+  },
+  "audioSplit": {
+    "noTaggedVideo": "No video with a full-track slice marker is connected",
+    "mixedSequences": "The connected slice videos come from different full tracks and cannot be arranged automatically",
+    "duplicateSegment": "Segment {n} has several videos connected. Keep only one.",
+    "sliceMarkerLost": "The full-track slice marker is no longer valid. Reconnect it."
+  },
+  "videoMode": {
+    "auto": "Auto",
+    "text": "Text to video",
+    "multiRef": "Multi-ref",
+    "firstLast": "Text / first-last frame"
+  },
+  "grid": {
+    "nodeTitle": "{source} · {cols}×{rows} grid",
+    "missingVariant": "Grid split: missing variantId (refusing to place an unregistered cell)",
+    "cellLabel": "Grid split row {row}, col {col}"
+  },
+  "link": {
+    "connectFailed": "Could not connect: {from} → {to} (type mismatch or input already in use)"
+  },
+  "graphData": {
+    "commandFailed": "Canvas command failed: {reason}",
+    "firstLastMaxTwo": "First/last-frame mode takes at most 2 reference images (first + last frame). Disconnect the extra links, or switch to Multi-ref mode.",
+    "refPickMode": "Reference pick mode: click Image/Video/Audio nodes on the canvas to add or remove references (Esc or Done to exit)",
+    "refRemoved": "Reference removed: {node} ✕ {video}",
+    "refRejected": "Could not add reference: the link was rejected by the rules (duplicate or invalid connection)",
+    "refAdded": "Reference added: {node} → {video}",
+    "metaNodeLocked": "The Metadata system node cannot be deleted, but its content can be edited directly",
+    "arranged": "Arranged canvas: grid layout by link order (Alt+Shift+F)",
+    "sheetLocated": "Located the Sheet node on the canvas",
+    "sheetOpenedStatus": "Opened .sprite.tres ({frames} frames)",
+    "sheetOpenedNote": "Opened {path} → restored Source image (Image) → Sheet (saving is derived by dragging from the ports to Save)",
+    "noTresPath": "No .tres path (the source image is not connected or not split into frames)",
+    "sheetSaved": "Saved · {time}"
+  },
+  "nodeFactory": {
+    "titles": {
+      "storyboard": "Storyboard",
+      "style": "Style",
+      "grid": "Grid",
+      "audioSplit": "Audio split",
+      "videoSplit": "Video split",
+      "scene3d": "3D director stage",
+      "anim": "Skeletal animation"
+    },
+    "derivedFromDrag": "Derived {type} from a drag (auto-connected)",
+    "addedEmpty": "Added node: {type} (empty, connect manually)",
+    "added": "Added node: {type}",
+    "originalLabel": "Original",
+    "droppedImage": "Dropped into Image node: {path}"
+  }
+}

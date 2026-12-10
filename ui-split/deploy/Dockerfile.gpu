@@ -1,0 +1,39 @@
+# ui-split GPU 推理层镜像（ModelScope 创空间 Docker SDK · GPU 档）
+# 构建上下文 = **GPU 空间仓库根，且是摊平布局**：`gpu-server/` 与 `entrypoint.gpu.sh` 必须在根下
+# （不带 ui-split/ 前缀——下面两处 COPY 就是这么写的）。组装命令见 deploy/SPACE_PUSH.md 第二节。
+#
+# ⚠ 这个文件**不能**在 monorepo 根直接 `docker build -f ... .`：那两条 COPY 相对仓库根会找不到路径。
+# 本地验证要么按 SPACE_PUSH.md 组装一份摊平 staging 再构建，要么跳过（靠空间侧构建日志判断）。
+#
+# 空间 README.md 顶部须声明（GPU_TIER.md 有完整样例）：
+#   sdk: docker
+#   app_port: 7860
+#
+# 模型**不进镜像**（创空间镜像磁盘限制）：entrypoint 在容器启动时经 modelscope CLI 拉
+# Qwen-Image-2.1-Turbo 到数据卷（MODEL_DIR）；LoRA 由 owner 上传到空间数据卷
+# （LORA_DIR，网页文件管理一次上传、持久化）。镜像只装依赖（torch/diffusers ~8GB）。
+
+FROM pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime
+
+# Pillow/uvicorn 需要的基础库；git 供「发布版 diffusers 缺 QwenImage21* 时改装主干」留路。
+RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+COPY gpu-server/requirements.txt ./requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY gpu-server/ ./
+
+# 模型与 LoRA 落数据卷（创空间挂 /data 持久盘；本地跑可自定义）。
+ENV MODEL_DIR=/data/models/qwen-image-2.1-turbo \
+    LORA_DIR=/data/models/lora \
+    HF_ENDPOINT=https://www.modelscope.cn \
+    MODEL_ID=Qwen/Qwen-Image-2.1-Turbo \
+    PORT=7860
+
+EXPOSE 7860
+# entrypoint：先拉模型（已存在则跳过），再起 uvicorn。日志全走 stdout/stderr（创空间可看）。
+COPY entrypoint.gpu.sh /entrypoint.gpu.sh
+RUN chmod +x /entrypoint.gpu.sh
+ENTRYPOINT ["/entrypoint.gpu.sh"]

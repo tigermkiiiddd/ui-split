@@ -1,0 +1,16 @@
+{
+  // 抠图预制提示词（单源）：前端「AI 移除拆图」弹窗 + skill 写法指导共用。
+  // 组合顺序（对齐教程四段结构）：①对象按钮（【】里的词）→ ②贴身移除（可选）→ ③「去除遮挡并补全」复选框 → ④「保留阴影光影」复选框 → 固定后缀。
+  // 子句间用逗号串接；③④自带句尾分号；一个子句都没有时固定后缀前落分号。
+  "targets": [
+    { "id": "subject", "label": "主体", "hint": "不指明对象，抠出蒙版范围里的主体", "word": "主体", "placeholder": false },
+    { "id": "character", "label": "角色", "hint": "角色：把占位换成具体角色描述", "word": "XX角色", "placeholder": true },
+    { "id": "icon", "label": "图标", "hint": "抠图标", "word": "图标", "placeholder": false },
+    { "id": "uiText", "label": "UI 文字", "hint": "抠界面上的文字（不指明是哪几个字）", "word": "UI文字", "placeholder": false },
+    { "id": "exactText", "label": "指定文字", "hint": "抠界面上的某一段文字：把占位换成完整的文字内容", "word": "xxxxxxx", "placeholder": true }
+  ],
+  "keepTail": "保持原有位置、比例、视角、颜色、材质和未遮挡细节不变，输出透明背景PNG。",
+  "completeBody": "移除背景和所有外部遮挡物，补全其被遮挡的部分并显示完整主体；",
+  "nearRemoveTemplate": "，移除{item}",
+  "keepShadowBody": "保留主体周围的投影、接触阴影和光影；"
+}

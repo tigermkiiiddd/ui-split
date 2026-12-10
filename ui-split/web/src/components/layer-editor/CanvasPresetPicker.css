@@ -1,0 +1,301 @@
+/* 初始界面：图形化画布尺寸选择器。
+   视觉目标：像编辑器，不像表单——大比例卡、选中态用 accent 高亮、
+   自定义尺寸收在底部一行（不再竖排挤压）。颜色/字号只用 app.css :root 既有 token。 */
+
+.le-cp {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+  padding: 40px 32px;
+  background: var(--canvas-bg);
+  overflow: auto;
+  user-select: none;
+}
+
+/* ---- 标题区 ---- */
+.le-cp-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  text-align: center;
+}
+.le-cp-title {
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: 0.2px;
+}
+.le-cp-hint {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* ---- 预设网格 ---- */
+.le-cp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 150px));
+  gap: 14px;
+  justify-content: center;
+  width: 100%;
+  max-width: 740px;
+}
+
+.le-cp-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 12px 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.1s ease;
+}
+.le-cp-card:hover {
+  background: var(--panel-3);
+  border-color: var(--node-border-hover);
+}
+.le-cp-card:active {
+  transform: scale(0.985);
+}
+/* 选中态：accent 描边 + 外发光（与工具栏选中同一语言） */
+.le-cp-card.on {
+  background: var(--sel-bg);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent), 0 0 12px var(--accent-glow);
+}
+
+/* ---- 比例示意图 ---- */
+.le-cp-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+}
+.le-cp-shape {
+  display: block;
+  background: color-mix(in srgb, var(--text) 6%, transparent);
+  border: 1.5px solid color-mix(in srgb, var(--text) 35%, transparent);
+  border-radius: 3px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.le-cp-card:hover .le-cp-shape {
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  border-color: var(--accent);
+}
+.le-cp-card.on .le-cp-shape {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* ---- 卡片文字 ---- */
+.le-cp-name {
+  font-size: var(--fs-base);
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.2;
+}
+.le-cp-ratio {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.le-cp-res {
+  font-size: var(--fs-sm);
+  color: var(--text-dim);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.2px;
+}
+.le-cp-res.alt {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* ---- 底部自定义区：一行，宽/高并排 ---- */
+.le-cp-custom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+.le-cp-custom-label {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.le-cp-custom input {
+  width: 76px;
+  padding: 5px 8px;
+  background: var(--input-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.le-cp-custom input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.le-cp-custom input.bad {
+  border-color: var(--danger);
+}
+/* 尺寸快捷下拉：与手动输入同一行、同一观感 */
+.le-cp-select {
+  padding: 5px 8px;
+  background: var(--input-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+}
+.le-cp-select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.le-cp-select:disabled {
+  color: var(--muted);
+  opacity: 0.6;
+}
+.le-cp-times {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+.le-cp-apply {
+  padding: 6px 14px;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm);
+  color: #fff;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.le-cp-apply:hover:not(:disabled) {
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+}
+.le-cp-apply:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* 16 倍数说明 */
+.le-cp-note {
+  font-size: 11px;
+  color: var(--muted);
+  opacity: 0.8;
+  white-space: nowrap;
+}
+.le-cp-note.bad {
+  color: var(--danger);
+  opacity: 1;
+}
+
+/* 演示项目入口 */
+.le-cp-demo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  width: 100%;
+  max-width: 480px;
+}
+.le-cp-demo-btn {
+  padding: 7px 18px;
+  background: var(--panel);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.le-cp-demo-btn:hover:not(:disabled) {
+  background: var(--sel-bg);
+}
+.le-cp-demo-btn:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+.le-cp-demo-hint {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* 通用画布加载遮罩（演示项目 / 导入工程 / 切大图层工程共用） */
+.le-stage-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--canvas-bg) 82%, transparent);
+  backdrop-filter: blur(4px);
+  pointer-events: auto;
+}
+.le-stage-loading-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  min-width: 220px;
+  padding: 20px 26px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+}
+.le-stage-spinner {
+  width: 26px;
+  height: 26px;
+  border: 2.5px solid var(--line);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: le-spin 0.8s linear infinite;
+}
+@keyframes le-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.le-stage-loading-text {
+  font-size: var(--fs-sm);
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.le-stage-loading-bar {
+  width: 180px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+.le-stage-loading-fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.12s ease-out;
+}

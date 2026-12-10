@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- 拆层纯算法公共层（monorepo shared 判据见 docs/specs/2026-11-25-hosted-platform-plan.md §3）。
+         零身份键、零服务状态：老编辑器与新 ui-split 共用同一份，算法一处修两边生效。 -->
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp" Version="4.150.1" />
+  </ItemGroup>
+</Project>

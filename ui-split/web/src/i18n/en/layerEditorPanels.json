@@ -1,0 +1,328 @@
+{
+  "colorPanel": {
+    "paletteTip": "Palette (kept in this browser): click = set foreground · Alt+click = set background · Ctrl+click = remove",
+    "addToPalette": "Add the current foreground colour to the palette"
+  },
+  "fgBgPicker": {
+    "pairTip": "Foreground / background (X swap · D reset to black & white; the pencil paints in the foreground)",
+    "foreground": "Foreground colour (the pencil paints with this)",
+    "background": "Background colour (Alt+eyedropper samples into here)"
+  },
+  "layerOpacityBar": {
+    "opacity": "Opacity",
+    "lockTip": "{title}: {hint}"
+  },
+  "layerRow": {
+    "hideLayer": "Hide this layer (drag up/down to toggle many; Alt+click = solo this layer)",
+    "showLayer": "Show this layer (drag up/down to toggle many; Alt+click = solo this layer)",
+    "curveThumb": "Curve adjustment layer (applies to all layers below)",
+    "backToBitmap": "Click to return to editing the layer bitmap",
+    "layerBitmap": "Layer bitmap",
+    "smartBadge": "Smart layer (native high-res, non-destructive)",
+    "textBadge": "Text layer (bitmap rendered by the backend; properties in the Text group of the Properties panel)",
+    "maskDisabled": "Layer mask (disabled: not hiding anything, data kept)",
+    "maskEditing": "Layer mask (editing now: white = reveal, black = hide)",
+    "maskIdle": "Layer mask (click to edit)",
+    "shiftToggleHint": "Shift+click = disable / enable",
+    "enableMask": "Enable mask (hide again)",
+    "disableMask": "Disable mask (stop hiding for now, data kept)",
+    "loadFailed": "Failed to load: {reason}",
+    "renameHint": "{name} (double-click to rename)",
+    "locked": "Locked (cannot be selected or edited)",
+    "renameTip": "Enter to confirm, Esc to cancel"
+  },
+  "layerThumbs": {
+    "maskThumb": "Layer mask thumbnail (white = reveal, black = hide)"
+  },
+  "layersPanel": {
+    "empty": "No layers yet. Use Edit → Paste or File → Import image as layer to add the first image.",
+    "loadErrors": "{count} layer(s) failed to load: {first}",
+    "retry": "Retry",
+    "commandTip": "{title}: {hint}"
+  },
+  "propertiesPanel": {
+    "noLayer": "No layer selected",
+    "position": "Position {x}, {y} · Size {w}×{h}",
+    "pixelSize": " · Pixels {w}×{h}",
+    "flip": "Flip",
+    "flipTip": "Mirror the layer's pixels (mirror, not rotate)",
+    "flipHorizontal": "⇄ Horizontal",
+    "flipVertical": "⇕ Vertical",
+    "smart": "Smart",
+    "smartTip": "Smart layer actions",
+    "exportHd": "Export HD",
+    "rasterize": "Rasterize",
+    "content": "Content",
+    "contentTip": "Text content (copy the original exactly, character by character)",
+    "font": "Font",
+    "fontTip": "System font or an uploaded font; if no close match is found, drop this element (skill ref/04)",
+    "defaultFont": "Default font",
+    "fontSize": "Size",
+    "fontSizeTip": "Glyph height (based on capitals / CJK characters, not line height)",
+    "style": "Style",
+    "styleTip": "Bold (synthetic) and italic",
+    "spacing": "Tracking / leading",
+    "spacingTip": "Tracking in em (negative = tighter); line spacing multiplier for multi-line text",
+    "letterSpacingTip": "Tracking in em",
+    "lineHeightTip": "Line spacing multiplier",
+    "hAlign": "Horizontal",
+    "hAlignTip": "Horizontal alignment of the ink within the text box (by stroke edges; also aligns lines in multi-line text)",
+    "hAlignOptions": {
+      "left": "Left",
+      "center": "Center",
+      "right": "Right"
+    },
+    "vAlign": "Vertical",
+    "vAlignTip": "Vertical alignment of the ink within the text box (by stroke edges, not line boxes)",
+    "vAlignOptions": {
+      "top": "Top",
+      "middle": "Middle",
+      "bottom": "Bottom"
+    },
+    "box": "Text box",
+    "boxTip": "Top-left corner and size of the text box (canvas pixels); leave width or height empty = fit to the ink",
+    "boxWidth": "W",
+    "boxHeight": "H",
+    "autoSize": "Auto",
+    "text": "Text",
+    "textTip": "Flatten the text layer into a normal pixel layer (keeps the current rendered bitmap, drops text properties)",
+    "rasterizeText": "Rasterize text",
+    "curve": "Curve",
+    "curveTip": "Open the curve editor (drag points to apply live; one undo step when done)",
+    "editCurve": "Edit curve…",
+    "mask": "Mask",
+    "maskTip": "Mask editing: pencil in white = reveal, eraser = hide; click again to return to the layer bitmap",
+    "exitMaskEdit": "Exit mask editing",
+    "editMask": "Edit mask",
+    "disableMask": "Disable mask",
+    "enableMask": "Enable mask",
+    "removeMask": "Delete mask",
+    "textUnavailable": "Text properties unavailable (textProps not wired up)",
+    "fitOverLeft": "left {n}",
+    "fitOverRight": "right {n}",
+    "fitOverTop": "top {n}",
+    "fitOverBottom": "bottom {n}",
+    "fitListSeparator": ", ",
+    "fitSize": "Ink {inkW}×{inkH} / box {boxW}×{boxH}",
+    "fitOverflow": "Overflows the box (px): {over}; {size}. Adjust the size or the box.",
+    "fitInside": "Ink is inside the box; {size}"
+  },
+  "referencePanel": {
+    "tip": "Reference overlay: pick another version from the version stack or your own image, shown semi-transparent over the canvas for comparison; not saved, gone when you leave the editor",
+    "noOverlay": "No overlay",
+    "hideRef": "Hide reference (it stays loaded, can be shown again any time)",
+    "showRef": "Show reference",
+    "pickFileTip": "Pick a local image file as the reference",
+    "pickFile": "Pick image",
+    "clipboardTip": "Use the clipboard image as the reference (anything copied with Ctrl+C works)",
+    "fromClipboard": "From clipboard",
+    "opacityTip": "Reference opacity (0% = fully transparent)",
+    "loading": "Loading…",
+    "loadFailed": "Failed to load"
+  },
+  "pendingGroup": {
+    "groupLabel": "Pending layers",
+    "collapse": "Collapse pending list",
+    "expand": "Expand pending list",
+    "title": "Pending {count}",
+    "visibleOnAria": "Pending results are shown on the canvas, click to hide",
+    "visibleOffAria": "Pending results are hidden on the canvas, click to show",
+    "visibleOnTip": "Pending results are shown on the canvas (click to hide)",
+    "visibleOffTip": "Pending results are hidden on the canvas (click to show)",
+    "approveTip": "Adopt this cutout: becomes a layer and the base image is restored behind it",
+    "approve": "Adopt",
+    "rejectTip": "Reject this result: the element goes back to todo and needs a new cutout",
+    "reject": "Reject",
+    "tag": "Pending"
+  },
+  "uiSplit": {
+    "listSeparator": ", ",
+    "attemptState": {
+      "running": "Cutting out",
+      "failed": "Failed",
+      "adopted": "Adopted",
+      "replaced": "Replaced by a newer attempt",
+      "rejected": "Not adopted",
+      "waiting": "Awaiting review",
+      "stale": "Stale"
+    },
+    "attemptTitle": "Attempt {index} · {state}",
+    "batchBar": {
+      "emptyTip": "First write a cutout prompt in the element details; only todo, cuttable elements with a prompt are submitted in batch",
+      "runTip": "Submits one by one from the top layer down; elements skipped for reasons such as being blocked from above are listed below",
+      "submitting": "Submitting…",
+      "batch": "Cut out batch ({count})"
+    },
+    "extractDrafts": {
+      "submitted": "Submitted {ok}",
+      "partial": "Submitted {ok}, {skipped} not submitted:\n{lines}",
+      "skippedLine": "· {name}: {reason}",
+      "unknownReason": "Unknown reason"
+    },
+    "elementDetail": {
+      "noAttempt": "No attempts yet",
+      "noRecord": "(no record)",
+      "promptTip": "Cutout prompt: {cutout}\nRemove prompt: {remove}",
+      "refCrop": "Reference crop",
+      "cutoutResult": "Cutout result",
+      "alpha": "Alpha channel",
+      "removalResult": "Base image after this removal",
+      "clickToZoom": "{label} (click to view larger)",
+      "locate": "Locate on canvas",
+      "noExtractText": "Plain text is not cut out: hand it to the agent to run Remove → text layer.",
+      "adoptThis": "Adopt this result"
+    },
+    "compareModal": {
+      "dialogLabel": "{name} comparison preview",
+      "modeGroup": "View mode",
+      "singleMode": "Single",
+      "gridMode": "2×2 Grid",
+      "prevSlot": "Previous slot (←)",
+      "nextSlot": "Next slot (→)",
+      "close": "Close",
+      "closeTip": "Close (Esc)",
+      "emptySlot": "No image",
+      "attemptSeq": "#{seq}",
+      "attemptGroup": "Switch attempt",
+      "slotGroup": "Switch view",
+      "clickToSingle": "Click to zoom in",
+      "shortcutsHint": "← / → switch · Esc close"
+    },
+    "elementRow": {
+      "done": "Adopted",
+      "wait": "Cut out, awaiting the agent's decision",
+      "running": "Cutting out",
+      "abandoned": "Abandoned",
+      "abandonedReason": "Abandoned: {reason}",
+      "locked": "Covered by {blockers}",
+      "stale": "Box changed, cutout void, needs redo: {note}",
+      "todo": "Todo",
+      "textElement": "Text element"
+    },
+    "extractForm": {
+      "cutoutLabel": "Cutout prompt (what to cut out)",
+      "cutoutTextPlaceholder": "Text element: write exactly “{text}”",
+      "cutoutPlaceholder": "e.g. a round coin-shaped icon",
+      "removeLabel": "Remove prompt (empty = plain removal of this area)",
+      "useRebuildLabel": "Smart rebuild chain from original (enable if removing upper layers damaged this element)",
+      "useRebuildTip": "Check only when removing upper layers left this element poorly inpainted or distorted after it was already cut out, so you need to go back to the original, re-remove upper layers to repair this element, and cut it out again; leave unchecked for a normal redo.",
+      "elementRef": "{id} ({name})",
+      "rebuildNote": "Smart rebuild: goes back to the original to remove {chain} and repair this element's area first, then re-cuts {id} (removals only rebuild the input image and do not change the working background layer).",
+      "rebuildRemoveLabel": "Remove prompt for {id} ({name}) (empty = plain removal)",
+      "rebuildProgress": "Smart rebuilding: {steps} → cut out {id}",
+      "rebuildStep": "Remove {id} ({status})",
+      "stepDone": "done",
+      "stepRunning": "in progress",
+      "stepPending": "pending",
+      "rebuildFailed": "Smart rebuild failed: {error}",
+      "unknownReason": "unknown",
+      "inFlightTip": "This element is being cut out, wait for the result",
+      "rebuildTip": "Smart rebuild: go back to the original, remove the upper elements along the chain to repair this element's area, then re-cut it; the result goes to review",
+      "redoTip": "Adopted element: cut out again, the result goes to review",
+      "submitTip": "Submit the cutout; the result goes to review",
+      "inFlight": "Cutting out…",
+      "submitting": "Submitting…",
+      "rebuild": "Smart rebuild",
+      "redo": "Redo",
+      "extractAgain": "Cut out again",
+      "extract": "Cut out"
+    },
+    "filter": {
+      "all": "All",
+      "todo": "Todo",
+      "inflight": "Cutting out",
+      "stale": "Redo",
+      "done": "Adopted",
+      "abandoned": "Abandoned"
+    },
+    "header": {
+      "countTip": "Done / total",
+      "toggleBoxes": "Show / hide element boxes",
+      "filter": "Filter",
+      "log": "Activity log",
+      "stop": "Stop"
+    },
+    "log": {
+      "empty": "No entries"
+    },
+    "ring": {
+      "summary": "Adopted {done} · Awaiting review {wait} · Cutting out {running} · Total {total}"
+    },
+    "restore": {
+      "restored": "Working base image was restored from backup ({time}): it is missing from the draft, probably deleted or undone.",
+      "dismiss": "Got it"
+    },
+    "stages": {
+      "list": "List items",
+      "omissionCheck": "Check omissions",
+      "align": "Align boxes",
+      "layering": "Layering",
+      "cutout": "Cut out",
+      "text": "Text",
+      "finish": "Finish"
+    },
+    "stageState": {
+      "done": "done",
+      "current": "in progress",
+      "pending": "not yet"
+    },
+    "stageAria": "{label} ({state})",
+    "stageGroupLabel": "Stages",
+    "thumbs": {
+      "cropLabel": "Crop"
+    },
+    "viewModel": {
+      "jobStatus": {
+        "running": "Running",
+        "done": "Done",
+        "stopped": "Stopped",
+        "discarded": "Discarded",
+        "idle": "Not started",
+        "unknown": "Unknown status"
+      },
+      "routeStart": {
+        "generated": "Generated from nothing",
+        "existing": "From existing image"
+      },
+      "routeEngine": {
+        "local": "Local Qwen (not billed)"
+      },
+      "erasedBy": "Area was covered by adopted {list}"
+    },
+    "jobAttempts": {
+      "regionLabel": "Job-level background patches",
+      "title": "Base patches ({total})",
+      "pendingCount": "{count} pending",
+      "apply": "Apply",
+      "applying": "Applying…",
+      "applyTip": "Apply this patch: paste only the edited region onto the working base",
+      "states": {
+        "adopted": "Applied",
+        "waiting": "Pending",
+        "running": "Running",
+        "failed": "Failed",
+        "unknown": "Unknown"
+      }
+    },
+    "textForm": {
+      "hint": "Normal text is not cut out: remove text from base, then render a text layer.",
+      "underlayExtractedNote": "Note: {names} below is already extracted to its own layer; \"Remove → Text layer\" only cleans the working base, not extracted layers.",
+      "contentLabel": "Text content",
+      "removePromptLabel": "Remove prompt (empty = default green-mask removal)",
+      "defaultRemovePrompt": "Remove the text \"{text}\" in the green region of the image",
+      "fontLabel": "Font",
+      "defaultFont": "System default (auto CJK fallback)",
+      "fontSizeLabel": "Font size (px)",
+      "colorLabel": "Color",
+      "runFull": "Remove → Text layer",
+      "redoFull": "Re-remove & rebuild",
+      "fullTip": "Remove text from base by element box → apply patch → render text layer",
+      "redoFullTip": "Re-remove text from base and rebuild the text layer",
+      "runningFull": "Removing & rebuilding…",
+      "rebuildOnly": "Rebuild text only",
+      "rebuildOnlyTip": "Skip base removal and re-render the text layer directly",
+      "rebuildingText": "Rebuilding text…",
+      "inFlight": "Working…"
+    }
+  }
+}

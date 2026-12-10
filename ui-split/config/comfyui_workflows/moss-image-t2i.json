@@ -1,0 +1,269 @@
+{
+  "1": {
+    "inputs": {
+      "value": false
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "加速开关 (开=8步DMD / 关=25步质量)"
+    }
+  },
+  "2": {
+    "inputs": {
+      "unet_name": "moss_image_sft_bf16.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "MOSS-Image SFT 主模型"
+    }
+  },
+  "3": {
+    "inputs": {
+      "lora_name": "moss_image_sft_8steps_dmd_lora.safetensors",
+      "strength_model": 1.0,
+      "model": [
+        "2",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "DMD 8步加速 LoRA (强度1.0)"
+    }
+  },
+  "4": {
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "double_layers": "",
+      "single_layers": "22",
+      "start_percent": 0,
+      "end_percent": 0.5
+    },
+    "class_type": "SkipLayerGuidanceDiTSimple",
+    "_meta": {
+      "title": "SLG 跳层引导 (官方层22)"
+    }
+  },
+  "5": {
+    "inputs": {
+      "on_false": [
+        "4",
+        0
+      ],
+      "on_true": [
+        "3",
+        0
+      ],
+      "switch": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "模型切换 (开=LoRA / 关=SLG质量档)"
+    }
+  },
+  "6": {
+    "inputs": {
+      "value": 25
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "质量档步数 (开关=false)"
+    }
+  },
+  "7": {
+    "inputs": {
+      "value": 8
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "加速档步数 (开关=true)"
+    }
+  },
+  "8": {
+    "inputs": {
+      "on_false": [
+        "6",
+        0
+      ],
+      "on_true": [
+        "7",
+        0
+      ],
+      "switch": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "步数切换 (开=8 / 关=25)"
+    }
+  },
+  "9": {
+    "inputs": {
+      "value": 2.5
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "质量档 CFG (开关=false)"
+    }
+  },
+  "10": {
+    "inputs": {
+      "value": 1.0
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "加速档 CFG (开关=true)"
+    }
+  },
+  "11": {
+    "inputs": {
+      "on_false": [
+        "9",
+        0
+      ],
+      "on_true": [
+        "10",
+        0
+      ],
+      "switch": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "CFG 切换 (开=1.0 / 关=2.5)"
+    }
+  },
+  "12": {
+    "inputs": {
+      "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+      "type": "moss_image",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Qwen3.5-9B 编码器 int8"
+    }
+  },
+  "13": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "12",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Positive"
+    }
+  },
+  "14": {
+    "inputs": {
+      "text": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+      "clip": [
+        "12",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Negative (加速档CFG=1时不生效)"
+    }
+  },
+  "15": {
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "空潜空间"
+    }
+  },
+  "16": {
+    "inputs": {
+      "seed": 0,
+      "steps": [
+        "8",
+        0
+      ],
+      "cfg": [
+        "11",
+        0
+      ],
+      "sampler_name": "er_sde",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "5",
+        0
+      ],
+      "positive": [
+        "13",
+        0
+      ],
+      "negative": [
+        "14",
+        0
+      ],
+      "latent_image": [
+        "15",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler (步数/CFG 由开关切)"
+    }
+  },
+  "17": {
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "FLUX.2 VAE"
+    }
+  },
+  "18": {
+    "inputs": {
+      "samples": [
+        "16",
+        0
+      ],
+      "vae": [
+        "17",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE解码"
+    }
+  },
+  "19": {
+    "inputs": {
+      "filename_prefix": "moss_image_dmd",
+      "images": [
+        "18",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "保存图像"
+    }
+  }
+}

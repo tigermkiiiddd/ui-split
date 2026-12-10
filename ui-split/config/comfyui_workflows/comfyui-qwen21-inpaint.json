@@ -1,0 +1,226 @@
+{
+  "source_image": {
+    "inputs": {
+      "image": "source_placeholder.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "source_image"
+    }
+  },
+  "mask_image": {
+    "inputs": {
+      "image": "mask_placeholder.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "mask_image"
+    }
+  },
+  "unet_loader": {
+    "inputs": {
+      "unet_name": "qwen_image_2.1_turbo_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "unet_loader"
+    }
+  },
+  "clip_loader": {
+    "inputs": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "clip_loader"
+    }
+  },
+  "vae_loader": {
+    "inputs": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "vae_loader"
+    }
+  },
+  "random_noise": {
+    "inputs": {
+      "noise_seed": 0
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "random_noise"
+    }
+  },
+  "sampler_select": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "sampler_select"
+    }
+  },
+  "manual_sigmas": {
+    "inputs": {
+      "sigmas": "1.0, 0.978453, 0.954180, 0.926626, 0.895080, 0.845148, 0.704534, 0.414568, 0.150000, 0"
+    },
+    "class_type": "ManualSigmas",
+    "_meta": {
+      "title": "manual_sigmas"
+    }
+  },
+  "remove_lora": {
+    "inputs": {
+      "lora_name": "qwenimage2.1\\qwen21_remove_v3_s2000.safetensors",
+      "strength_model": 1.0,
+      "model": [
+        "unet_loader",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "remove_lora"
+    }
+  },
+  "remove_prepare": {
+    "inputs": {
+      "image": [
+        "source_image",
+        0
+      ],
+      "mask": [
+        "mask_image",
+        1
+      ],
+      "crop_expand": 1.2,
+      "dye_green": true,
+      "mask_fill": true,
+      "max_sample_edge": 2048
+    },
+    "class_type": "SpriteSplitPrepare",
+    "_meta": {
+      "title": "remove_prepare"
+    }
+  },
+  "remove_prompt": {
+    "inputs": {
+      "prompt": "移除图像中的绿色区域",
+      "negative_prompt": "",
+      "resolution": 0,
+      "clip": [
+        "clip_loader",
+        0
+      ],
+      "vae": [
+        "vae_loader",
+        0
+      ],
+      "images.image_1": [
+        "remove_prepare",
+        0
+      ]
+    },
+    "class_type": "TextEncodeQwenImage21",
+    "_meta": {
+      "title": "remove_prompt"
+    }
+  },
+  "remove_guider": {
+    "inputs": {
+      "model": [
+        "remove_lora",
+        0
+      ],
+      "conditioning": [
+        "remove_prompt",
+        0
+      ]
+    },
+    "class_type": "BasicGuider",
+    "_meta": {
+      "title": "remove_guider"
+    }
+  },
+  "remove_sampler": {
+    "inputs": {
+      "noise": [
+        "random_noise",
+        0
+      ],
+      "guider": [
+        "remove_guider",
+        0
+      ],
+      "sampler": [
+        "sampler_select",
+        0
+      ],
+      "sigmas": [
+        "manual_sigmas",
+        0
+      ],
+      "latent_image": [
+        "remove_prompt",
+        2
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "remove_sampler"
+    }
+  },
+  "remove_decode": {
+    "inputs": {
+      "samples": [
+        "remove_sampler",
+        0
+      ],
+      "vae": [
+        "vae_loader",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "remove_decode"
+    }
+  },
+  "remove_finish": {
+    "inputs": {
+      "generated_image": [
+        "remove_decode",
+        0
+      ],
+      "split_context": [
+        "remove_prepare",
+        1
+      ],
+      "color_restore": 1.0,
+      "expand_pct": 4.0,
+      "feather_pct": 5.0
+    },
+    "class_type": "SpriteSplitFinishRemove",
+    "_meta": {
+      "title": "remove_finish"
+    }
+  },
+  "save_remove": {
+    "inputs": {
+      "filename_prefix": "sprite_split_inpaint",
+      "images": [
+        "remove_finish",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "save_remove"
+    }
+  }
+}

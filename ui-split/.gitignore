@@ -1,0 +1,31 @@
+# 密钥与凭证（永不进仓库）
+.env
+
+# 本地私有 provider 配置（含本机代理地址/私有会话标识/个人使用痕迹，绝不上传）
+config/providers.local.json
+
+# 用户偏好（本机所选默认文本模型/provider，各环境各自选，不入库）
+config/user_prefs.json
+
+# 运行数据（SQLite + 素材 + 日志）
+.gen/
+
+# 前端依赖与构建产物（镜像/部署时构建）
+web/node_modules/
+web/.tmpbuild/
+web/dist/
+www/
+
+# 后端构建产物（dotnet build 产生，660MB+，绝不入库——实测漏了这两条会让空间仓库膨胀到 800MB）
+server/bin/
+server/obj/
+**/bin/
+**/obj/
+
+# 本地临时
+.tmpbuild/
+*.log
+
+# Python 字节码缓存
+__pycache__/
+*.pyc

@@ -1,0 +1,43 @@
+# 构建上下文 = 仓库根（见 Dockerfile 头注释）。只放构建真正需要的东西，其余一律排除。
+# Docker 23+ 认 <Dockerfile>.dockerignore（即本文件：docker build -f ui-split/deploy/Dockerfile .），
+# 名字与 Dockerfile 必须同目录同前缀，改名/挪位置就不再生效（会退回根 .dockerignore）。
+# 构建需要的只有四块：ui-split/web（前端源）、ui-split/server（后端源）、ui-split/config（模型配置）、
+# ui-split/settings.json（@repo-root 引用的几何常量）+ ui-split/deploy（部署档案与施加器）+ shared/UiSplitPixels。
+*
+!ui-split
+!shared
+
+# ui-split 内部：除了下面四块，全部再排除一遍（web/node_modules、server/bin、tests、www、.gen 都在此列）
+ui-split/*
+!ui-split/web
+!ui-split/server
+!ui-split/config
+!ui-split/demo
+!ui-split/settings.json
+!ui-split/deploy
+
+# shared 内部只要算法库（其余子树如 shared/i18n、VendorBilling 与 ui-split 无关）
+shared/*
+!shared/UiSplitPixels
+
+# 各层构建产物与依赖（上下文里带上只会让 COPY 变慢、镜像变脏）
+**/node_modules
+**/bin
+**/obj
+**/.gen
+**/www
+**/.tmpbuild
+**/*.log
+
+# 开发机上的外部素材软链（如 ui-split/promo-video → 仓库外 500MB+ 宣传视频目录）：
+# 构建不需要它，跟着上下文走会把整棵外部目录拖进传输。
+ui-split/promo-video
+
+# 开发者本机私有 provider 配置（同目录 providers.local.json，整份替换仓库版，被 .gitignore 挡住）。
+# **必须排除**：它一旦进镜像，服务端 LoadDoc 会优先读它，把部署档案施加过的 providers.json 整份
+# 顶掉（splitChannel 与角色归属全回到开发机口径，且是静默的）。构建期由 deployconfig 阶段
+# 从 providers.json 派生部署版，不需要也不允许这份私有副本进来。
+ui-split/config/providers.local.json
+
+# deploy/ 里只有部署档案和施加器进镜像构建；脚本说明文档不进上下文也不需要
+ui-split/deploy/*.md

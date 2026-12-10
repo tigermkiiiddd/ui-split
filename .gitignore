@@ -1,0 +1,85 @@
+# Node
+**/node_modules/
+**/dist/
+**/dist-ssr/
+*.local
+
+# Godot
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+
+# .NET
+bin/
+obj/
+*.user
+TestResults/
+
+# Logs / OS
+*.log
+*.binlog
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Sprite Pipeline 运行资料与秘密(spec §3.3)
+# 秘密:仅 API Key 字符串
+.env
+# AI 变体探索区(运行期生成,只生不删)
+.gen/
+# 画布运行资料(用户劳动成果但不属于产品,本地持久化)
+.canvases/
+
+# Godot C# 源文件 uid(自动生成)
+*.uid
+
+# Provider 配置本地覆盖(可选,用户本地调 baseUrl 等)
+config/providers.local.json
+
+# ComfyUI workflow 本地调参备份(只生不删)
+config/comfyui_workflows/*.bak-*
+
+# ZCode 工具本地会话/计划目录(不入库)
+.zcode/
+# Claude Code 工具本地配置(本机路径的 MCP 客户端配置等，不入库)
+.claude/
+
+local-workspace/
+
+# 本地调试/临时产物（不入库）
+.tmp/
+.tmpbuild/
+.playwright-mcp/
+.tmp_*.txt
+tmp_*.json
+
+# 用户偏好（本机所选默认文本模型/provider，各环境各自选，不入库；见 UserPrefs 一次性迁移）
+config/user_prefs.json
+
+# 外部参考仓库快照（见 docs/research/drama-skill-suites-recon.md，不入库）
+refs/
+# 本地临时备份（如 config/providers.json.bak），不入库
+*.bak
+# 本地生成/评测产物（codex/creative-quality/director-cold-start 等运行产物）
+artifacts/
+
+# 音频分析 Python venv（工具目录内）
+tools/audio-analyze/.venv/
+# 歌词打轴 Python venv（工具目录内）
+tools/lyrics-align/.venv/
+
+# 分镜检测 Python venv（工具目录内）
+tools/shot-detect/.venv/
+
+# 抠图 spike 的 vendored nupkg 本地包源（约 710MB 二进制，不入库；根 nuget.config 指向此目录离线还原）
+tools/matting-spike/libs/
+
+# providers 本地手工备份（只生不删，同 comfyui_workflows 备份口径）
+config/*.bak-*
+.tmp-comfy/
+.tmp-*/
+.agent_session_refs.txt
+
+# Python 字节码缓存（工具目录内）
+__pycache__/
