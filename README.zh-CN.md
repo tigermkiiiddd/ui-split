@@ -90,7 +90,7 @@ license: agpl-3.0
 
 ### 前置依赖
 - **.NET 8.0 SDK**
-- **Node.js 20+**（含 `npm`）
+- **Node.js 22 LTS**（22.12.0 或更新的 22.x 版本）或 **Node.js 24 LTS**（含 `npm`）
 - **较新版 ComfyUI**（需内置 `Qwen-Image-2.1` / `FLUX.2` / `ComfySwitchNode` / `SkipLayerGuidanceDiTSimple` 等节点）
 
 ### 安装步骤

@@ -100,7 +100,7 @@ Place these in ComfyUI's `models/loras/qwenimage2.1/` directory:
 
 ### Prerequisites
 - **.NET 8.0 SDK**
-- **Node.js 20+** (with `npm`)
+- **Node.js 22 LTS** (22.12.0 or later in the 22.x line) or **Node.js 24 LTS** (with `npm`)
 - **Recent ComfyUI** (with built-in `TextEncodeQwenImage21`, `ComfySwitchNode`, `SkipLayerGuidanceDiTSimple`, `EmptyFlux2LatentImage`)
 
 ### Steps
